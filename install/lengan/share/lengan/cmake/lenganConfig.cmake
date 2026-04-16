@@ -1,0 +1,1 @@
+/home/arjuna/KRSRI2026/build/lengan/ament_cmake_core/lenganConfig.cmake

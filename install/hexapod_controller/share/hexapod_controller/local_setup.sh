@@ -1,0 +1,1 @@
+/home/arjuna/KRSRI2026/build/hexapod_controller/ament_cmake_environment_hooks/local_setup.sh

@@ -1,0 +1,807 @@
+[0.000000] (-) TimerEvent: {}
+[0.000383] (hexapod_controller) JobQueued: {'identifier': 'hexapod_controller', 'dependencies': OrderedDict()}
+[0.001264] (msgs) JobQueued: {'identifier': 'msgs', 'dependencies': OrderedDict()}
+[0.001337] (aktuator) JobQueued: {'identifier': 'aktuator', 'dependencies': OrderedDict({'msgs': '/home/arjuna/KRSRI2026/src/install/msgs'})}
+[0.001428] (hexapod_sensor) JobQueued: {'identifier': 'hexapod_sensor', 'dependencies': OrderedDict({'msgs': '/home/arjuna/KRSRI2026/src/install/msgs'})}
+[0.001504] (msgs) JobStarted: {'identifier': 'msgs'}
+[0.015214] (hexapod_controller) JobStarted: {'identifier': 'hexapod_controller'}
+[0.022982] (msgs) JobProgress: {'identifier': 'msgs', 'progress': 'cmake'}
+[0.023693] (msgs) Command: {'cmd': ['/usr/bin/cmake', '/home/arjuna/KRSRI2026/src/msgs', '-DCATKIN_INSTALL_INTO_PREFIX_ROOT=0', '-DCMAKE_INSTALL_PREFIX=/home/arjuna/KRSRI2026/src/install/msgs'], 'cwd': '/home/arjuna/KRSRI2026/src/build/msgs', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/2311-2-arjuna-desktop_TIME3360879', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'arjuna', 'ROS_PACKAGE_PATH': '/home/arjuna/KRSRI2026/install/msgs/share', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib:/home/arjuna/KRSRI2026/install/micro_ros_agent/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arjuna', 'OLDPWD': '/home/arjuna/KRSRI2026', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2051', 'SYSTEMD_EXEC_PID': '2311', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '7617', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/arjuna/KRSRI2026/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'arjuna', 'JOURNAL_STREAM': '8:19539', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/pkgconfig', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'arjuna', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/arjuna-desktop:@/tmp/.ICE-unix/2276,unix/arjuna-desktop:/tmp/.ICE-unix/2276', 'INVOCATION_ID': 'b6fc014000ee42a7af09a2e0f10a1400', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.XHKFN3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/sensor:/home/arjuna/KRSRI2026/install/rplidar_ros:/home/arjuna/KRSRI2026/install/micro_ros_agent:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:39733330-641d-4a69-af5d-ac5fea47de96', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/arjuna/KRSRI2026/src/build/msgs', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/sensor:/home/arjuna/KRSRI2026/install/rplidar_ros:/home/arjuna/KRSRI2026/install/msgs:/home/arjuna/KRSRI2026/install/micro_ros_agent:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[0.029507] (hexapod_controller) JobProgress: {'identifier': 'hexapod_controller', 'progress': 'cmake'}
+[0.031079] (hexapod_controller) Command: {'cmd': ['/usr/bin/cmake', '/home/arjuna/KRSRI2026/src/hexapod_controller', '-DCMAKE_INSTALL_PREFIX=/home/arjuna/KRSRI2026/src/install/hexapod_controller'], 'cwd': '/home/arjuna/KRSRI2026/src/build/hexapod_controller', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/2311-2-arjuna-desktop_TIME3360879', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'arjuna', 'ROS_PACKAGE_PATH': '/home/arjuna/KRSRI2026/install/msgs/share', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib:/home/arjuna/KRSRI2026/install/micro_ros_agent/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arjuna', 'OLDPWD': '/home/arjuna/KRSRI2026', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2051', 'SYSTEMD_EXEC_PID': '2311', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '7617', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/arjuna/KRSRI2026/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'arjuna', 'JOURNAL_STREAM': '8:19539', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/pkgconfig', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'arjuna', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/arjuna-desktop:@/tmp/.ICE-unix/2276,unix/arjuna-desktop:/tmp/.ICE-unix/2276', 'INVOCATION_ID': 'b6fc014000ee42a7af09a2e0f10a1400', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.XHKFN3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/sensor:/home/arjuna/KRSRI2026/install/rplidar_ros:/home/arjuna/KRSRI2026/install/micro_ros_agent:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:39733330-641d-4a69-af5d-ac5fea47de96', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/arjuna/KRSRI2026/src/build/hexapod_controller', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/sensor:/opt/ros/jazzy:/home/arjuna/KRSRI2026/install/rplidar_ros:/home/arjuna/KRSRI2026/install/msgs:/home/arjuna/KRSRI2026/install/micro_ros_agent:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[0.099763] (-) TimerEvent: {}
+[0.149057] (msgs) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.157442] (hexapod_controller) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[0.199912] (-) TimerEvent: {}
+[0.262010] (msgs) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.269312] (hexapod_controller) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[0.290625] (msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.297971] (hexapod_controller) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[0.299994] (-) TimerEvent: {}
+[0.400381] (-) TimerEvent: {}
+[0.501567] (-) TimerEvent: {}
+[0.510316] (msgs) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.551271] (msgs) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.551551] (msgs) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.551664] (hexapod_controller) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[0.551807] (msgs) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.566716] (hexapod_controller) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[0.568143] (hexapod_controller) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[0.568592] (hexapod_controller) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[0.573109] (msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.593890] (hexapod_controller) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[0.603106] (-) TimerEvent: {}
+[0.703579] (-) TimerEvent: {}
+[0.804017] (-) TimerEvent: {}
+[0.813399] (msgs) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.821515] (hexapod_controller) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[0.828857] (msgs) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.829282] (msgs) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.829961] (msgs) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.836389] (msgs) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.836582] (hexapod_controller) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[0.837135] (hexapod_controller) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[0.837704] (hexapod_controller) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[0.840644] (hexapod_controller) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[0.904142] (-) TimerEvent: {}
+[1.005645] (-) TimerEvent: {}
+[1.106718] (-) TimerEvent: {}
+[1.171927] (hexapod_controller) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[1.177332] (msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[1.206833] (-) TimerEvent: {}
+[1.307579] (-) TimerEvent: {}
+[1.394771] (hexapod_controller) StdoutLine: {'line': b'-- Found ament_lint_auto: 0.17.4 (/opt/ros/jazzy/share/ament_lint_auto/cmake)\n'}
+[1.407741] (-) TimerEvent: {}
+[1.413818] (msgs) StdoutLine: {'line': b'-- Found rosidl_default_generators: 1.6.0 (/opt/ros/jazzy/share/rosidl_default_generators/cmake)\n'}
+[1.425804] (msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[1.507873] (-) TimerEvent: {}
+[1.513565] (msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[1.601272] (msgs) StdoutLine: {'line': b'-- Found rosidl_adapter: 4.6.7 (/opt/ros/jazzy/share/rosidl_adapter/cmake)\n'}
+[1.606895] (msgs) StdoutLine: {'line': b'-- Found builtin_interfaces: 2.0.3 (/opt/ros/jazzy/share/builtin_interfaces/cmake)\n'}
+[1.608339] (-) TimerEvent: {}
+[1.623468] (hexapod_controller) StdoutLine: {'line': b"-- Added test 'lint_cmake' to check CMake code style\n"}
+[1.630359] (hexapod_controller) StdoutLine: {'line': b"-- Added test 'xmllint' to check XML markup files\n"}
+[1.633333] (hexapod_controller) StdoutLine: {'line': b'-- Configuring done (1.6s)\n'}
+[1.638277] (hexapod_controller) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[1.641671] (hexapod_controller) StdoutLine: {'line': b'-- Build files have been written to: /home/arjuna/KRSRI2026/src/build/hexapod_controller\n'}
+[1.653094] (hexapod_controller) CommandEnded: {'returncode': 0}
+[1.655331] (hexapod_controller) JobProgress: {'identifier': 'hexapod_controller', 'progress': 'build'}
+[1.656429] (hexapod_controller) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/arjuna/KRSRI2026/src/build/hexapod_controller', '--', '-j4', '-l4'], 'cwd': '/home/arjuna/KRSRI2026/src/build/hexapod_controller', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/2311-2-arjuna-desktop_TIME3360879', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'arjuna', 'ROS_PACKAGE_PATH': '/home/arjuna/KRSRI2026/install/msgs/share', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib:/home/arjuna/KRSRI2026/install/micro_ros_agent/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arjuna', 'OLDPWD': '/home/arjuna/KRSRI2026', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2051', 'SYSTEMD_EXEC_PID': '2311', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '7617', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/arjuna/KRSRI2026/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'arjuna', 'JOURNAL_STREAM': '8:19539', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/pkgconfig', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'arjuna', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/arjuna-desktop:@/tmp/.ICE-unix/2276,unix/arjuna-desktop:/tmp/.ICE-unix/2276', 'INVOCATION_ID': 'b6fc014000ee42a7af09a2e0f10a1400', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.XHKFN3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/sensor:/home/arjuna/KRSRI2026/install/rplidar_ros:/home/arjuna/KRSRI2026/install/micro_ros_agent:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:39733330-641d-4a69-af5d-ac5fea47de96', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/arjuna/KRSRI2026/src/build/hexapod_controller', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/sensor:/opt/ros/jazzy:/home/arjuna/KRSRI2026/install/rplidar_ros:/home/arjuna/KRSRI2026/install/msgs:/home/arjuna/KRSRI2026/install/micro_ros_agent:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[1.709138] (-) TimerEvent: {}
+[1.749130] (hexapod_controller) CommandEnded: {'returncode': 0}
+[1.750008] (hexapod_controller) JobProgress: {'identifier': 'hexapod_controller', 'progress': 'install'}
+[1.768736] (hexapod_controller) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/arjuna/KRSRI2026/src/build/hexapod_controller'], 'cwd': '/home/arjuna/KRSRI2026/src/build/hexapod_controller', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/2311-2-arjuna-desktop_TIME3360879', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'arjuna', 'ROS_PACKAGE_PATH': '/home/arjuna/KRSRI2026/install/msgs/share', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib:/home/arjuna/KRSRI2026/install/micro_ros_agent/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arjuna', 'OLDPWD': '/home/arjuna/KRSRI2026', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2051', 'SYSTEMD_EXEC_PID': '2311', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '7617', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/arjuna/KRSRI2026/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'arjuna', 'JOURNAL_STREAM': '8:19539', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/pkgconfig', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'arjuna', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/arjuna-desktop:@/tmp/.ICE-unix/2276,unix/arjuna-desktop:/tmp/.ICE-unix/2276', 'INVOCATION_ID': 'b6fc014000ee42a7af09a2e0f10a1400', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.XHKFN3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/sensor:/home/arjuna/KRSRI2026/install/rplidar_ros:/home/arjuna/KRSRI2026/install/micro_ros_agent:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:39733330-641d-4a69-af5d-ac5fea47de96', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/arjuna/KRSRI2026/src/build/hexapod_controller', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/sensor:/opt/ros/jazzy:/home/arjuna/KRSRI2026/install/rplidar_ros:/home/arjuna/KRSRI2026/install/msgs:/home/arjuna/KRSRI2026/install/micro_ros_agent:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[1.786809] (hexapod_controller) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.787305] (hexapod_controller) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/hexapod_controller/share/ament_index/resource_index/package_run_dependencies/hexapod_controller\n'}
+[1.787840] (hexapod_controller) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/hexapod_controller/share/ament_index/resource_index/parent_prefix_path/hexapod_controller\n'}
+[1.788116] (hexapod_controller) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/hexapod_controller/share/hexapod_controller/environment/ament_prefix_path.sh\n'}
+[1.788373] (hexapod_controller) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/hexapod_controller/share/hexapod_controller/environment/ament_prefix_path.dsv\n'}
+[1.788496] (hexapod_controller) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/hexapod_controller/share/hexapod_controller/environment/path.sh\n'}
+[1.788593] (hexapod_controller) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/hexapod_controller/share/hexapod_controller/environment/path.dsv\n'}
+[1.792883] (hexapod_controller) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/hexapod_controller/share/hexapod_controller/local_setup.bash\n'}
+[1.793928] (hexapod_controller) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/hexapod_controller/share/hexapod_controller/local_setup.sh\n'}
+[1.794108] (hexapod_controller) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/hexapod_controller/share/hexapod_controller/local_setup.zsh\n'}
+[1.794259] (hexapod_controller) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/hexapod_controller/share/hexapod_controller/local_setup.dsv\n'}
+[1.794393] (hexapod_controller) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/hexapod_controller/share/hexapod_controller/package.dsv\n'}
+[1.798844] (hexapod_controller) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/hexapod_controller/share/ament_index/resource_index/packages/hexapod_controller\n'}
+[1.799095] (hexapod_controller) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/hexapod_controller/share/hexapod_controller/cmake/hexapod_controllerConfig.cmake\n'}
+[1.799217] (hexapod_controller) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/hexapod_controller/share/hexapod_controller/cmake/hexapod_controllerConfig-version.cmake\n'}
+[1.799359] (hexapod_controller) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/hexapod_controller/share/hexapod_controller/package.xml\n'}
+[1.799469] (hexapod_controller) CommandEnded: {'returncode': 0}
+[1.809478] (-) TimerEvent: {}
+[1.840037] (hexapod_controller) JobEnded: {'identifier': 'hexapod_controller', 'rc': 0}
+[1.909556] (-) TimerEvent: {}
+[2.009903] (-) TimerEvent: {}
+[2.110200] (-) TimerEvent: {}
+[2.210570] (-) TimerEvent: {}
+[2.310961] (-) TimerEvent: {}
+[2.411349] (-) TimerEvent: {}
+[2.511704] (-) TimerEvent: {}
+[2.612069] (-) TimerEvent: {}
+[2.655163] (msgs) StdoutLine: {'line': b'-- Found ament_cmake_ros: 0.12.0 (/opt/ros/jazzy/share/ament_cmake_ros/cmake)\n'}
+[2.712185] (-) TimerEvent: {}
+[2.812577] (-) TimerEvent: {}
+[2.912908] (-) TimerEvent: {}
+[3.013271] (-) TimerEvent: {}
+[3.113654] (-) TimerEvent: {}
+[3.213986] (-) TimerEvent: {}
+[3.314339] (-) TimerEvent: {}
+[3.336251] (msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[3.414457] (-) TimerEvent: {}
+[3.514814] (-) TimerEvent: {}
+[3.615194] (-) TimerEvent: {}
+[3.715547] (-) TimerEvent: {}
+[3.815892] (-) TimerEvent: {}
+[3.916227] (-) TimerEvent: {}
+[4.016585] (-) TimerEvent: {}
+[4.116981] (-) TimerEvent: {}
+[4.217387] (-) TimerEvent: {}
+[4.225330] (msgs) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.230300] (msgs) StdoutLine: {'line': b'-- Found python_cmake_module: 0.11.1 (/opt/ros/jazzy/share/python_cmake_module/cmake)\n'}
+[4.317495] (-) TimerEvent: {}
+[4.417844] (-) TimerEvent: {}
+[4.452390] (msgs) StdoutLine: {'line': b'-- Found PythonExtra: /usr/bin/python3  \n'}
+[4.517966] (-) TimerEvent: {}
+[4.618349] (-) TimerEvent: {}
+[4.718675] (-) TimerEvent: {}
+[4.819018] (-) TimerEvent: {}
+[4.919469] (-) TimerEvent: {}
+[5.019839] (-) TimerEvent: {}
+[5.120178] (-) TimerEvent: {}
+[5.174484] (msgs) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter Development NumPy Development.Module Development.Embed \n'}
+[5.220293] (-) TimerEvent: {}
+[5.237841] (msgs) StdoutLine: {'line': b'-- Configuring done (5.2s)\n'}
+[5.295718] (msgs) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[5.299536] (msgs) StderrLine: {'line': b'\x1b[33mCMake Warning:\n'}
+[5.299764] (msgs) StderrLine: {'line': b'  Manually-specified variables were not used by the project:\n'}
+[5.299872] (msgs) StderrLine: {'line': b'\n'}
+[5.299965] (msgs) StderrLine: {'line': b'    CATKIN_INSTALL_INTO_PREFIX_ROOT\n'}
+[5.300054] (msgs) StderrLine: {'line': b'\n'}
+[5.300142] (msgs) StderrLine: {'line': b'\x1b[0m\n'}
+[5.313078] (msgs) StdoutLine: {'line': b'-- Build files have been written to: /home/arjuna/KRSRI2026/src/build/msgs\n'}
+[5.320419] (-) TimerEvent: {}
+[5.329126] (msgs) CommandEnded: {'returncode': 0}
+[5.330046] (msgs) JobProgress: {'identifier': 'msgs', 'progress': 'build'}
+[5.330386] (msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/arjuna/KRSRI2026/src/build/msgs', '--', '-j4', '-l4'], 'cwd': '/home/arjuna/KRSRI2026/src/build/msgs', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/2311-2-arjuna-desktop_TIME3360879', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'arjuna', 'ROS_PACKAGE_PATH': '/home/arjuna/KRSRI2026/install/msgs/share', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib:/home/arjuna/KRSRI2026/install/micro_ros_agent/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arjuna', 'OLDPWD': '/home/arjuna/KRSRI2026', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2051', 'SYSTEMD_EXEC_PID': '2311', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '7617', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/arjuna/KRSRI2026/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'arjuna', 'JOURNAL_STREAM': '8:19539', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/pkgconfig', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'arjuna', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/arjuna-desktop:@/tmp/.ICE-unix/2276,unix/arjuna-desktop:/tmp/.ICE-unix/2276', 'INVOCATION_ID': 'b6fc014000ee42a7af09a2e0f10a1400', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.XHKFN3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/sensor:/home/arjuna/KRSRI2026/install/rplidar_ros:/home/arjuna/KRSRI2026/install/micro_ros_agent:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:39733330-641d-4a69-af5d-ac5fea47de96', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/arjuna/KRSRI2026/src/build/msgs', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/sensor:/home/arjuna/KRSRI2026/install/rplidar_ros:/home/arjuna/KRSRI2026/install/msgs:/home/arjuna/KRSRI2026/install/micro_ros_agent:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[5.420537] (-) TimerEvent: {}
+[5.424052] (msgs) StdoutLine: {'line': b'[  1%] \x1b[34m\x1b[1mGenerating type hashes for ROS interfaces\x1b[0m\n'}
+[5.443976] (msgs) StdoutLine: {'line': b'[  1%] Built target ament_cmake_python_copy_msgs\n'}
+[5.521157] (-) TimerEvent: {}
+[5.622557] (-) TimerEvent: {}
+[5.722926] (-) TimerEvent: {}
+[5.823266] (-) TimerEvent: {}
+[5.839347] (msgs) StdoutLine: {'line': b'running egg_info\n'}
+[5.840677] (msgs) StdoutLine: {'line': b'creating msgs.egg-info\n'}
+[5.856021] (msgs) StdoutLine: {'line': b'[  1%] Built target msgs__rosidl_generator_type_description\n'}
+[5.870847] (msgs) StdoutLine: {'line': b'writing msgs.egg-info/PKG-INFO\n'}
+[5.871650] (msgs) StdoutLine: {'line': b'writing dependency_links to msgs.egg-info/dependency_links.txt\n'}
+[5.871925] (msgs) StdoutLine: {'line': b'writing top-level names to msgs.egg-info/top_level.txt\n'}
+[5.872753] (msgs) StdoutLine: {'line': b"writing manifest file 'msgs.egg-info/SOURCES.txt'\n"}
+[5.874384] (msgs) StdoutLine: {'line': b'[  2%] \x1b[34m\x1b[1mGenerating C code for ROS interfaces\x1b[0m\n'}
+[5.898272] (msgs) StdoutLine: {'line': b'[  4%] \x1b[34m\x1b[1mGenerating C++ code for ROS interfaces\x1b[0m\n'}
+[5.923391] (-) TimerEvent: {}
+[5.976486] (msgs) StdoutLine: {'line': b"reading manifest file 'msgs.egg-info/SOURCES.txt'\n"}
+[5.976947] (msgs) StdoutLine: {'line': b"writing manifest file 'msgs.egg-info/SOURCES.txt'\n"}
+[6.023514] (-) TimerEvent: {}
+[6.074288] (msgs) StdoutLine: {'line': b'[  4%] Built target ament_cmake_python_build_msgs_egg\n'}
+[6.123614] (-) TimerEvent: {}
+[6.223968] (-) TimerEvent: {}
+[6.324300] (-) TimerEvent: {}
+[6.424643] (-) TimerEvent: {}
+[6.526357] (-) TimerEvent: {}
+[6.627075] (-) TimerEvent: {}
+[6.649589] (msgs) StdoutLine: {'line': b'[  4%] Built target msgs__cpp\n'}
+[6.727925] (-) TimerEvent: {}
+[6.806322] (msgs) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_generator_c.dir/rosidl_generator_c/msgs/msg/detail/cmps__type_support.c.o\x1b[0m\n'}
+[6.806714] (msgs) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_generator_c.dir/rosidl_generator_c/msgs/msg/detail/tof__description.c.o\x1b[0m\n'}
+[6.806956] (msgs) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_generator_c.dir/rosidl_generator_c/msgs/msg/detail/cmps__functions.c.o\x1b[0m\n'}
+[6.808796] (msgs) StdoutLine: {'line': b'[  9%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_generator_c.dir/rosidl_generator_c/msgs/msg/detail/cmps__description.c.o\x1b[0m\n'}
+[6.828047] (-) TimerEvent: {}
+[6.886472] (msgs) StdoutLine: {'line': b'[ 10%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_generator_c.dir/rosidl_generator_c/msgs/msg/detail/tof__functions.c.o\x1b[0m\n'}
+[6.895412] (msgs) StdoutLine: {'line': b'[ 12%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_generator_c.dir/rosidl_generator_c/msgs/msg/detail/tof__type_support.c.o\x1b[0m\n'}
+[6.895767] (msgs) StdoutLine: {'line': b'[ 13%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_generator_c.dir/rosidl_generator_c/msgs/msg/detail/wallpid__description.c.o\x1b[0m\n'}
+[6.916543] (msgs) StdoutLine: {'line': b'[ 14%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_generator_c.dir/rosidl_generator_c/msgs/msg/detail/wallpid__functions.c.o\x1b[0m\n'}
+[6.930847] (-) TimerEvent: {}
+[6.979373] (msgs) StdoutLine: {'line': b'[ 16%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_generator_c.dir/rosidl_generator_c/msgs/msg/detail/wallpid__type_support.c.o\x1b[0m\n'}
+[6.987615] (msgs) StdoutLine: {'line': b'[ 17%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_generator_c.dir/rosidl_generator_c/msgs/msg/detail/jalan__description.c.o\x1b[0m\n'}
+[7.007348] (msgs) StdoutLine: {'line': b'[ 18%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_generator_c.dir/rosidl_generator_c/msgs/msg/detail/jalan__functions.c.o\x1b[0m\n'}
+[7.030964] (-) TimerEvent: {}
+[7.037369] (msgs) StdoutLine: {'line': b'[ 20%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_generator_c.dir/rosidl_generator_c/msgs/msg/detail/jalan__type_support.c.o\x1b[0m\n'}
+[7.063589] (msgs) StdoutLine: {'line': b'[ 21%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_generator_c.dir/rosidl_generator_c/msgs/msg/detail/lengan__description.c.o\x1b[0m\n'}
+[7.084811] (msgs) StdoutLine: {'line': b'[ 22%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_generator_c.dir/rosidl_generator_c/msgs/msg/detail/lengan__functions.c.o\x1b[0m\n'}
+[7.115315] (msgs) StdoutLine: {'line': b'[ 24%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_generator_c.dir/rosidl_generator_c/msgs/msg/detail/lengan__type_support.c.o\x1b[0m\n'}
+[7.131100] (-) TimerEvent: {}
+[7.177439] (msgs) StdoutLine: {'line': b'[ 25%] \x1b[32m\x1b[1mLinking C shared library libmsgs__rosidl_generator_c.so\x1b[0m\n'}
+[7.231238] (-) TimerEvent: {}
+[7.255240] (msgs) StdoutLine: {'line': b'[ 25%] Built target msgs__rosidl_generator_c\n'}
+[7.277318] (msgs) StdoutLine: {'line': b'[ 28%] \x1b[34m\x1b[1mGenerating C++ type support dispatch for ROS interfaces\x1b[0m\n'}
+[7.277685] (msgs) StdoutLine: {'line': b'[ 28%] \x1b[34m\x1b[1mGenerating C type support dispatch for ROS interfaces\x1b[0m\n'}
+[7.277850] (msgs) StdoutLine: {'line': b'[ 31%] \x1b[34m\x1b[1mGenerating C introspection for ROS interfaces\x1b[0m\n'}
+[7.277963] (msgs) StdoutLine: {'line': b'[ 31%] \x1b[34m\x1b[1mGenerating C type support for eProsima Fast-RTPS\x1b[0m\n'}
+[7.331330] (-) TimerEvent: {}
+[7.432360] (-) TimerEvent: {}
+[7.536870] (-) TimerEvent: {}
+[7.638285] (-) TimerEvent: {}
+[7.738881] (-) TimerEvent: {}
+[7.839509] (-) TimerEvent: {}
+[7.942538] (-) TimerEvent: {}
+[8.005888] (msgs) StdoutLine: {'line': b'[ 32%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/msgs/msg/cmps__type_support.cpp.o\x1b[0m\n'}
+[8.042696] (-) TimerEvent: {}
+[8.113011] (msgs) StdoutLine: {'line': b'[ 33%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/msgs/msg/tof__type_support.cpp.o\x1b[0m\n'}
+[8.144350] (-) TimerEvent: {}
+[8.151437] (msgs) StdoutLine: {'line': b'[ 35%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/msgs/msg/cmps__type_support.cpp.o\x1b[0m\n'}
+[8.166661] (msgs) StdoutLine: {'line': b'[ 36%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/msgs/msg/detail/cmps__type_support.c.o\x1b[0m\n'}
+[8.202871] (msgs) StdoutLine: {'line': b'[ 37%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/msgs/msg/wallpid__type_support.cpp.o\x1b[0m\n'}
+[8.245485] (msgs) StdoutLine: {'line': b'[ 39%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/msgs/msg/detail/tof__type_support.c.o\x1b[0m\n'}
+[8.245809] (-) TimerEvent: {}
+[8.296462] (msgs) StdoutLine: {'line': b'[ 40%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/msgs/msg/jalan__type_support.cpp.o\x1b[0m\n'}
+[8.330344] (msgs) StdoutLine: {'line': b'[ 41%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/msgs/msg/detail/wallpid__type_support.c.o\x1b[0m\n'}
+[8.348325] (-) TimerEvent: {}
+[8.363179] (msgs) StdoutLine: {'line': b'[ 43%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/msgs/msg/detail/cmps__type_support_c.cpp.o\x1b[0m\n'}
+[8.392573] (msgs) StdoutLine: {'line': b'[ 44%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_c.dir/rosidl_typesupport_c/msgs/msg/lengan__type_support.cpp.o\x1b[0m\n'}
+[8.425613] (msgs) StdoutLine: {'line': b'[ 45%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/msgs/msg/detail/jalan__type_support.c.o\x1b[0m\n'}
+[8.451318] (-) TimerEvent: {}
+[8.488543] (msgs) StdoutLine: {'line': b'[ 47%] \x1b[32m\x1b[1mLinking CXX shared library libmsgs__rosidl_typesupport_c.so\x1b[0m\n'}
+[8.507765] (msgs) StdoutLine: {'line': b'[ 48%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_typesupport_introspection_c.dir/rosidl_typesupport_introspection_c/msgs/msg/detail/lengan__type_support.c.o\x1b[0m\n'}
+[8.551467] (-) TimerEvent: {}
+[8.592458] (msgs) StdoutLine: {'line': b'[ 48%] Built target msgs__rosidl_typesupport_c\n'}
+[8.601356] (msgs) StdoutLine: {'line': b'[ 50%] \x1b[32m\x1b[1mLinking C shared library libmsgs__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[8.614410] (msgs) StdoutLine: {'line': b'[ 51%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/msgs/msg/detail/tof__type_support_c.cpp.o\x1b[0m\n'}
+[8.651612] (-) TimerEvent: {}
+[8.684350] (msgs) StdoutLine: {'line': b'[ 51%] Built target msgs__rosidl_typesupport_introspection_c\n'}
+[8.704413] (msgs) StdoutLine: {'line': b'[ 52%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/msgs/msg/detail/wallpid__type_support_c.cpp.o\x1b[0m\n'}
+[8.751747] (-) TimerEvent: {}
+[8.854842] (-) TimerEvent: {}
+[8.870263] (msgs) StdoutLine: {'line': b'[ 54%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/msgs/msg/tof__type_support.cpp.o\x1b[0m\n'}
+[8.955032] (-) TimerEvent: {}
+[9.055717] (-) TimerEvent: {}
+[9.158636] (-) TimerEvent: {}
+[9.259161] (-) TimerEvent: {}
+[9.359676] (-) TimerEvent: {}
+[9.377817] (msgs) StdoutLine: {'line': b'[ 55%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/msgs/msg/detail/jalan__type_support_c.cpp.o\x1b[0m\n'}
+[9.462310] (-) TimerEvent: {}
+[9.562804] (-) TimerEvent: {}
+[9.620821] (msgs) StdoutLine: {'line': b'[ 56%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/msgs/msg/wallpid__type_support.cpp.o\x1b[0m\n'}
+[9.640405] (msgs) StdoutLine: {'line': b'[ 58%] \x1b[34m\x1b[1mGenerating C++ type support for eProsima Fast-RTPS\x1b[0m\n'}
+[9.663309] (-) TimerEvent: {}
+[9.719121] (msgs) StdoutLine: {'line': b'[ 59%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/msgs/msg/detail/lengan__type_support_c.cpp.o\x1b[0m\n'}
+[9.763444] (-) TimerEvent: {}
+[9.866306] (-) TimerEvent: {}
+[9.966708] (-) TimerEvent: {}
+[10.067134] (-) TimerEvent: {}
+[10.167553] (-) TimerEvent: {}
+[10.268333] (-) TimerEvent: {}
+[10.309870] (msgs) StdoutLine: {'line': b'[ 60%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/msgs/msg/jalan__type_support.cpp.o\x1b[0m\n'}
+[10.366361] (msgs) StdoutLine: {'line': b'[ 62%] \x1b[34m\x1b[1mGenerating C++ introspection for ROS interfaces\x1b[0m\n'}
+[10.368661] (-) TimerEvent: {}
+[10.469166] (-) TimerEvent: {}
+[10.570344] (-) TimerEvent: {}
+[10.671745] (-) TimerEvent: {}
+[10.689891] (msgs) StdoutLine: {'line': b'[ 63%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/msgs/msg/detail/dds_fastrtps/cmps__type_support.cpp.o\x1b[0m\n'}
+[10.728394] (msgs) StdoutLine: {'line': b'[ 64%] \x1b[32m\x1b[1mLinking CXX shared library libmsgs__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[10.771916] (-) TimerEvent: {}
+[10.848519] (msgs) StdoutLine: {'line': b'[ 64%] Built target msgs__rosidl_typesupport_fastrtps_c\n'}
+[10.869415] (msgs) StdoutLine: {'line': b'[ 66%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/msgs/msg/detail/dds_fastrtps/tof__type_support.cpp.o\x1b[0m\n'}
+[10.872054] (-) TimerEvent: {}
+[10.972527] (-) TimerEvent: {}
+[11.049410] (msgs) StdoutLine: {'line': b'[ 67%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_cpp.dir/rosidl_typesupport_cpp/msgs/msg/lengan__type_support.cpp.o\x1b[0m\n'}
+[11.075310] (-) TimerEvent: {}
+[11.175812] (-) TimerEvent: {}
+[11.215949] (msgs) StdoutLine: {'line': b'[ 68%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/msgs/msg/detail/cmps__type_support.cpp.o\x1b[0m\n'}
+[11.277313] (-) TimerEvent: {}
+[11.377787] (-) TimerEvent: {}
+[11.479341] (-) TimerEvent: {}
+[11.579912] (-) TimerEvent: {}
+[11.682337] (-) TimerEvent: {}
+[11.756686] (msgs) StdoutLine: {'line': b'[ 70%] \x1b[32m\x1b[1mLinking CXX shared library libmsgs__rosidl_typesupport_cpp.so\x1b[0m\n'}
+[11.762993] (msgs) StdoutLine: {'line': b'[ 71%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/msgs/msg/detail/tof__type_support.cpp.o\x1b[0m\n'}
+[11.784309] (-) TimerEvent: {}
+[11.853479] (msgs) StdoutLine: {'line': b'[ 71%] Built target msgs__rosidl_typesupport_cpp\n'}
+[11.875733] (msgs) StdoutLine: {'line': b'[ 72%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/msgs/msg/detail/wallpid__type_support.cpp.o\x1b[0m\n'}
+[11.886342] (-) TimerEvent: {}
+[11.916411] (msgs) StdoutLine: {'line': b'[ 74%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/msgs/msg/detail/jalan__type_support.cpp.o\x1b[0m\n'}
+[11.948368] (msgs) StdoutLine: {'line': b'[ 75%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/msgs/msg/detail/dds_fastrtps/wallpid__type_support.cpp.o\x1b[0m\n'}
+[11.989330] (-) TimerEvent: {}
+[12.089828] (-) TimerEvent: {}
+[12.190333] (-) TimerEvent: {}
+[12.290853] (-) TimerEvent: {}
+[12.391382] (-) TimerEvent: {}
+[12.455405] (msgs) StdoutLine: {'line': b'[ 77%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_introspection_cpp.dir/rosidl_typesupport_introspection_cpp/msgs/msg/detail/lengan__type_support.cpp.o\x1b[0m\n'}
+[12.491514] (-) TimerEvent: {}
+[12.564327] (msgs) StdoutLine: {'line': b'[ 78%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/msgs/msg/detail/dds_fastrtps/jalan__type_support.cpp.o\x1b[0m\n'}
+[12.569026] (msgs) StdoutLine: {'line': b'[ 79%] \x1b[32mBuilding CXX object CMakeFiles/msgs__rosidl_typesupport_fastrtps_cpp.dir/rosidl_typesupport_fastrtps_cpp/msgs/msg/detail/dds_fastrtps/lengan__type_support.cpp.o\x1b[0m\n'}
+[12.594305] (-) TimerEvent: {}
+[12.694794] (-) TimerEvent: {}
+[12.795284] (-) TimerEvent: {}
+[12.895755] (-) TimerEvent: {}
+[12.996602] (-) TimerEvent: {}
+[13.100574] (-) TimerEvent: {}
+[13.135741] (msgs) StdoutLine: {'line': b'[ 81%] \x1b[32m\x1b[1mLinking CXX shared library libmsgs__rosidl_typesupport_introspection_cpp.so\x1b[0m\n'}
+[13.203317] (-) TimerEvent: {}
+[13.303760] (-) TimerEvent: {}
+[13.320119] (msgs) StdoutLine: {'line': b'[ 81%] Built target msgs__rosidl_typesupport_introspection_cpp\n'}
+[13.403883] (-) TimerEvent: {}
+[13.484420] (msgs) StdoutLine: {'line': b'[ 82%] \x1b[32m\x1b[1mLinking CXX shared library libmsgs__rosidl_typesupport_fastrtps_cpp.so\x1b[0m\n'}
+[13.503995] (-) TimerEvent: {}
+[13.604373] (-) TimerEvent: {}
+[13.653444] (msgs) StdoutLine: {'line': b'[ 82%] Built target msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[13.691341] (msgs) StdoutLine: {'line': b'[ 82%] Built target msgs\n'}
+[13.704502] (-) TimerEvent: {}
+[13.732603] (msgs) StdoutLine: {'line': b'[ 83%] \x1b[34m\x1b[1mGenerating Python code for ROS interfaces\x1b[0m\n'}
+[13.804604] (-) TimerEvent: {}
+[13.904955] (-) TimerEvent: {}
+[14.005277] (-) TimerEvent: {}
+[14.105591] (-) TimerEvent: {}
+[14.205896] (-) TimerEvent: {}
+[14.306200] (-) TimerEvent: {}
+[14.406590] (-) TimerEvent: {}
+[14.507037] (-) TimerEvent: {}
+[14.520164] (msgs) StdoutLine: {'line': b'[ 83%] Built target msgs__py\n'}
+[14.561343] (msgs) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_generator_py.dir/rosidl_generator_py/msgs/msg/_tof_s.c.o\x1b[0m\n'}
+[14.561764] (msgs) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_generator_py.dir/rosidl_generator_py/msgs/msg/_jalan_s.c.o\x1b[0m\n'}
+[14.563492] (msgs) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_generator_py.dir/rosidl_generator_py/msgs/msg/_wallpid_s.c.o\x1b[0m\n'}
+[14.563825] (msgs) StdoutLine: {'line': b'[ 89%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_generator_py.dir/rosidl_generator_py/msgs/msg/_cmps_s.c.o\x1b[0m\n'}
+[14.609297] (-) TimerEvent: {}
+[14.709698] (-) TimerEvent: {}
+[14.797931] (msgs) StdoutLine: {'line': b'[ 90%] \x1b[32mBuilding C object CMakeFiles/msgs__rosidl_generator_py.dir/rosidl_generator_py/msgs/msg/_lengan_s.c.o\x1b[0m\n'}
+[14.809830] (-) TimerEvent: {}
+[14.910259] (-) TimerEvent: {}
+[14.991504] (msgs) StdoutLine: {'line': b'[ 91%] \x1b[32m\x1b[1mLinking C shared library libmsgs__rosidl_generator_py.so\x1b[0m\n'}
+[15.010378] (-) TimerEvent: {}
+[15.071560] (msgs) StdoutLine: {'line': b'[ 91%] Built target msgs__rosidl_generator_py\n'}
+[15.109720] (msgs) StdoutLine: {'line': b'[ 94%] \x1b[32mBuilding C object CMakeFiles/msgs_s__rosidl_typesupport_introspection_c.dir/rosidl_generator_py/msgs/_msgs_s.ep.rosidl_typesupport_introspection_c.c.o\x1b[0m\n'}
+[15.110114] (msgs) StdoutLine: {'line': b'[ 94%] \x1b[32mBuilding C object CMakeFiles/msgs_s__rosidl_typesupport_fastrtps_c.dir/rosidl_generator_py/msgs/_msgs_s.ep.rosidl_typesupport_fastrtps_c.c.o\x1b[0m\n'}
+[15.110655] (-) TimerEvent: {}
+[15.111745] (msgs) StdoutLine: {'line': b'[ 95%] \x1b[32mBuilding C object CMakeFiles/msgs_s__rosidl_typesupport_c.dir/rosidl_generator_py/msgs/_msgs_s.ep.rosidl_typesupport_c.c.o\x1b[0m\n'}
+[15.210837] (-) TimerEvent: {}
+[15.311262] (-) TimerEvent: {}
+[15.317382] (msgs) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/msgs/msgs_s__rosidl_typesupport_introspection_c.so\x1b[0m\n'}
+[15.317866] (msgs) StdoutLine: {'line': b'[ 98%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/msgs/msgs_s__rosidl_typesupport_fastrtps_c.so\x1b[0m\n'}
+[15.318021] (msgs) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking C shared module rosidl_generator_py/msgs/msgs_s__rosidl_typesupport_c.so\x1b[0m\n'}
+[15.376922] (msgs) StdoutLine: {'line': b'[100%] Built target msgs_s__rosidl_typesupport_introspection_c\n'}
+[15.377238] (msgs) StdoutLine: {'line': b'[100%] Built target msgs_s__rosidl_typesupport_c\n'}
+[15.377746] (msgs) StdoutLine: {'line': b'[100%] Built target msgs_s__rosidl_typesupport_fastrtps_c\n'}
+[15.400501] (msgs) CommandEnded: {'returncode': 0}
+[15.401707] (msgs) JobProgress: {'identifier': 'msgs', 'progress': 'install'}
+[15.402014] (msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/arjuna/KRSRI2026/src/build/msgs'], 'cwd': '/home/arjuna/KRSRI2026/src/build/msgs', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/2311-2-arjuna-desktop_TIME3360879', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'arjuna', 'ROS_PACKAGE_PATH': '/home/arjuna/KRSRI2026/install/msgs/share', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib:/home/arjuna/KRSRI2026/install/micro_ros_agent/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arjuna', 'OLDPWD': '/home/arjuna/KRSRI2026', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2051', 'SYSTEMD_EXEC_PID': '2311', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '7617', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/arjuna/KRSRI2026/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'arjuna', 'JOURNAL_STREAM': '8:19539', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/pkgconfig', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'arjuna', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/arjuna-desktop:@/tmp/.ICE-unix/2276,unix/arjuna-desktop:/tmp/.ICE-unix/2276', 'INVOCATION_ID': 'b6fc014000ee42a7af09a2e0f10a1400', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.XHKFN3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/sensor:/home/arjuna/KRSRI2026/install/rplidar_ros:/home/arjuna/KRSRI2026/install/micro_ros_agent:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:39733330-641d-4a69-af5d-ac5fea47de96', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/arjuna/KRSRI2026/src/build/msgs', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/sensor:/home/arjuna/KRSRI2026/install/rplidar_ros:/home/arjuna/KRSRI2026/install/msgs:/home/arjuna/KRSRI2026/install/micro_ros_agent:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[15.411348] (-) TimerEvent: {}
+[15.422534] (msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[15.422876] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/ament_index/resource_index/rosidl_interfaces/msgs\n'}
+[15.423196] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/msg/Cmps.json\n'}
+[15.423420] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/msg/Tof.json\n'}
+[15.423601] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/msg/Wallpid.json\n'}
+[15.423778] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/msg/Jalan.json\n'}
+[15.423924] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/msg/Lengan.json\n'}
+[15.424096] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs\n'}
+[15.424288] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg\n'}
+[15.424402] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/lengan.h\n'}
+[15.424540] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/wallpid.h\n'}
+[15.424679] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/cmps.h\n'}
+[15.424794] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/jalan.h\n'}
+[15.424906] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/tof.h\n'}
+[15.425046] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[15.425167] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail\n'}
+[15.425321] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/lengan__type_support.c\n'}
+[15.425440] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/lengan__struct.h\n'}
+[15.425571] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/jalan__description.c\n'}
+[15.425693] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/tof__struct.h\n'}
+[15.425822] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/cmps__description.c\n'}
+[15.425940] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/wallpid__functions.h\n'}
+[15.426081] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/jalan__functions.h\n'}
+[15.426218] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/cmps__type_support.h\n'}
+[15.426354] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/jalan__functions.c\n'}
+[15.426488] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/lengan__description.c\n'}
+[15.426618] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/tof__description.c\n'}
+[15.426744] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/jalan__type_support.h\n'}
+[15.426868] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/cmps__type_support.c\n'}
+[15.426995] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/wallpid__functions.c\n'}
+[15.427130] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/tof__functions.c\n'}
+[15.427287] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/cmps__functions.c\n'}
+[15.427423] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/lengan__type_support.h\n'}
+[15.427546] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/tof__type_support.c\n'}
+[15.427673] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/tof__type_support.h\n'}
+[15.427797] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/tof__functions.h\n'}
+[15.427928] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/jalan__type_support.c\n'}
+[15.428053] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/jalan__struct.h\n'}
+[15.428177] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/lengan__functions.c\n'}
+[15.428324] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/wallpid__struct.h\n'}
+[15.428468] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/wallpid__description.c\n'}
+[15.428596] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/lengan__functions.h\n'}
+[15.428718] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/wallpid__type_support.c\n'}
+[15.428852] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/wallpid__type_support.h\n'}
+[15.428972] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/cmps__functions.h\n'}
+[15.429135] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/cmps__struct.h\n'}
+[15.429394] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/environment/library_path.sh\n'}
+[15.429563] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/environment/library_path.dsv\n'}
+[15.429810] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/libmsgs__rosidl_generator_c.so\n'}
+[15.430445] (msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/arjuna/KRSRI2026/src/install/msgs/lib/libmsgs__rosidl_generator_c.so" to ""\n'}
+[15.430600] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs\n'}
+[15.430706] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg\n'}
+[15.430811] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[15.430918] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail\n'}
+[15.431007] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/tof__rosidl_typesupport_fastrtps_c.h\n'}
+[15.431129] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/lengan__rosidl_typesupport_fastrtps_c.h\n'}
+[15.431223] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/cmps__rosidl_typesupport_fastrtps_c.h\n'}
+[15.431336] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/jalan__rosidl_typesupport_fastrtps_c.h\n'}
+[15.431443] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/wallpid__rosidl_typesupport_fastrtps_c.h\n'}
+[15.431566] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/libmsgs__rosidl_typesupport_fastrtps_c.so\n'}
+[15.432139] (msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/arjuna/KRSRI2026/src/install/msgs/lib/libmsgs__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[15.432264] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs\n'}
+[15.432395] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg\n'}
+[15.432483] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[15.432605] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail\n'}
+[15.432695] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/lengan__type_support.c\n'}
+[15.432801] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/tof__rosidl_typesupport_introspection_c.h\n'}
+[15.432902] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/cmps__rosidl_typesupport_introspection_c.h\n'}
+[15.433011] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/cmps__type_support.c\n'}
+[15.433108] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/tof__type_support.c\n'}
+[15.433271] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/jalan__type_support.c\n'}
+[15.433423] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/jalan__rosidl_typesupport_introspection_c.h\n'}
+[15.433547] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/wallpid__rosidl_typesupport_introspection_c.h\n'}
+[15.433671] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/wallpid__type_support.c\n'}
+[15.433828] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/lengan__rosidl_typesupport_introspection_c.h\n'}
+[15.434023] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/libmsgs__rosidl_typesupport_introspection_c.so\n'}
+[15.434638] (msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/arjuna/KRSRI2026/src/install/msgs/lib/libmsgs__rosidl_typesupport_introspection_c.so" to ""\n'}
+[15.434756] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/libmsgs__rosidl_typesupport_c.so\n'}
+[15.435290] (msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/arjuna/KRSRI2026/src/install/msgs/lib/libmsgs__rosidl_typesupport_c.so" to ""\n'}
+[15.435447] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs\n'}
+[15.435562] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg\n'}
+[15.435663] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/wallpid.hpp\n'}
+[15.435749] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/tof.hpp\n'}
+[15.435857] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[15.436188] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/lengan.hpp\n'}
+[15.436377] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/cmps.hpp\n'}
+[15.436493] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/jalan.hpp\n'}
+[15.436597] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail\n'}
+[15.436710] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/jalan__traits.hpp\n'}
+[15.436813] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/lengan__struct.hpp\n'}
+[15.436912] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/tof__traits.hpp\n'}
+[15.436997] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/jalan__builder.hpp\n'}
+[15.437085] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/tof__struct.hpp\n'}
+[15.437210] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/wallpid__traits.hpp\n'}
+[15.437326] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/jalan__struct.hpp\n'}
+[15.437413] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/cmps__type_support.hpp\n'}
+[15.437525] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/jalan__type_support.hpp\n'}
+[15.437632] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/cmps__builder.hpp\n'}
+[15.437742] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/tof__builder.hpp\n'}
+[15.437850] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/cmps__struct.hpp\n'}
+[15.437958] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/lengan__builder.hpp\n'}
+[15.438060] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/cmps__traits.hpp\n'}
+[15.438215] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/wallpid__type_support.hpp\n'}
+[15.438375] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/wallpid__builder.hpp\n'}
+[15.438503] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/wallpid__struct.hpp\n'}
+[15.438613] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/lengan__traits.hpp\n'}
+[15.438754] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/tof__type_support.hpp\n'}
+[15.438882] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/lengan__type_support.hpp\n'}
+[15.439063] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs\n'}
+[15.439210] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg\n'}
+[15.439308] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[15.439415] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail\n'}
+[15.439529] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/cmps__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[15.439633] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/tof__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[15.439739] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/wallpid__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[15.439844] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/dds_fastrtps\n'}
+[15.439979] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/jalan__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[15.440111] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/lengan__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[15.440347] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/libmsgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[15.441036] (msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/arjuna/KRSRI2026/src/install/msgs/lib/libmsgs__rosidl_typesupport_fastrtps_cpp.so" to ""\n'}
+[15.441164] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs\n'}
+[15.441297] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg\n'}
+[15.441389] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail\n'}
+[15.441489] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/lengan__rosidl_typesupport_introspection_cpp.hpp\n'}
+[15.441597] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/wallpid__rosidl_typesupport_introspection_cpp.hpp\n'}
+[15.441680] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/tof__rosidl_typesupport_introspection_cpp.hpp\n'}
+[15.441791] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/wallpid__type_support.cpp\n'}
+[15.441904] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/tof__type_support.cpp\n'}
+[15.442012] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/cmps__type_support.cpp\n'}
+[15.442112] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/jalan__type_support.cpp\n'}
+[15.442269] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/cmps__rosidl_typesupport_introspection_cpp.hpp\n'}
+[15.442410] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/jalan__rosidl_typesupport_introspection_cpp.hpp\n'}
+[15.442532] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/include/msgs/msgs/msg/detail/lengan__type_support.cpp\n'}
+[15.442743] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/libmsgs__rosidl_typesupport_introspection_cpp.so\n'}
+[15.443457] (msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/arjuna/KRSRI2026/src/install/msgs/lib/libmsgs__rosidl_typesupport_introspection_cpp.so" to ""\n'}
+[15.443571] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/libmsgs__rosidl_typesupport_cpp.so\n'}
+[15.444195] (msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/arjuna/KRSRI2026/src/install/msgs/lib/libmsgs__rosidl_typesupport_cpp.so" to ""\n'}
+[15.444335] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/environment/pythonpath.sh\n'}
+[15.444447] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/environment/pythonpath.dsv\n'}
+[15.444616] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs-0.0.0-py3.12.egg-info\n'}
+[15.444803] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[15.444975] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[15.445137] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[15.445318] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[15.445540] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs\n'}
+[15.445717] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msgs_s__rosidl_typesupport_c.so\n'}
+[15.445998] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[15.446316] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msg\n'}
+[15.446506] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msg/_lengan_s.c\n'}
+[15.446670] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msg/_tof.py\n'}
+[15.446825] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msg/_lengan.py\n'}
+[15.446960] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msg/_wallpid.py\n'}
+[15.447118] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msg/_jalan.py\n'}
+[15.447297] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msg/_tof_s.c\n'}
+[15.447455] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msg/__init__.py\n'}
+[15.447653] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msg/_wallpid_s.c\n'}
+[15.447864] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msg/_cmps.py\n'}
+[15.448041] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msg/_jalan_s.c\n'}
+[15.448367] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msg/_cmps_s.c\n'}
+[15.448577] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[15.448828] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/__init__.py\n'}
+[15.448924] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[15.449051] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[15.449159] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[15.510411] (msgs) StdoutLine: {'line': b"Listing '/home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs'...\n"}
+[15.510698] (msgs) StdoutLine: {'line': b"Compiling '/home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/__init__.py'...\n"}
+[15.510807] (msgs) StdoutLine: {'line': b"Listing '/home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msg'...\n"}
+[15.510925] (msgs) StdoutLine: {'line': b"Compiling '/home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msg/__init__.py'...\n"}
+[15.511037] (msgs) StdoutLine: {'line': b"Compiling '/home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msg/_cmps.py'...\n"}
+[15.511137] (msgs) StdoutLine: {'line': b"Compiling '/home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msg/_jalan.py'...\n"}
+[15.511293] (msgs) StdoutLine: {'line': b"Compiling '/home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msg/_lengan.py'...\n"}
+[15.511396] (-) TimerEvent: {}
+[15.511538] (msgs) StdoutLine: {'line': b"Compiling '/home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msg/_tof.py'...\n"}
+[15.511644] (msgs) StdoutLine: {'line': b"Compiling '/home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msg/_wallpid.py'...\n"}
+[15.528677] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[15.529270] (msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msgs_s__rosidl_typesupport_fastrtps_c.so" to ""\n'}
+[15.529658] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[15.530257] (msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msgs_s__rosidl_typesupport_introspection_c.so" to ""\n'}
+[15.530616] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msgs_s__rosidl_typesupport_c.so\n'}
+[15.531163] (msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages/msgs/msgs_s__rosidl_typesupport_c.so" to ""\n'}
+[15.531321] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/lib/libmsgs__rosidl_generator_py.so\n'}
+[15.531997] (msgs) StdoutLine: {'line': b'-- Set non-toolchain portion of runtime path of "/home/arjuna/KRSRI2026/src/install/msgs/lib/libmsgs__rosidl_generator_py.so" to ""\n'}
+[15.532186] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/msg/Cmps.idl\n'}
+[15.532376] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/msg/Tof.idl\n'}
+[15.532515] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/msg/Wallpid.idl\n'}
+[15.532667] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/msg/Jalan.idl\n'}
+[15.532841] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/msg/Lengan.idl\n'}
+[15.533014] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/msg/Cmps.msg\n'}
+[15.533188] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/msg/Tof.msg\n'}
+[15.533369] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/msg/Wallpid.msg\n'}
+[15.533539] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/msg/Jalan.msg\n'}
+[15.533707] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/msg/Lengan.msg\n'}
+[15.533964] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/ament_index/resource_index/package_run_dependencies/msgs\n'}
+[15.534217] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/ament_index/resource_index/parent_prefix_path/msgs\n'}
+[15.534420] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/environment/ament_prefix_path.sh\n'}
+[15.534612] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/environment/ament_prefix_path.dsv\n'}
+[15.534795] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/environment/path.sh\n'}
+[15.534971] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/environment/path.dsv\n'}
+[15.535165] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/local_setup.bash\n'}
+[15.535390] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/local_setup.sh\n'}
+[15.535581] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/local_setup.zsh\n'}
+[15.535760] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/local_setup.dsv\n'}
+[15.536174] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/package.dsv\n'}
+[15.536367] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/ament_index/resource_index/packages/msgs\n'}
+[15.536503] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/export_msgs__rosidl_generator_cExport.cmake\n'}
+[15.536738] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/export_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[15.536940] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/export_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[15.537134] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/export_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[15.537347] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[15.538097] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[15.538326] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/msgs__rosidl_typesupport_cExport.cmake\n'}
+[15.538492] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[15.540881] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/export_msgs__rosidl_generator_cppExport.cmake\n'}
+[15.541157] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/export_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[15.541307] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/export_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[15.541422] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[15.541535] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[15.541639] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/msgs__rosidl_typesupport_cppExport.cmake\n'}
+[15.542271] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[15.542431] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/export_msgs__rosidl_generator_pyExport.cmake\n'}
+[15.542553] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/export_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[15.543274] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[15.543407] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[15.543496] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[15.543580] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[15.543661] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[15.543761] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[15.543845] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[15.543927] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/msgsConfig.cmake\n'}
+[15.544810] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake/msgsConfig-version.cmake\n'}
+[15.544962] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/src/install/msgs/share/msgs/package.xml\n'}
+[15.546599] (msgs) CommandEnded: {'returncode': 0}
+[15.569029] (msgs) JobEnded: {'identifier': 'msgs', 'rc': 0}
+[15.570342] (aktuator) JobStarted: {'identifier': 'aktuator'}
+[15.580532] (hexapod_sensor) JobStarted: {'identifier': 'hexapod_sensor'}
+[15.592618] (aktuator) JobProgress: {'identifier': 'aktuator', 'progress': 'cmake'}
+[15.594481] (aktuator) Command: {'cmd': ['/usr/bin/cmake', '/home/arjuna/KRSRI2026/src/aktuator', '-DCMAKE_INSTALL_PREFIX=/home/arjuna/KRSRI2026/src/install/aktuator'], 'cwd': '/home/arjuna/KRSRI2026/src/build/aktuator', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/2311-2-arjuna-desktop_TIME3360879', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'arjuna', 'ROS_PACKAGE_PATH': '/home/arjuna/KRSRI2026/src/install/msgs/share:/home/arjuna/KRSRI2026/install/msgs/share', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arjuna/KRSRI2026/src/install/msgs/lib:/home/arjuna/KRSRI2026/install/msgs/lib:/home/arjuna/KRSRI2026/install/micro_ros_agent/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arjuna', 'OLDPWD': '/home/arjuna/KRSRI2026', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2051', 'SYSTEMD_EXEC_PID': '2311', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '7617', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/arjuna/KRSRI2026/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'arjuna', 'JOURNAL_STREAM': '8:19539', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/arjuna/KRSRI2026/src/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/src/install/msgs/lib/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/pkgconfig', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'arjuna', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/arjuna-desktop:@/tmp/.ICE-unix/2276,unix/arjuna-desktop:/tmp/.ICE-unix/2276', 'INVOCATION_ID': 'b6fc014000ee42a7af09a2e0f10a1400', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.XHKFN3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/sensor:/home/arjuna/KRSRI2026/install/rplidar_ros:/home/arjuna/KRSRI2026/install/micro_ros_agent:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:39733330-641d-4a69-af5d-ac5fea47de96', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/arjuna/KRSRI2026/src/build/aktuator', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy:/home/arjuna/KRSRI2026/src/install/msgs:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/sensor:/home/arjuna/KRSRI2026/install/rplidar_ros:/home/arjuna/KRSRI2026/install/msgs:/home/arjuna/KRSRI2026/install/micro_ros_agent:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[15.606927] (hexapod_sensor) JobProgress: {'identifier': 'hexapod_sensor', 'progress': 'cmake'}
+[15.607680] (hexapod_sensor) Command: {'cmd': ['/usr/bin/cmake', '/home/arjuna/KRSRI2026/src/sensor', '-DCMAKE_INSTALL_PREFIX=/home/arjuna/KRSRI2026/src/install/hexapod_sensor'], 'cwd': '/home/arjuna/KRSRI2026/src/build/hexapod_sensor', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/2311-2-arjuna-desktop_TIME3360879', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'arjuna', 'ROS_PACKAGE_PATH': '/home/arjuna/KRSRI2026/src/install/msgs/share:/home/arjuna/KRSRI2026/install/msgs/share', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arjuna/KRSRI2026/src/install/msgs/lib:/home/arjuna/KRSRI2026/install/msgs/lib:/home/arjuna/KRSRI2026/install/micro_ros_agent/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arjuna', 'OLDPWD': '/home/arjuna/KRSRI2026', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2051', 'SYSTEMD_EXEC_PID': '2311', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '7617', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/arjuna/KRSRI2026/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'arjuna', 'JOURNAL_STREAM': '8:19539', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/arjuna/KRSRI2026/src/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/src/install/msgs/lib/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/pkgconfig', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'arjuna', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/arjuna-desktop:@/tmp/.ICE-unix/2276,unix/arjuna-desktop:/tmp/.ICE-unix/2276', 'INVOCATION_ID': 'b6fc014000ee42a7af09a2e0f10a1400', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.XHKFN3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/sensor:/home/arjuna/KRSRI2026/install/rplidar_ros:/home/arjuna/KRSRI2026/install/micro_ros_agent:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:39733330-641d-4a69-af5d-ac5fea47de96', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/arjuna/KRSRI2026/src/build/hexapod_sensor', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy:/home/arjuna/KRSRI2026/src/install/msgs:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/sensor:/home/arjuna/KRSRI2026/install/rplidar_ros:/home/arjuna/KRSRI2026/install/msgs:/home/arjuna/KRSRI2026/install/micro_ros_agent:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[15.611501] (-) TimerEvent: {}
+[15.711993] (-) TimerEvent: {}
+[15.731302] (aktuator) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[15.734105] (hexapod_sensor) StdoutLine: {'line': b'-- The C compiler identification is GNU 13.3.0\n'}
+[15.813445] (-) TimerEvent: {}
+[15.890574] (hexapod_sensor) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[15.891740] (aktuator) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 13.3.0\n'}
+[15.913549] (-) TimerEvent: {}
+[15.923306] (hexapod_sensor) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[15.925371] (aktuator) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[16.013705] (-) TimerEvent: {}
+[16.114198] (-) TimerEvent: {}
+[16.130512] (aktuator) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[16.131798] (hexapod_sensor) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[16.145539] (aktuator) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[16.145906] (aktuator) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[16.146515] (aktuator) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[16.146727] (hexapod_sensor) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[16.147053] (hexapod_sensor) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[16.147645] (hexapod_sensor) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[16.161396] (aktuator) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[16.161718] (hexapod_sensor) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[16.214299] (-) TimerEvent: {}
+[16.314773] (-) TimerEvent: {}
+[16.358413] (aktuator) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[16.360123] (hexapod_sensor) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[16.373006] (aktuator) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[16.373428] (aktuator) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[16.374147] (aktuator) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[16.374938] (hexapod_sensor) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[16.375385] (hexapod_sensor) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[16.376094] (hexapod_sensor) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[16.377218] (aktuator) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[16.378963] (hexapod_sensor) StdoutLine: {'line': b'-- Found ament_cmake: 2.5.5 (/opt/ros/jazzy/share/ament_cmake/cmake)\n'}
+[16.414873] (-) TimerEvent: {}
+[16.515258] (-) TimerEvent: {}
+[16.615751] (-) TimerEvent: {}
+[16.693331] (aktuator) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[16.693724] (hexapod_sensor) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter \n'}
+[16.715853] (-) TimerEvent: {}
+[16.816310] (-) TimerEvent: {}
+[16.875789] (hexapod_sensor) StdoutLine: {'line': b'-- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[16.876319] (aktuator) StdoutLine: {'line': b'-- Found rclcpp: 28.1.16 (/opt/ros/jazzy/share/rclcpp/cmake)\n'}
+[16.916416] (-) TimerEvent: {}
+[16.926194] (hexapod_sensor) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[16.926563] (aktuator) StdoutLine: {'line': b'-- Found rosidl_generator_c: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)\n'}
+[16.943944] (hexapod_sensor) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[16.944308] (aktuator) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 4.6.7 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)\n'}
+[16.965110] (hexapod_sensor) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[16.965407] (aktuator) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[16.989045] (hexapod_sensor) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[16.989296] (aktuator) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[17.016511] (-) TimerEvent: {}
+[17.090602] (hexapod_sensor) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[17.090865] (aktuator) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 7.3.3 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)\n'}
+[17.094152] (hexapod_sensor) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[17.094355] (aktuator) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)\n'}
+[17.116607] (-) TimerEvent: {}
+[17.216957] (-) TimerEvent: {}
+[17.244529] (aktuator) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[17.244853] (hexapod_sensor) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/aarch64-linux-gnu/libcrypto.so (found version "3.0.13")  \n'}
+[17.273820] (hexapod_sensor) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[17.274875] (aktuator) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") \n'}
+[17.312540] (hexapod_sensor) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[17.313078] (aktuator) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[17.317064] (-) TimerEvent: {}
+[17.411483] (hexapod_sensor) StdoutLine: {'line': b'-- Found msgs: 0.0.0 (/home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake)\n'}
+[17.411775] (aktuator) StdoutLine: {'line': b'-- Found msgs: 0.0.0 (/home/arjuna/KRSRI2026/src/install/msgs/share/msgs/cmake)\n'}
+[17.417154] (-) TimerEvent: {}
+[17.519293] (-) TimerEvent: {}
+[17.614188] (aktuator) StdoutLine: {'line': b'-- Configuring done (2.0s)\n'}
+[17.617320] (hexapod_sensor) StdoutLine: {'line': b'-- Configuring done (2.0s)\n'}
+[17.619372] (-) TimerEvent: {}
+[17.634885] (hexapod_sensor) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[17.635176] (aktuator) StdoutLine: {'line': b'-- Generating done (0.0s)\n'}
+[17.641123] (hexapod_sensor) StdoutLine: {'line': b'-- Build files have been written to: /home/arjuna/KRSRI2026/src/build/hexapod_sensor\n'}
+[17.641521] (aktuator) StdoutLine: {'line': b'-- Build files have been written to: /home/arjuna/KRSRI2026/src/build/aktuator\n'}
+[17.664021] (aktuator) CommandEnded: {'returncode': 0}
+[17.665103] (aktuator) JobProgress: {'identifier': 'aktuator', 'progress': 'build'}
+[17.666290] (aktuator) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/arjuna/KRSRI2026/src/build/aktuator', '--', '-j4', '-l4'], 'cwd': '/home/arjuna/KRSRI2026/src/build/aktuator', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/2311-2-arjuna-desktop_TIME3360879', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'arjuna', 'ROS_PACKAGE_PATH': '/home/arjuna/KRSRI2026/src/install/msgs/share:/home/arjuna/KRSRI2026/install/msgs/share', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arjuna/KRSRI2026/src/install/msgs/lib:/home/arjuna/KRSRI2026/install/msgs/lib:/home/arjuna/KRSRI2026/install/micro_ros_agent/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arjuna', 'OLDPWD': '/home/arjuna/KRSRI2026', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2051', 'SYSTEMD_EXEC_PID': '2311', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '7617', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/arjuna/KRSRI2026/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'arjuna', 'JOURNAL_STREAM': '8:19539', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/arjuna/KRSRI2026/src/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/src/install/msgs/lib/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/pkgconfig', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'arjuna', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/arjuna-desktop:@/tmp/.ICE-unix/2276,unix/arjuna-desktop:/tmp/.ICE-unix/2276', 'INVOCATION_ID': 'b6fc014000ee42a7af09a2e0f10a1400', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.XHKFN3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/sensor:/home/arjuna/KRSRI2026/install/rplidar_ros:/home/arjuna/KRSRI2026/install/micro_ros_agent:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:39733330-641d-4a69-af5d-ac5fea47de96', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/arjuna/KRSRI2026/src/build/aktuator', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy:/home/arjuna/KRSRI2026/src/install/msgs:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/sensor:/home/arjuna/KRSRI2026/install/rplidar_ros:/home/arjuna/KRSRI2026/install/msgs:/home/arjuna/KRSRI2026/install/micro_ros_agent:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[17.667944] (hexapod_sensor) CommandEnded: {'returncode': 0}
+[17.668694] (hexapod_sensor) JobProgress: {'identifier': 'hexapod_sensor', 'progress': 'build'}
+[17.669928] (hexapod_sensor) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/arjuna/KRSRI2026/src/build/hexapod_sensor', '--', '-j4', '-l4'], 'cwd': '/home/arjuna/KRSRI2026/src/build/hexapod_sensor', 'env': OrderedDict({'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/2311-2-arjuna-desktop_TIME3360879', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'USER': 'arjuna', 'ROS_PACKAGE_PATH': '/home/arjuna/KRSRI2026/src/install/msgs/share:/home/arjuna/KRSRI2026/install/msgs/share', 'XDG_SESSION_TYPE': 'wayland', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arjuna/KRSRI2026/src/install/msgs/lib:/home/arjuna/KRSRI2026/install/msgs/lib:/home/arjuna/KRSRI2026/install/micro_ros_agent/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arjuna', 'OLDPWD': '/home/arjuna/KRSRI2026', 'DESKTOP_SESSION': 'ubuntu', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'GTK_MODULES': 'gail:atk-bridge', 'MANAGERPID': '2051', 'SYSTEMD_EXEC_PID': '2311', 'GSM_SKIP_SSH_AGENT_WORKAROUND': 'true', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/run/user/1000/bus', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator25ef4b219e3b005583550f2b0f9f990c3', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '7617', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'IM_CONFIG_PHASE': '1', 'WAYLAND_DISPLAY': 'wayland-0', 'COLCON_PREFIX_PATH': '/home/arjuna/KRSRI2026/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'arjuna', 'JOURNAL_STREAM': '8:19539', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/arjuna/KRSRI2026/src/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/src/install/msgs/lib/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/pkgconfig', 'MEMORY_PRESSURE_WATCH': '/sys/fs/cgroup/user.slice/user-1000.slice/user@1000.service/session.slice/org.gnome.Shell@wayland.service/memory.pressure', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'arjuna', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin', 'SESSION_MANAGER': 'local/arjuna-desktop:@/tmp/.ICE-unix/2276,unix/arjuna-desktop:/tmp/.ICE-unix/2276', 'INVOCATION_ID': 'b6fc014000ee42a7af09a2e0f10a1400', 'XDG_MENU_PREFIX': 'gnome-', 'GNOME_SETUP_DISPLAY': ':1', 'XDG_RUNTIME_DIR': '/run/user/1000', 'DISPLAY': ':0', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'XMODIFIERS': '@im=ibus', 'XDG_SESSION_DESKTOP': 'ubuntu', 'XAUTHORITY': '/run/user/1000/.mutter-Xwaylandauth.XHKFN3', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'SSH_AUTH_SOCK': '/run/user/1000/keyring/ssh', 'AMENT_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/sensor:/home/arjuna/KRSRI2026/install/rplidar_ros:/home/arjuna/KRSRI2026/install/micro_ros_agent:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:39733330-641d-4a69-af5d-ac5fea47de96', 'QT_ACCESSIBILITY': '1', 'GDMSESSION': 'ubuntu', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/arjuna/KRSRI2026/src/build/hexapod_sensor', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu:/usr/share/gnome:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arjuna/KRSRI2026/src/install/msgs/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'MEMORY_PRESSURE_WRITE': 'c29tZSAyMDAwMDAgMjAwMDAwMAA=', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/opt/ros/jazzy:/home/arjuna/KRSRI2026/src/install/msgs:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/sensor:/home/arjuna/KRSRI2026/install/rplidar_ros:/home/arjuna/KRSRI2026/install/msgs:/home/arjuna/KRSRI2026/install/micro_ros_agent:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor'}), 'shell': False}
+[17.719505] (-) TimerEvent: {}
+[17.763564] (aktuator) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o\x1b[0m\n'}
+[17.763940] (hexapod_sensor) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/sensor_uart_node.dir/src/allsensor.cpp.o\x1b[0m\n'}
+[17.819616] (-) TimerEvent: {}
+[17.921301] (-) TimerEvent: {}
+[18.021669] (-) TimerEvent: {}
+[18.122086] (-) TimerEvent: {}
+[18.222526] (-) TimerEvent: {}
+[18.323008] (-) TimerEvent: {}
+[18.423496] (-) TimerEvent: {}
+[18.523922] (-) TimerEvent: {}
+[18.624375] (-) TimerEvent: {}
+[18.724815] (-) TimerEvent: {}
+[18.825238] (-) TimerEvent: {}
+[18.925644] (-) TimerEvent: {}
+[19.026076] (-) TimerEvent: {}
+[19.126535] (-) TimerEvent: {}
+[19.226964] (-) TimerEvent: {}
+[19.327455] (-) TimerEvent: {}
+[19.430529] (-) TimerEvent: {}
+[19.530978] (-) TimerEvent: {}
+[19.631473] (-) TimerEvent: {}
+[19.731897] (-) TimerEvent: {}
+[19.832371] (-) TimerEvent: {}
+[19.932798] (-) TimerEvent: {}
+[20.033275] (-) TimerEvent: {}
+[20.133799] (-) TimerEvent: {}
+[20.234485] (-) TimerEvent: {}
+[20.334987] (-) TimerEvent: {}
+[20.435474] (-) TimerEvent: {}
+[20.535987] (-) TimerEvent: {}
+[20.639500] (-) TimerEvent: {}
+[20.742398] (-) TimerEvent: {}
+[20.843006] (-) TimerEvent: {}
+[20.943658] (-) TimerEvent: {}
+[21.044282] (-) TimerEvent: {}
+[21.144952] (-) TimerEvent: {}
+[21.248721] (-) TimerEvent: {}
+[21.349160] (-) TimerEvent: {}
+[21.449600] (-) TimerEvent: {}
+[21.550027] (-) TimerEvent: {}
+[21.650487] (-) TimerEvent: {}
+[21.731482] (aktuator) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arjuna/KRSRI2026/src/aktuator/src/aktuator.cpp:\x1b[m\x1b[K In member function \xe2\x80\x98\x1b[01m\x1b[Kvoid ActuatorNode::\x1b[01;32m\x1b[KsendData\x1b[m\x1b[K()\x1b[m\x1b[K\xe2\x80\x99:\n'}
+[21.731861] (aktuator) StderrLine: {'line': b'\x1b[01m\x1b[K/home/arjuna/KRSRI2026/src/aktuator/src/aktuator.cpp:127:26:\x1b[m\x1b[K \x1b[01;31m\x1b[Kerror: \x1b[m\x1b[Kno matching function for call to \xe2\x80\x98\x1b[01m\x1b[KLibSerial::SerialPort::Write(char*, int)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[21.731975] (aktuator) StderrLine: {'line': b'  127 |             \x1b[01;31m\x1b[Kserial_.Write(reinterpret_cast<char*>(tx_buffer_), 19)\x1b[m\x1b[K;\n'}
+[21.732065] (aktuator) StderrLine: {'line': b'      |             \x1b[01;31m\x1b[K~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\x1b[m\x1b[K\n'}
+[21.732152] (aktuator) StderrLine: {'line': b'In file included from \x1b[01m\x1b[K/home/arjuna/KRSRI2026/src/aktuator/src/aktuator.cpp:6\x1b[m\x1b[K:\n'}
+[21.732273] (aktuator) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/libserial/SerialPort.h:390:14:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kvoid LibSerial::SerialPort::\x1b[01;32m\x1b[KWrite\x1b[m\x1b[K(const LibSerial::DataBuffer&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[21.732373] (aktuator) StderrLine: {'line': b'  390 |         void \x1b[01;36m\x1b[KWrite\x1b[m\x1b[K(const DataBuffer& dataBuffer) ;\n'}
+[21.732458] (aktuator) StderrLine: {'line': b'      |              \x1b[01;36m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[21.734260] (aktuator) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/libserial/SerialPort.h:390:14:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 1 argument, 2 provided\n'}
+[21.734575] (aktuator) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/libserial/SerialPort.h:396:14:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[Kcandidate: \xe2\x80\x98\x1b[01m\x1b[Kvoid LibSerial::SerialPort::\x1b[01;32m\x1b[KWrite\x1b[m\x1b[K(const std::string&)\x1b[m\x1b[K\xe2\x80\x99\n'}
+[21.734710] (aktuator) StderrLine: {'line': b'  396 |         void \x1b[01;36m\x1b[KWrite\x1b[m\x1b[K(const std::string& dataString) ;\n'}
+[21.734813] (aktuator) StderrLine: {'line': b'      |              \x1b[01;36m\x1b[K^~~~~\x1b[m\x1b[K\n'}
+[21.734906] (aktuator) StderrLine: {'line': b'\x1b[01m\x1b[K/usr/include/libserial/SerialPort.h:396:14:\x1b[m\x1b[K \x1b[01;36m\x1b[Knote: \x1b[m\x1b[K  candidate expects 1 argument, 2 provided\n'}
+[21.750588] (-) TimerEvent: {}
+[21.850989] (-) TimerEvent: {}
+[21.954071] (-) TimerEvent: {}
+[22.059511] (-) TimerEvent: {}
+[22.162546] (-) TimerEvent: {}
+[22.265530] (-) TimerEvent: {}
+[22.365956] (-) TimerEvent: {}
+[22.466440] (-) TimerEvent: {}
+[22.567006] (-) TimerEvent: {}
+[22.671694] (-) TimerEvent: {}
+[22.772139] (-) TimerEvent: {}
+[22.872754] (-) TimerEvent: {}
+[22.973444] (-) TimerEvent: {}
+[23.074036] (-) TimerEvent: {}
+[23.174656] (-) TimerEvent: {}
+[23.275291] (-) TimerEvent: {}
+[23.380562] (-) TimerEvent: {}
+[23.482894] (-) TimerEvent: {}
+[23.583476] (-) TimerEvent: {}
+[23.684047] (-) TimerEvent: {}
+[23.784629] (-) TimerEvent: {}
+[23.885242] (-) TimerEvent: {}
+[23.985821] (-) TimerEvent: {}
+[24.086586] (-) TimerEvent: {}
+[24.189331] (-) TimerEvent: {}
+[24.289812] (-) TimerEvent: {}
+[24.390571] (-) TimerEvent: {}
+[24.491145] (-) TimerEvent: {}
+[24.591742] (-) TimerEvent: {}
+[24.692341] (-) TimerEvent: {}
+[24.793383] (-) TimerEvent: {}
+[24.894673] (-) TimerEvent: {}
+[24.995171] (-) TimerEvent: {}
+[25.095806] (-) TimerEvent: {}
+[25.197325] (-) TimerEvent: {}
+[25.300526] (-) TimerEvent: {}
+[25.403239] (-) TimerEvent: {}
+[25.506596] (-) TimerEvent: {}
+[25.611854] (-) TimerEvent: {}
+[25.712421] (-) TimerEvent: {}
+[25.813172] (-) TimerEvent: {}
+[25.914103] (-) TimerEvent: {}
+[26.015143] (-) TimerEvent: {}
+[26.115688] (-) TimerEvent: {}
+[26.216116] (-) TimerEvent: {}
+[26.317544] (-) TimerEvent: {}
+[26.418150] (-) TimerEvent: {}
+[26.518656] (-) TimerEvent: {}
+[26.619258] (-) TimerEvent: {}
+[26.719643] (-) TimerEvent: {}
+[26.821471] (-) TimerEvent: {}
+[26.923577] (-) TimerEvent: {}
+[27.024155] (-) TimerEvent: {}
+[27.124768] (-) TimerEvent: {}
+[27.225368] (-) TimerEvent: {}
+[27.299486] (aktuator) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/actuator_uart_node.dir/build.make:76: CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o] Error 1\n'}
+[27.300113] (aktuator) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/actuator_uart_node.dir/all] Error 2\n'}
+[27.300402] (aktuator) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[27.303965] (aktuator) CommandEnded: {'returncode': 2}
+[27.312003] (aktuator) JobEnded: {'identifier': 'aktuator', 'rc': 2}
+[27.325622] (-) TimerEvent: {}
+[27.426181] (-) TimerEvent: {}
+[27.526566] (-) TimerEvent: {}
+[27.626921] (-) TimerEvent: {}
+[27.727279] (-) TimerEvent: {}
+[27.827660] (-) TimerEvent: {}
+[27.928026] (-) TimerEvent: {}
+[28.028419] (-) TimerEvent: {}
+[28.128762] (-) TimerEvent: {}
+[28.229151] (-) TimerEvent: {}
+[28.329581] (-) TimerEvent: {}
+[28.432438] (-) TimerEvent: {}
+[28.532852] (-) TimerEvent: {}
+[28.633235] (-) TimerEvent: {}
+[28.666974] (hexapod_sensor) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable sensor_uart_node\x1b[0m\n'}
+[28.733374] (-) TimerEvent: {}
+[28.834094] (-) TimerEvent: {}
+[28.934684] (-) TimerEvent: {}
+[29.035563] (-) TimerEvent: {}
+[29.135965] (-) TimerEvent: {}
+[29.168870] (hexapod_sensor) StdoutLine: {'line': b'[100%] Built target sensor_uart_node\n'}
+[29.190687] (hexapod_sensor) JobEnded: {'identifier': 'hexapod_sensor', 'rc': 'SIGINT'}
+[29.191951] (-) EventReactorShutdown: {}

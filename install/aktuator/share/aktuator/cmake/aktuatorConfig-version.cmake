@@ -1,0 +1,1 @@
+/home/arjuna/KRSRI2026/build/aktuator/ament_cmake_core/aktuatorConfig-version.cmake

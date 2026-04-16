@@ -1,0 +1,1 @@
+/home/arjuna/KRSRI2026/build/hexapod_sensor/ament_cmake_core/hexapod_sensorConfig-version.cmake
