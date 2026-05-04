@@ -1,0 +1,10 @@
+[ 50%] [32mBuilding CXX object CMakeFiles/fsm_node.dir/src/fsm.cpp.o[0m
+[100%] [32m[1mLinking CXX executable fsm_node[0m
+/usr/bin/ld: CMakeFiles/fsm_node.dir/src/fsm.cpp.o: in function `FSMNode::FSMNode()':
+fsm.cpp:(.text._ZN7FSMNodeC2Ev[_ZN7FSMNodeC5Ev]+0x13c): undefined reference to `WallPID::WallPID(double, double, double, double)'
+/usr/bin/ld: CMakeFiles/fsm_node.dir/src/fsm.cpp.o: in function `FSMNode::tofCallback(std::shared_ptr<msgs::msg::Tof_<std::allocator<void> > >)':
+fsm.cpp:(.text._ZN7FSMNode11tofCallbackESt10shared_ptrIN4msgs3msg4Tof_ISaIvEEEE[_ZN7FSMNode11tofCallbackESt10shared_ptrIN4msgs3msg4Tof_ISaIvEEEE]+0xfc): undefined reference to `WallPID::compute(double, double, double, double)'
+collect2: error: ld returned 1 exit status
+gmake[2]: *** [CMakeFiles/fsm_node.dir/build.make:171: fsm_node] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:137: CMakeFiles/fsm_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

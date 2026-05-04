@@ -32,7 +32,7 @@ public:
         // ===============================
         try
         {
-            serial_.Open("/dev/ttyACM0"); // ⚠️ ganti sesuai ESP aktuator
+            serial_.Open("/dev/ttyACM1"); // ⚠️ ganti sesuai ESP aktuator
             serial_.SetBaudRate(LibSerial::BaudRate::BAUD_115200);
             serial_.SetCharacterSize(LibSerial::CharacterSize::CHAR_SIZE_8);
             serial_.SetStopBits(LibSerial::StopBits::STOP_BITS_1);
@@ -125,7 +125,7 @@ private:
         {
             LibSerial::DataBuffer buffer(tx_buffer_, tx_buffer_ + 19);
             serial_.Write(buffer);
-            RCLCPP_INFO(get_logger(),"SEND mode=%d", jalan_.mode);
+            RCLCPP_INFO(get_logger(),"angular =%f", jalan_.angular);
         }
         catch (...)
         {

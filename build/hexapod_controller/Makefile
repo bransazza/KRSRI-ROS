@@ -234,6 +234,30 @@ src/fsm.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/fsm_node.dir/build.make CMakeFiles/fsm_node.dir/src/fsm.cpp.s
 .PHONY : src/fsm.cpp.s
 
+src/pid.o: src/pid.cpp.o
+.PHONY : src/pid.o
+
+# target to build an object file
+src/pid.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/fsm_node.dir/build.make CMakeFiles/fsm_node.dir/src/pid.cpp.o
+.PHONY : src/pid.cpp.o
+
+src/pid.i: src/pid.cpp.i
+.PHONY : src/pid.i
+
+# target to preprocess a source file
+src/pid.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/fsm_node.dir/build.make CMakeFiles/fsm_node.dir/src/pid.cpp.i
+.PHONY : src/pid.cpp.i
+
+src/pid.s: src/pid.cpp.s
+.PHONY : src/pid.s
+
+# target to generate assembly for a file
+src/pid.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/fsm_node.dir/build.make CMakeFiles/fsm_node.dir/src/pid.cpp.s
+.PHONY : src/pid.cpp.s
+
 # Help Target
 help:
 	@echo "The following are some of the valid targets for this Makefile:"
@@ -253,6 +277,9 @@ help:
 	@echo "... src/fsm.o"
 	@echo "... src/fsm.i"
 	@echo "... src/fsm.s"
+	@echo "... src/pid.o"
+	@echo "... src/pid.i"
+	@echo "... src/pid.s"
 .PHONY : help
 
 

@@ -1,6 +1,8 @@
 file(REMOVE_RECURSE
   "CMakeFiles/fsm_node.dir/src/fsm.cpp.o"
   "CMakeFiles/fsm_node.dir/src/fsm.cpp.o.d"
+  "CMakeFiles/fsm_node.dir/src/pid.cpp.o"
+  "CMakeFiles/fsm_node.dir/src/pid.cpp.o.d"
   "fsm_node"
   "fsm_node.pdb"
 )
