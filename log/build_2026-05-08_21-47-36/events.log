@@ -1,0 +1,1165 @@
+[0.000000] (-) TimerEvent: {}
+[0.006021] (hexapod_bringup) JobQueued: {'identifier': 'hexapod_bringup', 'dependencies': OrderedDict()}
+[0.006162] (hexapod_controller) JobQueued: {'identifier': 'hexapod_controller', 'dependencies': OrderedDict()}
+[0.006201] (msgs) JobQueued: {'identifier': 'msgs', 'dependencies': OrderedDict()}
+[0.006224] (aktuator) JobQueued: {'identifier': 'aktuator', 'dependencies': OrderedDict({'msgs': '/home/arjuna/KRSRI2026/install/msgs'})}
+[0.006255] (hexapod_sensor) JobQueued: {'identifier': 'hexapod_sensor', 'dependencies': OrderedDict({'msgs': '/home/arjuna/KRSRI2026/install/msgs'})}
+[0.006280] (krsri_vision) JobQueued: {'identifier': 'krsri_vision', 'dependencies': OrderedDict({'msgs': '/home/arjuna/KRSRI2026/install/msgs'})}
+[0.006309] (msgs) JobStarted: {'identifier': 'msgs'}
+[0.064139] (hexapod_bringup) JobStarted: {'identifier': 'hexapod_bringup'}
+[0.082609] (hexapod_controller) JobStarted: {'identifier': 'hexapod_controller'}
+[0.089819] (-) TimerEvent: {}
+[0.106903] (msgs) JobProgress: {'identifier': 'msgs', 'progress': 'cmake'}
+[0.109549] (msgs) JobProgress: {'identifier': 'msgs', 'progress': 'build'}
+[0.110922] (msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/arjuna/KRSRI2026/build/msgs', '--', '-j4', '-l4'], 'cwd': '/home/arjuna/KRSRI2026/build/msgs', 'env': OrderedDict({'NX_ROOT': '/home/arjuna/.nx', 'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/2402-4-arjuna-desktop_TIME1142955', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'MAIL': '/var/mail/arjuna', 'USER': 'arjuna', 'ROS_PACKAGE_PATH': '/home/arjuna/KRSRI2026/install/msgs/share', 'XDG_SESSION_TYPE': 'x11', 'NX_SYSTEM': '/usr/NX', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arjuna', 'OLDPWD': '/home/arjuna', 'DESKTOP_SESSION': 'ubuntu-xorg', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/tmp/dbus-ACjRDv1c5E,guid=6e94b56196fddf47216f447b69fdf13d', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator2cc6ef39a2546eceee281685e3dda79f7', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '35062', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'no', 'COLCON_PREFIX_PATH': '/home/arjuna/KRSRI2026/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'arjuna', 'PULSE_SERVER': 'tcp:127.0.0.1:3001', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/pkgconfig', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'arjuna', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/home/arjuna/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/arjuna/.local/bin', 'SESSION_MANAGER': 'local/arjuna-desktop:@/tmp/.ICE-unix/2252,unix/arjuna-desktop:/tmp/.ICE-unix/2252', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':1001', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'NX_TEMP': '/tmp', 'XMODIFIERS': '@im=ibus', 'XAUTHORITY': '/home/arjuna/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/krsri_vision:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/hexapod_controller:/home/arjuna/KRSRI2026/install/hexapod_bringup:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:39e9746b-a3df-41be-9721-99ad5c041d0f', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'NX_CUPS_BIN': '/usr/bin', 'PIPEWIRE_REMOTE': 'pipewire-1001', 'NX_SESSION_ID': '062FFF4B75860AD880AE59A11163FFAE', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/arjuna/KRSRI2026/build/msgs', 'NX_RUNNER': '/usr/NX/bin/nxrunner', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arjuna/KRSRI2026/install/krsri_vision/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/hexapod_bringup/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages:/home/arjuna/.local/lib/python3.12/site-packages', 'COLCON': '1', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/msgs:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'NX_CONNECTION': '172.20.10.3 49468 172.20.10.2 4000', 'NXDIR': '/usr/NX'}), 'shell': False}
+[0.189922] (-) TimerEvent: {}
+[0.290994] (-) TimerEvent: {}
+[0.391917] (-) TimerEvent: {}
+[0.501832] (-) TimerEvent: {}
+[0.605883] (-) TimerEvent: {}
+[0.706593] (-) TimerEvent: {}
+[0.820191] (-) TimerEvent: {}
+[0.942839] (-) TimerEvent: {}
+[0.960857] (msgs) StdoutLine: {'line': b'[  1%] Built target msgs__rosidl_generator_type_description\n'}
+[0.961344] (msgs) StdoutLine: {'line': b'[  1%] Built target ament_cmake_python_copy_msgs\n'}
+[0.961541] (msgs) StdoutLine: {'line': b'[  2%] Built target msgs__cpp\n'}
+[0.964604] (hexapod_controller) JobProgress: {'identifier': 'hexapod_controller', 'progress': 'cmake'}
+[0.966232] (hexapod_controller) JobProgress: {'identifier': 'hexapod_controller', 'progress': 'build'}
+[0.966833] (hexapod_controller) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/arjuna/KRSRI2026/build/hexapod_controller', '--', '-j4', '-l4'], 'cwd': '/home/arjuna/KRSRI2026/build/hexapod_controller', 'env': OrderedDict({'NX_ROOT': '/home/arjuna/.nx', 'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/2402-4-arjuna-desktop_TIME1142955', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'MAIL': '/var/mail/arjuna', 'USER': 'arjuna', 'ROS_PACKAGE_PATH': '/home/arjuna/KRSRI2026/install/msgs/share', 'XDG_SESSION_TYPE': 'x11', 'NX_SYSTEM': '/usr/NX', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arjuna', 'OLDPWD': '/home/arjuna', 'DESKTOP_SESSION': 'ubuntu-xorg', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/tmp/dbus-ACjRDv1c5E,guid=6e94b56196fddf47216f447b69fdf13d', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator2cc6ef39a2546eceee281685e3dda79f7', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '35062', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'no', 'COLCON_PREFIX_PATH': '/home/arjuna/KRSRI2026/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'arjuna', 'PULSE_SERVER': 'tcp:127.0.0.1:3001', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/pkgconfig', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'arjuna', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/home/arjuna/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/arjuna/.local/bin', 'SESSION_MANAGER': 'local/arjuna-desktop:@/tmp/.ICE-unix/2252,unix/arjuna-desktop:/tmp/.ICE-unix/2252', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':1001', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'NX_TEMP': '/tmp', 'XMODIFIERS': '@im=ibus', 'XAUTHORITY': '/home/arjuna/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/krsri_vision:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/hexapod_controller:/home/arjuna/KRSRI2026/install/hexapod_bringup:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:39e9746b-a3df-41be-9721-99ad5c041d0f', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'NX_CUPS_BIN': '/usr/bin', 'PIPEWIRE_REMOTE': 'pipewire-1001', 'NX_SESSION_ID': '062FFF4B75860AD880AE59A11163FFAE', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/arjuna/KRSRI2026/build/hexapod_controller', 'NX_RUNNER': '/usr/NX/bin/nxrunner', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arjuna/KRSRI2026/install/krsri_vision/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/hexapod_bringup/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages:/home/arjuna/.local/lib/python3.12/site-packages', 'COLCON': '1', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/krsri_vision:/home/arjuna/KRSRI2026/install/hexapod_bringup:/opt/ros/jazzy:/home/arjuna/KRSRI2026/install/msgs:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'NX_CONNECTION': '172.20.10.3 49468 172.20.10.2 4000', 'NXDIR': '/usr/NX'}), 'shell': False}
+[1.045762] (-) TimerEvent: {}
+[1.151170] (-) TimerEvent: {}
+[1.251615] (-) TimerEvent: {}
+[1.368411] (-) TimerEvent: {}
+[1.393834] (hexapod_controller) StdoutLine: {'line': b'[ 50%] Built target fsm_node\n'}
+[1.468613] (-) TimerEvent: {}
+[1.579089] (-) TimerEvent: {}
+[1.617407] (hexapod_controller) StdoutLine: {'line': b'[100%] Built target wall_pid_test_node\n'}
+[1.682769] (-) TimerEvent: {}
+[1.715160] (hexapod_controller) CommandEnded: {'returncode': 0}
+[1.719821] (hexapod_controller) JobProgress: {'identifier': 'hexapod_controller', 'progress': 'install'}
+[1.782890] (-) TimerEvent: {}
+[1.788961] (hexapod_controller) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/arjuna/KRSRI2026/build/hexapod_controller'], 'cwd': '/home/arjuna/KRSRI2026/build/hexapod_controller', 'env': OrderedDict({'NX_ROOT': '/home/arjuna/.nx', 'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/2402-4-arjuna-desktop_TIME1142955', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'MAIL': '/var/mail/arjuna', 'USER': 'arjuna', 'ROS_PACKAGE_PATH': '/home/arjuna/KRSRI2026/install/msgs/share', 'XDG_SESSION_TYPE': 'x11', 'NX_SYSTEM': '/usr/NX', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arjuna', 'OLDPWD': '/home/arjuna', 'DESKTOP_SESSION': 'ubuntu-xorg', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/tmp/dbus-ACjRDv1c5E,guid=6e94b56196fddf47216f447b69fdf13d', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator2cc6ef39a2546eceee281685e3dda79f7', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '35062', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'no', 'COLCON_PREFIX_PATH': '/home/arjuna/KRSRI2026/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'arjuna', 'PULSE_SERVER': 'tcp:127.0.0.1:3001', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/pkgconfig', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'arjuna', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/home/arjuna/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/arjuna/.local/bin', 'SESSION_MANAGER': 'local/arjuna-desktop:@/tmp/.ICE-unix/2252,unix/arjuna-desktop:/tmp/.ICE-unix/2252', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':1001', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'NX_TEMP': '/tmp', 'XMODIFIERS': '@im=ibus', 'XAUTHORITY': '/home/arjuna/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/krsri_vision:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/hexapod_controller:/home/arjuna/KRSRI2026/install/hexapod_bringup:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:39e9746b-a3df-41be-9721-99ad5c041d0f', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'NX_CUPS_BIN': '/usr/bin', 'PIPEWIRE_REMOTE': 'pipewire-1001', 'NX_SESSION_ID': '062FFF4B75860AD880AE59A11163FFAE', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/arjuna/KRSRI2026/build/hexapod_controller', 'NX_RUNNER': '/usr/NX/bin/nxrunner', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arjuna/KRSRI2026/install/krsri_vision/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/hexapod_bringup/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages:/home/arjuna/.local/lib/python3.12/site-packages', 'COLCON': '1', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/krsri_vision:/home/arjuna/KRSRI2026/install/hexapod_bringup:/opt/ros/jazzy:/home/arjuna/KRSRI2026/install/msgs:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'NX_CONNECTION': '172.20.10.3 49468 172.20.10.2 4000', 'NXDIR': '/usr/NX'}), 'shell': False}
+[1.831821] (hexapod_controller) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[1.835192] (hexapod_controller) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[1.837103] (hexapod_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_controller/lib/hexapod_controller/fsm_node\n'}
+[1.841310] (hexapod_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_controller/lib/hexapod_controller/wall_pid_test_node\n'}
+[1.867746] (hexapod_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_controller/share/ament_index/resource_index/package_run_dependencies/hexapod_controller\n'}
+[1.868250] (hexapod_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_controller/share/ament_index/resource_index/parent_prefix_path/hexapod_controller\n'}
+[1.880705] (hexapod_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_controller/share/hexapod_controller/environment/ament_prefix_path.sh\n'}
+[1.881117] (hexapod_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_controller/share/hexapod_controller/environment/ament_prefix_path.dsv\n'}
+[1.881322] (hexapod_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_controller/share/hexapod_controller/environment/path.sh\n'}
+[1.881456] (hexapod_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_controller/share/hexapod_controller/environment/path.dsv\n'}
+[1.881577] (hexapod_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_controller/share/hexapod_controller/local_setup.bash\n'}
+[1.881694] (hexapod_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_controller/share/hexapod_controller/local_setup.sh\n'}
+[1.881825] (hexapod_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_controller/share/hexapod_controller/local_setup.zsh\n'}
+[1.884025] (hexapod_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_controller/share/hexapod_controller/local_setup.dsv\n'}
+[1.884366] (-) TimerEvent: {}
+[1.884547] (hexapod_controller) StdoutLine: {'line': b'-- Symlinking: /home/arjuna/KRSRI2026/install/hexapod_controller/share/hexapod_controller/package.dsv\n'}
+[1.991799] (-) TimerEvent: {}
+[2.041776] (hexapod_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_controller/share/ament_index/resource_index/packages/hexapod_controller\n'}
+[2.057681] (hexapod_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_controller/share/hexapod_controller/cmake/hexapod_controllerConfig.cmake\n'}
+[2.059263] (hexapod_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_controller/share/hexapod_controller/cmake/hexapod_controllerConfig-version.cmake\n'}
+[2.059668] (hexapod_controller) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_controller/share/hexapod_controller/package.xml\n'}
+[2.082625] (hexapod_controller) CommandEnded: {'returncode': 0}
+[2.091817] (-) TimerEvent: {}
+[2.203856] (msgs) StdoutLine: {'line': b'running egg_info\n'}
+[2.204504] (-) TimerEvent: {}
+[2.316958] (-) TimerEvent: {}
+[2.329821] (msgs) StdoutLine: {'line': b'writing msgs.egg-info/PKG-INFO\n'}
+[2.350806] (msgs) StdoutLine: {'line': b'writing dependency_links to msgs.egg-info/dependency_links.txt\n'}
+[2.351171] (msgs) StdoutLine: {'line': b'writing top-level names to msgs.egg-info/top_level.txt\n'}
+[2.353044] (hexapod_controller) JobEnded: {'identifier': 'hexapod_controller', 'rc': 0}
+[2.417104] (-) TimerEvent: {}
+[2.539499] (-) TimerEvent: {}
+[2.639983] (-) TimerEvent: {}
+[2.742685] (-) TimerEvent: {}
+[2.845414] (-) TimerEvent: {}
+[2.945949] (-) TimerEvent: {}
+[3.046428] (-) TimerEvent: {}
+[3.131877] (msgs) StdoutLine: {'line': b"reading manifest file 'msgs.egg-info/SOURCES.txt'\n"}
+[3.136905] (msgs) StdoutLine: {'line': b"writing manifest file 'msgs.egg-info/SOURCES.txt'\n"}
+[3.152052] (-) TimerEvent: {}
+[3.261666] (-) TimerEvent: {}
+[3.363116] (-) TimerEvent: {}
+[3.412157] (msgs) StdoutLine: {'line': b'[  2%] Built target ament_cmake_python_build_msgs_egg\n'}
+[3.464844] (-) TimerEvent: {}
+[3.530061] (msgs) StdoutLine: {'line': b'[ 26%] Built target msgs__rosidl_generator_c\n'}
+[3.565330] (-) TimerEvent: {}
+[3.669179] (-) TimerEvent: {}
+[3.691831] (msgs) StdoutLine: {'line': b'[ 35%] Built target msgs__rosidl_typesupport_introspection_cpp\n'}
+[3.765293] (msgs) StdoutLine: {'line': b'[ 45%] Built target msgs__rosidl_typesupport_c\n'}
+[3.769289] (-) TimerEvent: {}
+[3.869810] (-) TimerEvent: {}
+[3.894678] (msgs) StdoutLine: {'line': b'[ 54%] Built target msgs__rosidl_typesupport_fastrtps_c\n'}
+[3.969979] (-) TimerEvent: {}
+[4.004931] (msgs) StdoutLine: {'line': b'[ 64%] Built target msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[4.071420] (-) TimerEvent: {}
+[4.116661] (msgs) StdoutLine: {'line': b'[ 73%] Built target msgs__rosidl_typesupport_introspection_c\n'}
+[4.171530] (-) TimerEvent: {}
+[4.275736] (-) TimerEvent: {}
+[4.309827] (msgs) StdoutLine: {'line': b'[ 83%] Built target msgs__rosidl_typesupport_cpp\n'}
+[4.385913] (-) TimerEvent: {}
+[4.502821] (msgs) StdoutLine: {'line': b'[ 83%] Built target msgs\n'}
+[4.528046] (-) TimerEvent: {}
+[4.634993] (-) TimerEvent: {}
+[4.731936] (msgs) StdoutLine: {'line': b'[ 84%] Built target msgs__py\n'}
+[4.735933] (-) TimerEvent: {}
+[4.853801] (-) TimerEvent: {}
+[4.960829] (-) TimerEvent: {}
+[5.009188] (msgs) StdoutLine: {'line': b'[ 92%] Built target msgs__rosidl_generator_py\n'}
+[5.072055] (-) TimerEvent: {}
+[5.178595] (msgs) StdoutLine: {'line': b'[ 95%] Built target msgs_s__rosidl_typesupport_fastrtps_c\n'}
+[5.178938] (-) TimerEvent: {}
+[5.281469] (-) TimerEvent: {}
+[5.333460] (msgs) StdoutLine: {'line': b'[ 97%] Built target msgs_s__rosidl_typesupport_c\n'}
+[5.381593] (-) TimerEvent: {}
+[5.420384] (msgs) StdoutLine: {'line': b'[100%] Built target msgs_s__rosidl_typesupport_introspection_c\n'}
+[5.486618] (-) TimerEvent: {}
+[5.523964] (msgs) CommandEnded: {'returncode': 0}
+[5.571295] (msgs) JobProgress: {'identifier': 'msgs', 'progress': 'install'}
+[5.571568] (msgs) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/arjuna/KRSRI2026/build/msgs'], 'cwd': '/home/arjuna/KRSRI2026/build/msgs', 'env': OrderedDict({'NX_ROOT': '/home/arjuna/.nx', 'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/2402-4-arjuna-desktop_TIME1142955', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'MAIL': '/var/mail/arjuna', 'USER': 'arjuna', 'ROS_PACKAGE_PATH': '/home/arjuna/KRSRI2026/install/msgs/share', 'XDG_SESSION_TYPE': 'x11', 'NX_SYSTEM': '/usr/NX', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arjuna', 'OLDPWD': '/home/arjuna', 'DESKTOP_SESSION': 'ubuntu-xorg', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/tmp/dbus-ACjRDv1c5E,guid=6e94b56196fddf47216f447b69fdf13d', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator2cc6ef39a2546eceee281685e3dda79f7', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '35062', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'no', 'COLCON_PREFIX_PATH': '/home/arjuna/KRSRI2026/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'arjuna', 'PULSE_SERVER': 'tcp:127.0.0.1:3001', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/pkgconfig', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'arjuna', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/home/arjuna/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/arjuna/.local/bin', 'SESSION_MANAGER': 'local/arjuna-desktop:@/tmp/.ICE-unix/2252,unix/arjuna-desktop:/tmp/.ICE-unix/2252', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':1001', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'NX_TEMP': '/tmp', 'XMODIFIERS': '@im=ibus', 'XAUTHORITY': '/home/arjuna/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/krsri_vision:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/hexapod_controller:/home/arjuna/KRSRI2026/install/hexapod_bringup:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:39e9746b-a3df-41be-9721-99ad5c041d0f', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'NX_CUPS_BIN': '/usr/bin', 'PIPEWIRE_REMOTE': 'pipewire-1001', 'NX_SESSION_ID': '062FFF4B75860AD880AE59A11163FFAE', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/arjuna/KRSRI2026/build/msgs', 'NX_RUNNER': '/usr/NX/bin/nxrunner', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arjuna/KRSRI2026/install/krsri_vision/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/hexapod_bringup/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages:/home/arjuna/.local/lib/python3.12/site-packages', 'COLCON': '1', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/msgs:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'NX_CONNECTION': '172.20.10.3 49468 172.20.10.2 4000', 'NXDIR': '/usr/NX'}), 'shell': False}
+[5.586916] (-) TimerEvent: {}
+[5.598894] (msgs) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[5.599240] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/ament_index/resource_index/rosidl_interfaces/msgs\n'}
+[5.599428] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/msg/Cmps.json\n'}
+[5.599590] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/msg/Tof.json\n'}
+[5.600507] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/msg/Wallpid.json\n'}
+[5.602200] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/msg/Jalan.json\n'}
+[5.605405] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/msg/Lengan.json\n'}
+[5.605603] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/msg/Detection.json\n'}
+[5.605777] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs\n'}
+[5.605998] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg\n'}
+[5.606173] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/lengan.h\n'}
+[5.611793] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/wallpid.h\n'}
+[5.616860] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/cmps.h\n'}
+[5.617540] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/jalan.h\n'}
+[5.617774] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detection.h\n'}
+[5.621065] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/tof.h\n'}
+[5.621402] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/rosidl_generator_c__visibility_control.h\n'}
+[5.621572] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail\n'}
+[5.621865] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/detection__functions.h\n'}
+[5.634206] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__type_support.c\n'}
+[5.634415] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__struct.h\n'}
+[5.634565] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/detection__functions.c\n'}
+[5.634703] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__description.c\n'}
+[5.634909] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/tof__struct.h\n'}
+[5.635071] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/cmps__description.c\n'}
+[5.641161] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/wallpid__functions.h\n'}
+[5.641370] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/detection__description.c\n'}
+[5.641517] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__functions.h\n'}
+[5.641687] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/cmps__type_support.h\n'}
+[5.643890] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__functions.c\n'}
+[5.644052] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__description.c\n'}
+[5.644165] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/tof__description.c\n'}
+[5.644272] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__type_support.h\n'}
+[5.644379] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/cmps__type_support.c\n'}
+[5.644553] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/wallpid__functions.c\n'}
+[5.644670] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/tof__functions.c\n'}
+[5.644878] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/cmps__functions.c\n'}
+[5.645012] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/detection__struct.h\n'}
+[5.645111] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__type_support.h\n'}
+[5.645204] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/tof__type_support.c\n'}
+[5.645302] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/tof__type_support.h\n'}
+[5.645391] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/tof__functions.h\n'}
+[5.645480] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__type_support.c\n'}
+[5.645605] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/detection__type_support.c\n'}
+[5.645712] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__struct.h\n'}
+[5.655283] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__functions.c\n'}
+[5.655491] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/wallpid__struct.h\n'}
+[5.655663] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/wallpid__description.c\n'}
+[5.656716] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__functions.h\n'}
+[5.656990] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/wallpid__type_support.c\n'}
+[5.669263] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/detection__type_support.h\n'}
+[5.669632] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/wallpid__type_support.h\n'}
+[5.673965] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/cmps__functions.h\n'}
+[5.674228] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/cmps__struct.h\n'}
+[5.674412] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/environment/library_path.sh\n'}
+[5.674574] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/environment/library_path.dsv\n'}
+[5.674827] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/libmsgs__rosidl_generator_c.so\n'}
+[5.674973] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs\n'}
+[5.675088] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg\n'}
+[5.675222] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/rosidl_typesupport_fastrtps_c__visibility_control.h\n'}
+[5.675362] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail\n'}
+[5.675532] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/detection__rosidl_typesupport_fastrtps_c.h\n'}
+[5.675707] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/tof__rosidl_typesupport_fastrtps_c.h\n'}
+[5.686403] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__rosidl_typesupport_fastrtps_c.h\n'}
+[5.686580] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/cmps__rosidl_typesupport_fastrtps_c.h\n'}
+[5.686755] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__rosidl_typesupport_fastrtps_c.h\n'}
+[5.687053] (-) TimerEvent: {}
+[5.687289] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/wallpid__rosidl_typesupport_fastrtps_c.h\n'}
+[5.701235] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/libmsgs__rosidl_typesupport_fastrtps_c.so\n'}
+[5.701465] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs\n'}
+[5.701665] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg\n'}
+[5.708021] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/rosidl_typesupport_introspection_c__visibility_control.h\n'}
+[5.708225] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail\n'}
+[5.708376] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__type_support.c\n'}
+[5.708509] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/tof__rosidl_typesupport_introspection_c.h\n'}
+[5.708630] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/detection__rosidl_typesupport_introspection_c.h\n'}
+[5.708894] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/cmps__rosidl_typesupport_introspection_c.h\n'}
+[5.709077] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/cmps__type_support.c\n'}
+[5.709250] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/tof__type_support.c\n'}
+[5.709409] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__type_support.c\n'}
+[5.709568] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/detection__type_support.c\n'}
+[5.727269] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__rosidl_typesupport_introspection_c.h\n'}
+[5.727567] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/wallpid__rosidl_typesupport_introspection_c.h\n'}
+[5.727677] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/wallpid__type_support.c\n'}
+[5.727850] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__rosidl_typesupport_introspection_c.h\n'}
+[5.727972] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/libmsgs__rosidl_typesupport_introspection_c.so\n'}
+[5.728097] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/libmsgs__rosidl_typesupport_c.so\n'}
+[5.728209] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs\n'}
+[5.728310] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg\n'}
+[5.728412] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/wallpid.hpp\n'}
+[5.728507] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/tof.hpp\n'}
+[5.728606] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/rosidl_generator_cpp__visibility_control.hpp\n'}
+[5.728703] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/lengan.hpp\n'}
+[5.728883] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/cmps.hpp\n'}
+[5.729007] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/jalan.hpp\n'}
+[5.729107] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail\n'}
+[5.729202] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__traits.hpp\n'}
+[5.729302] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__struct.hpp\n'}
+[5.729397] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/tof__traits.hpp\n'}
+[5.729519] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__builder.hpp\n'}
+[5.729630] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/tof__struct.hpp\n'}
+[5.763479] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/wallpid__traits.hpp\n'}
+[5.763865] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__struct.hpp\n'}
+[5.764028] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/cmps__type_support.hpp\n'}
+[5.764183] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__type_support.hpp\n'}
+[5.764307] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/cmps__builder.hpp\n'}
+[5.764420] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/detection__traits.hpp\n'}
+[5.764531] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/tof__builder.hpp\n'}
+[5.764637] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/detection__type_support.hpp\n'}
+[5.764762] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/cmps__struct.hpp\n'}
+[5.764885] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__builder.hpp\n'}
+[5.764981] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/cmps__traits.hpp\n'}
+[5.765068] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/detection__builder.hpp\n'}
+[5.765154] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/wallpid__type_support.hpp\n'}
+[5.765272] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/wallpid__builder.hpp\n'}
+[5.765354] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/wallpid__struct.hpp\n'}
+[5.765435] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/detection__struct.hpp\n'}
+[5.765540] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__traits.hpp\n'}
+[5.765626] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/tof__type_support.hpp\n'}
+[5.765715] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__type_support.hpp\n'}
+[5.765829] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detection.hpp\n'}
+[5.765925] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs\n'}
+[5.766019] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg\n'}
+[5.766120] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h\n'}
+[5.766529] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail\n'}
+[5.766690] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/detection__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[5.766833] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/cmps__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[5.766931] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/tof__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[5.767020] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/wallpid__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[5.767104] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/dds_fastrtps\n'}
+[5.767187] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[5.767268] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__rosidl_typesupport_fastrtps_cpp.hpp\n'}
+[5.767352] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/libmsgs__rosidl_typesupport_fastrtps_cpp.so\n'}
+[5.767436] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs\n'}
+[5.767518] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg\n'}
+[5.767603] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail\n'}
+[5.767687] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__rosidl_typesupport_introspection_cpp.hpp\n'}
+[5.767818] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/wallpid__rosidl_typesupport_introspection_cpp.hpp\n'}
+[5.767919] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/detection__rosidl_typesupport_introspection_cpp.hpp\n'}
+[5.768013] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/tof__rosidl_typesupport_introspection_cpp.hpp\n'}
+[5.768108] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/wallpid__type_support.cpp\n'}
+[5.768210] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/tof__type_support.cpp\n'}
+[5.768291] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/cmps__type_support.cpp\n'}
+[5.768371] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__type_support.cpp\n'}
+[5.768450] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/cmps__rosidl_typesupport_introspection_cpp.hpp\n'}
+[5.768535] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/detection__type_support.cpp\n'}
+[5.768619] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__rosidl_typesupport_introspection_cpp.hpp\n'}
+[5.768707] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__type_support.cpp\n'}
+[5.769442] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/libmsgs__rosidl_typesupport_introspection_cpp.so\n'}
+[5.769591] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/libmsgs__rosidl_typesupport_cpp.so\n'}
+[5.769707] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/environment/pythonpath.sh\n'}
+[5.769853] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/environment/pythonpath.dsv\n'}
+[5.769951] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs-0.0.0-py3.12.egg-info\n'}
+[5.770046] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs-0.0.0-py3.12.egg-info/dependency_links.txt\n'}
+[5.770135] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs-0.0.0-py3.12.egg-info/top_level.txt\n'}
+[5.770220] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs-0.0.0-py3.12.egg-info/SOURCES.txt\n'}
+[5.770348] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs-0.0.0-py3.12.egg-info/PKG-INFO\n'}
+[5.770444] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs\n'}
+[5.770544] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/msgs_s__rosidl_typesupport_c.so\n'}
+[5.770641] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[5.770780] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/msg\n'}
+[5.789208] (-) TimerEvent: {}
+[5.793838] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/msg/_lengan_s.c\n'}
+[5.794135] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/msg/_tof.py\n'}
+[5.794262] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/msg/_lengan.py\n'}
+[5.794364] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/msg/_wallpid.py\n'}
+[5.794461] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/msg/_jalan.py\n'}
+[5.794555] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/msg/_detection.py\n'}
+[5.794651] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/msg/_tof_s.c\n'}
+[5.794836] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/msg/_detection_s.c\n'}
+[5.794972] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/msg/__init__.py\n'}
+[5.795092] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/msg/_wallpid_s.c\n'}
+[5.795208] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/msg/_cmps.py\n'}
+[5.795337] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/msg/_jalan_s.c\n'}
+[5.795455] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/msg/_cmps_s.c\n'}
+[5.795572] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/_msgs_s.ep.rosidl_typesupport_introspection_c.c\n'}
+[5.795684] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/__init__.py\n'}
+[5.804720] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[5.805021] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/_msgs_s.ep.rosidl_typesupport_c.c\n'}
+[5.805161] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/_msgs_s.ep.rosidl_typesupport_fastrtps_c.c\n'}
+[5.811819] (msgs) StdoutLine: {'line': b"Listing '/home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs'...\n"}
+[5.812167] (msgs) StdoutLine: {'line': b"Listing '/home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/msg'...\n"}
+[5.846146] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/msgs_s__rosidl_typesupport_fastrtps_c.so\n'}
+[5.846762] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/msgs_s__rosidl_typesupport_introspection_c.so\n'}
+[5.847269] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages/msgs/msgs_s__rosidl_typesupport_c.so\n'}
+[5.849849] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/lib/libmsgs__rosidl_generator_py.so\n'}
+[5.859510] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/msg/Cmps.idl\n'}
+[5.859886] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/msg/Tof.idl\n'}
+[5.860037] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/msg/Wallpid.idl\n'}
+[5.860139] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/msg/Jalan.idl\n'}
+[5.860229] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/msg/Lengan.idl\n'}
+[5.860318] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/msg/Detection.idl\n'}
+[5.860410] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/msg/Cmps.msg\n'}
+[5.860517] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/msg/Tof.msg\n'}
+[5.860646] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/msg/Wallpid.msg\n'}
+[5.860824] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/msg/Jalan.msg\n'}
+[5.866564] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/msg/Lengan.msg\n'}
+[5.867459] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/msg/Detection.msg\n'}
+[5.875803] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/ament_index/resource_index/package_run_dependencies/msgs\n'}
+[5.876019] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/ament_index/resource_index/parent_prefix_path/msgs\n'}
+[5.876141] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/environment/ament_prefix_path.sh\n'}
+[5.876244] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/environment/ament_prefix_path.dsv\n'}
+[5.876348] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/environment/path.sh\n'}
+[5.876456] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/environment/path.dsv\n'}
+[5.876573] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/local_setup.bash\n'}
+[5.876698] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/local_setup.sh\n'}
+[5.876883] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/local_setup.zsh\n'}
+[5.877036] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/local_setup.dsv\n'}
+[5.877207] (msgs) StdoutLine: {'line': b'-- Installing: /home/arjuna/KRSRI2026/install/msgs/share/msgs/package.dsv\n'}
+[5.877372] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/ament_index/resource_index/packages/msgs\n'}
+[5.877520] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/export_msgs__rosidl_generator_cExport.cmake\n'}
+[5.877661] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/export_msgs__rosidl_generator_cExport-noconfig.cmake\n'}
+[5.892787] (-) TimerEvent: {}
+[5.893039] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/export_msgs__rosidl_typesupport_fastrtps_cExport.cmake\n'}
+[5.896445] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/export_msgs__rosidl_typesupport_fastrtps_cExport-noconfig.cmake\n'}
+[5.900699] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/msgs__rosidl_typesupport_introspection_cExport.cmake\n'}
+[5.900994] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/msgs__rosidl_typesupport_introspection_cExport-noconfig.cmake\n'}
+[5.901156] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/msgs__rosidl_typesupport_cExport.cmake\n'}
+[5.901304] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/msgs__rosidl_typesupport_cExport-noconfig.cmake\n'}
+[5.901442] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/export_msgs__rosidl_generator_cppExport.cmake\n'}
+[5.901586] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/export_msgs__rosidl_typesupport_fastrtps_cppExport.cmake\n'}
+[5.917830] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/export_msgs__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake\n'}
+[5.918084] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/msgs__rosidl_typesupport_introspection_cppExport.cmake\n'}
+[5.918214] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/msgs__rosidl_typesupport_introspection_cppExport-noconfig.cmake\n'}
+[5.918361] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/msgs__rosidl_typesupport_cppExport.cmake\n'}
+[5.918505] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/msgs__rosidl_typesupport_cppExport-noconfig.cmake\n'}
+[5.918688] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/export_msgs__rosidl_generator_pyExport.cmake\n'}
+[5.918912] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/export_msgs__rosidl_generator_pyExport-noconfig.cmake\n'}
+[5.919085] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/rosidl_cmake-extras.cmake\n'}
+[5.919233] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/ament_cmake_export_dependencies-extras.cmake\n'}
+[5.919366] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/ament_cmake_export_include_directories-extras.cmake\n'}
+[5.919497] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/ament_cmake_export_libraries-extras.cmake\n'}
+[5.919627] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/ament_cmake_export_targets-extras.cmake\n'}
+[5.919765] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake\n'}
+[5.919928] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake\n'}
+[5.923924] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/msgsConfig.cmake\n'}
+[5.924225] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/cmake/msgsConfig-version.cmake\n'}
+[5.924370] (msgs) StdoutLine: {'line': b'-- Up-to-date: /home/arjuna/KRSRI2026/install/msgs/share/msgs/package.xml\n'}
+[5.924562] (msgs) CommandEnded: {'returncode': 0}
+[5.999969] (-) TimerEvent: {}
+[6.105156] (-) TimerEvent: {}
+[6.113892] (msgs) JobEnded: {'identifier': 'msgs', 'rc': 0}
+[6.115234] (aktuator) JobStarted: {'identifier': 'aktuator'}
+[6.126514] (hexapod_sensor) JobStarted: {'identifier': 'hexapod_sensor'}
+[6.151872] (krsri_vision) JobStarted: {'identifier': 'krsri_vision'}
+[6.205399] (aktuator) JobProgress: {'identifier': 'aktuator', 'progress': 'cmake'}
+[6.205564] (-) TimerEvent: {}
+[6.208523] (aktuator) JobProgress: {'identifier': 'aktuator', 'progress': 'build'}
+[6.212023] (aktuator) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/arjuna/KRSRI2026/build/aktuator', '--', '-j4', '-l4'], 'cwd': '/home/arjuna/KRSRI2026/build/aktuator', 'env': OrderedDict({'NX_ROOT': '/home/arjuna/.nx', 'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/2402-4-arjuna-desktop_TIME1142955', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'MAIL': '/var/mail/arjuna', 'USER': 'arjuna', 'ROS_PACKAGE_PATH': '/home/arjuna/KRSRI2026/install/msgs/share', 'XDG_SESSION_TYPE': 'x11', 'NX_SYSTEM': '/usr/NX', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arjuna', 'OLDPWD': '/home/arjuna', 'DESKTOP_SESSION': 'ubuntu-xorg', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/tmp/dbus-ACjRDv1c5E,guid=6e94b56196fddf47216f447b69fdf13d', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator2cc6ef39a2546eceee281685e3dda79f7', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '35062', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'no', 'COLCON_PREFIX_PATH': '/home/arjuna/KRSRI2026/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'arjuna', 'PULSE_SERVER': 'tcp:127.0.0.1:3001', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/pkgconfig', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'arjuna', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/home/arjuna/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/arjuna/.local/bin', 'SESSION_MANAGER': 'local/arjuna-desktop:@/tmp/.ICE-unix/2252,unix/arjuna-desktop:/tmp/.ICE-unix/2252', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':1001', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'NX_TEMP': '/tmp', 'XMODIFIERS': '@im=ibus', 'XAUTHORITY': '/home/arjuna/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/krsri_vision:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/hexapod_controller:/home/arjuna/KRSRI2026/install/hexapod_bringup:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:39e9746b-a3df-41be-9721-99ad5c041d0f', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'NX_CUPS_BIN': '/usr/bin', 'PIPEWIRE_REMOTE': 'pipewire-1001', 'NX_SESSION_ID': '062FFF4B75860AD880AE59A11163FFAE', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/arjuna/KRSRI2026/build/aktuator', 'NX_RUNNER': '/usr/NX/bin/nxrunner', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/krsri_vision/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/hexapod_bringup/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages:/home/arjuna/.local/lib/python3.12/site-packages', 'COLCON': '1', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/krsri_vision:/home/arjuna/KRSRI2026/install/hexapod_bringup:/opt/ros/jazzy:/home/arjuna/KRSRI2026/install/msgs:/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'NX_CONNECTION': '172.20.10.3 49468 172.20.10.2 4000', 'NXDIR': '/usr/NX'}), 'shell': False}
+[6.225935] (hexapod_sensor) JobProgress: {'identifier': 'hexapod_sensor', 'progress': 'cmake'}
+[6.226364] (hexapod_sensor) JobProgress: {'identifier': 'hexapod_sensor', 'progress': 'build'}
+[6.231242] (hexapod_sensor) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/arjuna/KRSRI2026/build/hexapod_sensor', '--', '-j4', '-l4'], 'cwd': '/home/arjuna/KRSRI2026/build/hexapod_sensor', 'env': OrderedDict({'NX_ROOT': '/home/arjuna/.nx', 'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/2402-4-arjuna-desktop_TIME1142955', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'MAIL': '/var/mail/arjuna', 'USER': 'arjuna', 'ROS_PACKAGE_PATH': '/home/arjuna/KRSRI2026/install/msgs/share', 'XDG_SESSION_TYPE': 'x11', 'NX_SYSTEM': '/usr/NX', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arjuna', 'OLDPWD': '/home/arjuna', 'DESKTOP_SESSION': 'ubuntu-xorg', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/tmp/dbus-ACjRDv1c5E,guid=6e94b56196fddf47216f447b69fdf13d', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator2cc6ef39a2546eceee281685e3dda79f7', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '35062', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'no', 'COLCON_PREFIX_PATH': '/home/arjuna/KRSRI2026/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'arjuna', 'PULSE_SERVER': 'tcp:127.0.0.1:3001', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/pkgconfig', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'arjuna', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/home/arjuna/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/arjuna/.local/bin', 'SESSION_MANAGER': 'local/arjuna-desktop:@/tmp/.ICE-unix/2252,unix/arjuna-desktop:/tmp/.ICE-unix/2252', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':1001', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'NX_TEMP': '/tmp', 'XMODIFIERS': '@im=ibus', 'XAUTHORITY': '/home/arjuna/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/krsri_vision:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/hexapod_controller:/home/arjuna/KRSRI2026/install/hexapod_bringup:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:39e9746b-a3df-41be-9721-99ad5c041d0f', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'NX_CUPS_BIN': '/usr/bin', 'PIPEWIRE_REMOTE': 'pipewire-1001', 'NX_SESSION_ID': '062FFF4B75860AD880AE59A11163FFAE', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/arjuna/KRSRI2026/build/hexapod_sensor', 'NX_RUNNER': '/usr/NX/bin/nxrunner', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/krsri_vision/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/hexapod_bringup/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages:/home/arjuna/.local/lib/python3.12/site-packages', 'COLCON': '1', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/krsri_vision:/home/arjuna/KRSRI2026/install/hexapod_bringup:/opt/ros/jazzy:/home/arjuna/KRSRI2026/install/msgs:/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'NX_CONNECTION': '172.20.10.3 49468 172.20.10.2 4000', 'NXDIR': '/usr/NX'}), 'shell': False}
+[6.305704] (-) TimerEvent: {}
+[6.408457] (-) TimerEvent: {}
+[6.518812] (-) TimerEvent: {}
+[6.619307] (-) TimerEvent: {}
+[6.728835] (-) TimerEvent: {}
+[6.829302] (-) TimerEvent: {}
+[6.929769] (-) TimerEvent: {}
+[6.979754] (aktuator) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o\x1b[0m\n'}
+[6.985832] (hexapod_sensor) StdoutLine: {'line': b'[100%] Built target sensor_uart_node\n'}
+[7.031918] (-) TimerEvent: {}
+[7.144120] (-) TimerEvent: {}
+[7.246812] (-) TimerEvent: {}
+[7.349992] (-) TimerEvent: {}
+[7.452279] (-) TimerEvent: {}
+[7.553037] (-) TimerEvent: {}
+[7.656119] (-) TimerEvent: {}
+[7.756828] (-) TimerEvent: {}
+[7.865811] (-) TimerEvent: {}
+[7.975159] (-) TimerEvent: {}
+[8.076091] (-) TimerEvent: {}
+[8.187905] (-) TimerEvent: {}
+[8.343605] (-) TimerEvent: {}
+[8.444248] (-) TimerEvent: {}
+[8.564848] (-) TimerEvent: {}
+[8.597048] (hexapod_bringup) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/hexapod_bringup', 'build', '--build-base', '/home/arjuna/KRSRI2026/build/hexapod_bringup/build', 'install', '--record', '/home/arjuna/KRSRI2026/build/hexapod_bringup/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/arjuna/KRSRI2026/src/hexapod_bringup', 'env': {'NX_ROOT': '/home/arjuna/.nx', 'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/2402-4-arjuna-desktop_TIME1142955', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'MAIL': '/var/mail/arjuna', 'USER': 'arjuna', 'ROS_PACKAGE_PATH': '/home/arjuna/KRSRI2026/install/msgs/share', 'XDG_SESSION_TYPE': 'x11', 'NX_SYSTEM': '/usr/NX', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arjuna', 'OLDPWD': '/home/arjuna', 'DESKTOP_SESSION': 'ubuntu-xorg', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/tmp/dbus-ACjRDv1c5E,guid=6e94b56196fddf47216f447b69fdf13d', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator2cc6ef39a2546eceee281685e3dda79f7', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '35062', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'no', 'COLCON_PREFIX_PATH': '/home/arjuna/KRSRI2026/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'arjuna', 'PULSE_SERVER': 'tcp:127.0.0.1:3001', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/pkgconfig', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'arjuna', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/home/arjuna/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/arjuna/.local/bin', 'SESSION_MANAGER': 'local/arjuna-desktop:@/tmp/.ICE-unix/2252,unix/arjuna-desktop:/tmp/.ICE-unix/2252', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':1001', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'NX_TEMP': '/tmp', 'XMODIFIERS': '@im=ibus', 'XAUTHORITY': '/home/arjuna/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/krsri_vision:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/hexapod_controller:/home/arjuna/KRSRI2026/install/hexapod_bringup:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:39e9746b-a3df-41be-9721-99ad5c041d0f', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'NX_CUPS_BIN': '/usr/bin', 'PIPEWIRE_REMOTE': 'pipewire-1001', 'NX_SESSION_ID': '062FFF4B75860AD880AE59A11163FFAE', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/arjuna/KRSRI2026/build/hexapod_bringup', 'NX_RUNNER': '/usr/NX/bin/nxrunner', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arjuna/KRSRI2026/build/hexapod_bringup/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arjuna/KRSRI2026/install/hexapod_bringup/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/krsri_vision/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/hexapod_bringup/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages:/home/arjuna/.local/lib/python3.12/site-packages', 'COLCON': '1', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/msgs:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'NX_CONNECTION': '172.20.10.3 49468 172.20.10.2 4000', 'NXDIR': '/usr/NX'}, 'shell': False}
+[8.617892] (hexapod_sensor) CommandEnded: {'returncode': 0}
+[8.618641] (hexapod_sensor) JobProgress: {'identifier': 'hexapod_sensor', 'progress': 'install'}
+[8.618691] (hexapod_sensor) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/arjuna/KRSRI2026/build/hexapod_sensor'], 'cwd': '/home/arjuna/KRSRI2026/build/hexapod_sensor', 'env': OrderedDict({'NX_ROOT': '/home/arjuna/.nx', 'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/2402-4-arjuna-desktop_TIME1142955', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'MAIL': '/var/mail/arjuna', 'USER': 'arjuna', 'ROS_PACKAGE_PATH': '/home/arjuna/KRSRI2026/install/msgs/share', 'XDG_SESSION_TYPE': 'x11', 'NX_SYSTEM': '/usr/NX', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arjuna', 'OLDPWD': '/home/arjuna', 'DESKTOP_SESSION': 'ubuntu-xorg', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/tmp/dbus-ACjRDv1c5E,guid=6e94b56196fddf47216f447b69fdf13d', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator2cc6ef39a2546eceee281685e3dda79f7', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '35062', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'no', 'COLCON_PREFIX_PATH': '/home/arjuna/KRSRI2026/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'arjuna', 'PULSE_SERVER': 'tcp:127.0.0.1:3001', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/pkgconfig', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'arjuna', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/home/arjuna/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/arjuna/.local/bin', 'SESSION_MANAGER': 'local/arjuna-desktop:@/tmp/.ICE-unix/2252,unix/arjuna-desktop:/tmp/.ICE-unix/2252', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':1001', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'NX_TEMP': '/tmp', 'XMODIFIERS': '@im=ibus', 'XAUTHORITY': '/home/arjuna/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/krsri_vision:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/hexapod_controller:/home/arjuna/KRSRI2026/install/hexapod_bringup:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:39e9746b-a3df-41be-9721-99ad5c041d0f', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'NX_CUPS_BIN': '/usr/bin', 'PIPEWIRE_REMOTE': 'pipewire-1001', 'NX_SESSION_ID': '062FFF4B75860AD880AE59A11163FFAE', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/arjuna/KRSRI2026/build/hexapod_sensor', 'NX_RUNNER': '/usr/NX/bin/nxrunner', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/krsri_vision/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/hexapod_bringup/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages:/home/arjuna/.local/lib/python3.12/site-packages', 'COLCON': '1', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/krsri_vision:/home/arjuna/KRSRI2026/install/hexapod_bringup:/opt/ros/jazzy:/home/arjuna/KRSRI2026/install/msgs:/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'NX_CONNECTION': '172.20.10.3 49468 172.20.10.2 4000', 'NXDIR': '/usr/NX'}), 'shell': False}
+[8.663405] (hexapod_sensor) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[8.667901] (-) TimerEvent: {}
+[8.670700] (hexapod_sensor) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[8.674205] (hexapod_sensor) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_sensor/lib/hexapod_sensor/sensor_uart_node\n'}
+[8.674614] (hexapod_sensor) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_sensor/share/ament_index/resource_index/package_run_dependencies/hexapod_sensor\n'}
+[8.675001] (hexapod_sensor) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_sensor/share/ament_index/resource_index/parent_prefix_path/hexapod_sensor\n'}
+[8.676552] (hexapod_sensor) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_sensor/share/hexapod_sensor/environment/ament_prefix_path.sh\n'}
+[8.677071] (hexapod_sensor) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_sensor/share/hexapod_sensor/environment/ament_prefix_path.dsv\n'}
+[8.677600] (hexapod_sensor) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_sensor/share/hexapod_sensor/environment/path.sh\n'}
+[8.677802] (hexapod_sensor) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_sensor/share/hexapod_sensor/environment/path.dsv\n'}
+[8.679065] (hexapod_sensor) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_sensor/share/hexapod_sensor/local_setup.bash\n'}
+[8.679382] (hexapod_sensor) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_sensor/share/hexapod_sensor/local_setup.sh\n'}
+[8.679524] (hexapod_sensor) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_sensor/share/hexapod_sensor/local_setup.zsh\n'}
+[8.679639] (hexapod_sensor) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_sensor/share/hexapod_sensor/local_setup.dsv\n'}
+[8.680706] (hexapod_sensor) StdoutLine: {'line': b'-- Symlinking: /home/arjuna/KRSRI2026/install/hexapod_sensor/share/hexapod_sensor/package.dsv\n'}
+[8.701535] (hexapod_sensor) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_sensor/share/ament_index/resource_index/packages/hexapod_sensor\n'}
+[8.703480] (hexapod_sensor) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_sensor/share/hexapod_sensor/cmake/hexapod_sensorConfig.cmake\n'}
+[8.704401] (hexapod_sensor) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_sensor/share/hexapod_sensor/cmake/hexapod_sensorConfig-version.cmake\n'}
+[8.716958] (hexapod_sensor) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/hexapod_sensor/share/hexapod_sensor/package.xml\n'}
+[8.744625] (hexapod_sensor) CommandEnded: {'returncode': 0}
+[8.788803] (-) TimerEvent: {}
+[8.910314] (-) TimerEvent: {}
+[8.932989] (hexapod_sensor) JobEnded: {'identifier': 'hexapod_sensor', 'rc': 0}
+[9.012145] (-) TimerEvent: {}
+[9.113419] (-) TimerEvent: {}
+[9.214235] (-) TimerEvent: {}
+[9.318959] (-) TimerEvent: {}
+[9.440960] (-) TimerEvent: {}
+[9.541549] (-) TimerEvent: {}
+[9.646539] (-) TimerEvent: {}
+[9.758514] (-) TimerEvent: {}
+[9.861017] (-) TimerEvent: {}
+[9.971824] (-) TimerEvent: {}
+[10.072218] (-) TimerEvent: {}
+[10.176118] (-) TimerEvent: {}
+[10.279520] (-) TimerEvent: {}
+[10.380328] (-) TimerEvent: {}
+[10.482305] (-) TimerEvent: {}
+[10.593347] (-) TimerEvent: {}
+[10.698898] (-) TimerEvent: {}
+[10.800127] (-) TimerEvent: {}
+[10.891127] (hexapod_bringup) StdoutLine: {'line': b'running egg_info\n'}
+[10.904806] (-) TimerEvent: {}
+[11.005357] (-) TimerEvent: {}
+[11.007816] (hexapod_bringup) StdoutLine: {'line': b'writing ../../build/hexapod_bringup/hexapod_bringup.egg-info/PKG-INFO\n'}
+[11.018934] (hexapod_bringup) StdoutLine: {'line': b'writing dependency_links to ../../build/hexapod_bringup/hexapod_bringup.egg-info/dependency_links.txt\n'}
+[11.020373] (hexapod_bringup) StdoutLine: {'line': b'writing requirements to ../../build/hexapod_bringup/hexapod_bringup.egg-info/requires.txt\n'}
+[11.028081] (hexapod_bringup) StdoutLine: {'line': b'writing top-level names to ../../build/hexapod_bringup/hexapod_bringup.egg-info/top_level.txt\n'}
+[11.106069] (-) TimerEvent: {}
+[11.251712] (-) TimerEvent: {}
+[11.354914] (-) TimerEvent: {}
+[11.459425] (-) TimerEvent: {}
+[11.540274] (krsri_vision) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'egg_info', '--egg-base', '../../build/krsri_vision', 'build', '--build-base', '/home/arjuna/KRSRI2026/build/krsri_vision/build', 'install', '--record', '/home/arjuna/KRSRI2026/build/krsri_vision/install.log', '--single-version-externally-managed', 'install_data'], 'cwd': '/home/arjuna/KRSRI2026/src/krsri_vision', 'env': {'NX_ROOT': '/home/arjuna/.nx', 'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/2402-4-arjuna-desktop_TIME1142955', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'MAIL': '/var/mail/arjuna', 'USER': 'arjuna', 'ROS_PACKAGE_PATH': '/home/arjuna/KRSRI2026/install/msgs/share', 'XDG_SESSION_TYPE': 'x11', 'NX_SYSTEM': '/usr/NX', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arjuna', 'OLDPWD': '/home/arjuna', 'DESKTOP_SESSION': 'ubuntu-xorg', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/tmp/dbus-ACjRDv1c5E,guid=6e94b56196fddf47216f447b69fdf13d', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator2cc6ef39a2546eceee281685e3dda79f7', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '35062', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'no', 'COLCON_PREFIX_PATH': '/home/arjuna/KRSRI2026/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'arjuna', 'PULSE_SERVER': 'tcp:127.0.0.1:3001', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/pkgconfig', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'arjuna', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/home/arjuna/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/arjuna/.local/bin', 'SESSION_MANAGER': 'local/arjuna-desktop:@/tmp/.ICE-unix/2252,unix/arjuna-desktop:/tmp/.ICE-unix/2252', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':1001', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'NX_TEMP': '/tmp', 'XMODIFIERS': '@im=ibus', 'XAUTHORITY': '/home/arjuna/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/krsri_vision:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/hexapod_controller:/home/arjuna/KRSRI2026/install/hexapod_bringup:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:39e9746b-a3df-41be-9721-99ad5c041d0f', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'NX_CUPS_BIN': '/usr/bin', 'PIPEWIRE_REMOTE': 'pipewire-1001', 'NX_SESSION_ID': '062FFF4B75860AD880AE59A11163FFAE', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/arjuna/KRSRI2026/build/krsri_vision', 'NX_RUNNER': '/usr/NX/bin/nxrunner', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arjuna/KRSRI2026/build/krsri_vision/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/arjuna/KRSRI2026/install/krsri_vision/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/krsri_vision/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/hexapod_bringup/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages:/home/arjuna/.local/lib/python3.12/site-packages', 'COLCON': '1', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/msgs:/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'NX_CONNECTION': '172.20.10.3 49468 172.20.10.2 4000', 'NXDIR': '/usr/NX'}, 'shell': False}
+[11.559548] (-) TimerEvent: {}
+[11.569908] (hexapod_bringup) StdoutLine: {'line': b"reading manifest file '../../build/hexapod_bringup/hexapod_bringup.egg-info/SOURCES.txt'\n"}
+[11.586845] (hexapod_bringup) StdoutLine: {'line': b"writing manifest file '../../build/hexapod_bringup/hexapod_bringup.egg-info/SOURCES.txt'\n"}
+[11.601635] (hexapod_bringup) StdoutLine: {'line': b'running build\n'}
+[11.602020] (hexapod_bringup) StdoutLine: {'line': b'running build_py\n'}
+[11.616059] (hexapod_bringup) StdoutLine: {'line': b'running install\n'}
+[11.654571] (hexapod_bringup) StdoutLine: {'line': b'running install_lib\n'}
+[11.659694] (-) TimerEvent: {}
+[11.760609] (-) TimerEvent: {}
+[11.796795] (hexapod_bringup) StdoutLine: {'line': b'running install_data\n'}
+[11.797446] (hexapod_bringup) StdoutLine: {'line': b'running install_egg_info\n'}
+[11.862918] (-) TimerEvent: {}
+[11.964228] (-) TimerEvent: {}
+[12.014139] (hexapod_bringup) StdoutLine: {'line': b"removing '/home/arjuna/KRSRI2026/install/hexapod_bringup/lib/python3.12/site-packages/hexapod_bringup-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[12.021886] (hexapod_bringup) StdoutLine: {'line': b'Copying ../../build/hexapod_bringup/hexapod_bringup.egg-info to /home/arjuna/KRSRI2026/install/hexapod_bringup/lib/python3.12/site-packages/hexapod_bringup-0.0.0-py3.12.egg-info\n'}
+[12.029015] (hexapod_bringup) StdoutLine: {'line': b'running install_scripts\n'}
+[12.069821] (-) TimerEvent: {}
+[12.172818] (-) TimerEvent: {}
+[12.276537] (-) TimerEvent: {}
+[12.380332] (-) TimerEvent: {}
+[12.483876] (-) TimerEvent: {}
+[12.598744] (-) TimerEvent: {}
+[12.672351] (krsri_vision) StdoutLine: {'line': b'running egg_info\n'}
+[12.705302] (-) TimerEvent: {}
+[12.720782] (krsri_vision) StdoutLine: {'line': b'writing ../../build/krsri_vision/krsri_vision.egg-info/PKG-INFO\n'}
+[12.721667] (krsri_vision) StdoutLine: {'line': b'writing dependency_links to ../../build/krsri_vision/krsri_vision.egg-info/dependency_links.txt\n'}
+[12.726596] (krsri_vision) StdoutLine: {'line': b'writing entry points to ../../build/krsri_vision/krsri_vision.egg-info/entry_points.txt\n'}
+[12.727075] (krsri_vision) StdoutLine: {'line': b'writing requirements to ../../build/krsri_vision/krsri_vision.egg-info/requires.txt\n'}
+[12.727208] (krsri_vision) StdoutLine: {'line': b'writing top-level names to ../../build/krsri_vision/krsri_vision.egg-info/top_level.txt\n'}
+[12.807081] (-) TimerEvent: {}
+[12.855148] (krsri_vision) StdoutLine: {'line': b"reading manifest file '../../build/krsri_vision/krsri_vision.egg-info/SOURCES.txt'\n"}
+[12.856756] (krsri_vision) StdoutLine: {'line': b"writing manifest file '../../build/krsri_vision/krsri_vision.egg-info/SOURCES.txt'\n"}
+[12.856969] (krsri_vision) StdoutLine: {'line': b'running build\n'}
+[12.857114] (krsri_vision) StdoutLine: {'line': b'running build_py\n'}
+[12.857277] (krsri_vision) StdoutLine: {'line': b'running install\n'}
+[12.885807] (krsri_vision) StdoutLine: {'line': b'running install_lib\n'}
+[12.910087] (-) TimerEvent: {}
+[12.926036] (krsri_vision) StdoutLine: {'line': b'running install_data\n'}
+[12.927155] (krsri_vision) StdoutLine: {'line': b'running install_egg_info\n'}
+[12.971938] (krsri_vision) StdoutLine: {'line': b"removing '/home/arjuna/KRSRI2026/install/krsri_vision/lib/python3.12/site-packages/krsri_vision-0.0.0-py3.12.egg-info' (and everything under it)\n"}
+[12.998561] (krsri_vision) StdoutLine: {'line': b'Copying ../../build/krsri_vision/krsri_vision.egg-info to /home/arjuna/KRSRI2026/install/krsri_vision/lib/python3.12/site-packages/krsri_vision-0.0.0-py3.12.egg-info\n'}
+[13.005081] (krsri_vision) StdoutLine: {'line': b'running install_scripts\n'}
+[13.010258] (-) TimerEvent: {}
+[13.111392] (-) TimerEvent: {}
+[13.212271] (-) TimerEvent: {}
+[13.315362] (-) TimerEvent: {}
+[13.421507] (-) TimerEvent: {}
+[13.488449] (krsri_vision) StdoutLine: {'line': b'Installing vision_node script to /home/arjuna/KRSRI2026/install/krsri_vision/lib/krsri_vision\n'}
+[13.488973] (krsri_vision) StdoutLine: {'line': b"writing list of installed files to '/home/arjuna/KRSRI2026/build/krsri_vision/install.log'\n"}
+[13.523214] (-) TimerEvent: {}
+[13.624002] (-) TimerEvent: {}
+[13.661617] (krsri_vision) CommandEnded: {'returncode': 0}
+[13.731310] (-) TimerEvent: {}
+[13.734882] (krsri_vision) JobEnded: {'identifier': 'krsri_vision', 'rc': 0}
+[13.831434] (-) TimerEvent: {}
+[13.931874] (-) TimerEvent: {}
+[14.032328] (-) TimerEvent: {}
+[14.132776] (-) TimerEvent: {}
+[14.193584] (hexapod_bringup) StdoutLine: {'line': b"writing list of installed files to '/home/arjuna/KRSRI2026/build/hexapod_bringup/install.log'\n"}
+[14.232911] (-) TimerEvent: {}
+[14.337958] (-) TimerEvent: {}
+[14.375851] (hexapod_bringup) CommandEnded: {'returncode': 0}
+[14.452613] (hexapod_bringup) JobEnded: {'identifier': 'hexapod_bringup', 'rc': 0}
+[14.453350] (-) TimerEvent: {}
+[14.553771] (-) TimerEvent: {}
+[14.662604] (-) TimerEvent: {}
+[14.781913] (-) TimerEvent: {}
+[14.892413] (-) TimerEvent: {}
+[14.996497] (-) TimerEvent: {}
+[15.097716] (-) TimerEvent: {}
+[15.213482] (-) TimerEvent: {}
+[15.325441] (-) TimerEvent: {}
+[15.452083] (-) TimerEvent: {}
+[15.552961] (-) TimerEvent: {}
+[15.658419] (-) TimerEvent: {}
+[15.770235] (-) TimerEvent: {}
+[15.871212] (-) TimerEvent: {}
+[15.978842] (-) TimerEvent: {}
+[16.080944] (-) TimerEvent: {}
+[16.185847] (-) TimerEvent: {}
+[16.287435] (-) TimerEvent: {}
+[16.389292] (-) TimerEvent: {}
+[16.492246] (-) TimerEvent: {}
+[16.598820] (-) TimerEvent: {}
+[16.720213] (-) TimerEvent: {}
+[16.833551] (-) TimerEvent: {}
+[16.937883] (-) TimerEvent: {}
+[17.039855] (-) TimerEvent: {}
+[17.146804] (-) TimerEvent: {}
+[17.253871] (-) TimerEvent: {}
+[17.366931] (-) TimerEvent: {}
+[17.467477] (-) TimerEvent: {}
+[17.578293] (-) TimerEvent: {}
+[17.678683] (-) TimerEvent: {}
+[17.781921] (-) TimerEvent: {}
+[17.898005] (-) TimerEvent: {}
+[17.998444] (-) TimerEvent: {}
+[18.109191] (-) TimerEvent: {}
+[18.217844] (-) TimerEvent: {}
+[18.322816] (-) TimerEvent: {}
+[18.439041] (-) TimerEvent: {}
+[18.540046] (-) TimerEvent: {}
+[18.640840] (-) TimerEvent: {}
+[18.741292] (-) TimerEvent: {}
+[18.846396] (-) TimerEvent: {}
+[18.946818] (-) TimerEvent: {}
+[19.050926] (-) TimerEvent: {}
+[19.156213] (-) TimerEvent: {}
+[19.256660] (-) TimerEvent: {}
+[19.360350] (-) TimerEvent: {}
+[19.462583] (-) TimerEvent: {}
+[19.577619] (-) TimerEvent: {}
+[19.679814] (-) TimerEvent: {}
+[19.780876] (-) TimerEvent: {}
+[19.881406] (-) TimerEvent: {}
+[19.982477] (-) TimerEvent: {}
+[20.088011] (-) TimerEvent: {}
+[20.188614] (-) TimerEvent: {}
+[20.289250] (-) TimerEvent: {}
+[20.391748] (-) TimerEvent: {}
+[20.493339] (-) TimerEvent: {}
+[20.598523] (-) TimerEvent: {}
+[20.713556] (-) TimerEvent: {}
+[20.816830] (-) TimerEvent: {}
+[20.922629] (-) TimerEvent: {}
+[21.032231] (-) TimerEvent: {}
+[21.133743] (-) TimerEvent: {}
+[21.240008] (-) TimerEvent: {}
+[21.340509] (-) TimerEvent: {}
+[21.444133] (-) TimerEvent: {}
+[21.556603] (-) TimerEvent: {}
+[21.659225] (-) TimerEvent: {}
+[21.759889] (-) TimerEvent: {}
+[21.866938] (-) TimerEvent: {}
+[21.968010] (-) TimerEvent: {}
+[22.171876] (-) TimerEvent: {}
+[22.279520] (-) TimerEvent: {}
+[22.386091] (-) TimerEvent: {}
+[22.486549] (-) TimerEvent: {}
+[22.587831] (-) TimerEvent: {}
+[22.694653] (-) TimerEvent: {}
+[22.812941] (-) TimerEvent: {}
+[22.927895] (-) TimerEvent: {}
+[23.028845] (-) TimerEvent: {}
+[23.129323] (-) TimerEvent: {}
+[23.229752] (-) TimerEvent: {}
+[23.343957] (-) TimerEvent: {}
+[23.457124] (-) TimerEvent: {}
+[23.559246] (-) TimerEvent: {}
+[23.670837] (-) TimerEvent: {}
+[23.771856] (-) TimerEvent: {}
+[23.876787] (-) TimerEvent: {}
+[23.988877] (-) TimerEvent: {}
+[24.101837] (-) TimerEvent: {}
+[24.205811] (-) TimerEvent: {}
+[24.320415] (-) TimerEvent: {}
+[24.442270] (-) TimerEvent: {}
+[24.557626] (-) TimerEvent: {}
+[24.692871] (-) TimerEvent: {}
+[24.793419] (-) TimerEvent: {}
+[24.893760] (-) TimerEvent: {}
+[24.994538] (-) TimerEvent: {}
+[25.095017] (-) TimerEvent: {}
+[25.195676] (-) TimerEvent: {}
+[25.300828] (-) TimerEvent: {}
+[25.403853] (-) TimerEvent: {}
+[25.504363] (-) TimerEvent: {}
+[25.604936] (-) TimerEvent: {}
+[25.706079] (-) TimerEvent: {}
+[25.808813] (-) TimerEvent: {}
+[25.918874] (-) TimerEvent: {}
+[26.023616] (-) TimerEvent: {}
+[26.124826] (-) TimerEvent: {}
+[26.225286] (-) TimerEvent: {}
+[26.326863] (-) TimerEvent: {}
+[26.429073] (-) TimerEvent: {}
+[26.530808] (-) TimerEvent: {}
+[26.631460] (-) TimerEvent: {}
+[26.732820] (-) TimerEvent: {}
+[26.833461] (-) TimerEvent: {}
+[26.936954] (-) TimerEvent: {}
+[27.040203] (-) TimerEvent: {}
+[27.143185] (-) TimerEvent: {}
+[27.249043] (-) TimerEvent: {}
+[27.352545] (-) TimerEvent: {}
+[27.453405] (-) TimerEvent: {}
+[27.562511] (-) TimerEvent: {}
+[27.664802] (-) TimerEvent: {}
+[27.769597] (-) TimerEvent: {}
+[27.879168] (-) TimerEvent: {}
+[27.979768] (-) TimerEvent: {}
+[28.080385] (-) TimerEvent: {}
+[28.183781] (-) TimerEvent: {}
+[28.290828] (-) TimerEvent: {}
+[28.391516] (-) TimerEvent: {}
+[28.496087] (-) TimerEvent: {}
+[28.598116] (-) TimerEvent: {}
+[28.698651] (-) TimerEvent: {}
+[28.802094] (-) TimerEvent: {}
+[28.902550] (-) TimerEvent: {}
+[29.005153] (-) TimerEvent: {}
+[29.106843] (-) TimerEvent: {}
+[29.207355] (-) TimerEvent: {}
+[29.309837] (-) TimerEvent: {}
+[29.420048] (-) TimerEvent: {}
+[29.528836] (-) TimerEvent: {}
+[29.670432] (-) TimerEvent: {}
+[29.771875] (-) TimerEvent: {}
+[29.890817] (-) TimerEvent: {}
+[30.001771] (-) TimerEvent: {}
+[30.110838] (-) TimerEvent: {}
+[30.211326] (-) TimerEvent: {}
+[30.316833] (-) TimerEvent: {}
+[30.417357] (-) TimerEvent: {}
+[30.521796] (-) TimerEvent: {}
+[30.622822] (-) TimerEvent: {}
+[30.732823] (-) TimerEvent: {}
+[30.835527] (-) TimerEvent: {}
+[30.937696] (-) TimerEvent: {}
+[31.039842] (-) TimerEvent: {}
+[31.143286] (-) TimerEvent: {}
+[31.246471] (-) TimerEvent: {}
+[31.354424] (-) TimerEvent: {}
+[31.459278] (-) TimerEvent: {}
+[31.559684] (-) TimerEvent: {}
+[31.677002] (-) TimerEvent: {}
+[31.781812] (-) TimerEvent: {}
+[31.883036] (-) TimerEvent: {}
+[31.990809] (-) TimerEvent: {}
+[32.095848] (-) TimerEvent: {}
+[32.202813] (-) TimerEvent: {}
+[32.307922] (-) TimerEvent: {}
+[32.408669] (-) TimerEvent: {}
+[32.509169] (-) TimerEvent: {}
+[32.609663] (-) TimerEvent: {}
+[32.712951] (-) TimerEvent: {}
+[32.813505] (-) TimerEvent: {}
+[32.913952] (-) TimerEvent: {}
+[33.014397] (-) TimerEvent: {}
+[33.114800] (-) TimerEvent: {}
+[33.215205] (-) TimerEvent: {}
+[33.315813] (-) TimerEvent: {}
+[33.418800] (-) TimerEvent: {}
+[33.519276] (-) TimerEvent: {}
+[33.619690] (-) TimerEvent: {}
+[33.720519] (-) TimerEvent: {}
+[33.821030] (-) TimerEvent: {}
+[33.929818] (-) TimerEvent: {}
+[34.032825] (-) TimerEvent: {}
+[34.144102] (-) TimerEvent: {}
+[34.246772] (-) TimerEvent: {}
+[34.347803] (-) TimerEvent: {}
+[34.448195] (-) TimerEvent: {}
+[34.548578] (-) TimerEvent: {}
+[34.663135] (-) TimerEvent: {}
+[34.771838] (-) TimerEvent: {}
+[34.872429] (-) TimerEvent: {}
+[34.973285] (-) TimerEvent: {}
+[35.074052] (-) TimerEvent: {}
+[35.174947] (-) TimerEvent: {}
+[35.275347] (-) TimerEvent: {}
+[35.375764] (-) TimerEvent: {}
+[35.476222] (-) TimerEvent: {}
+[35.591004] (-) TimerEvent: {}
+[35.700830] (-) TimerEvent: {}
+[35.811253] (-) TimerEvent: {}
+[35.917699] (-) TimerEvent: {}
+[36.018857] (-) TimerEvent: {}
+[36.120124] (-) TimerEvent: {}
+[36.249837] (-) TimerEvent: {}
+[36.353832] (-) TimerEvent: {}
+[36.454983] (-) TimerEvent: {}
+[36.556825] (-) TimerEvent: {}
+[36.664995] (-) TimerEvent: {}
+[36.771588] (-) TimerEvent: {}
+[36.874061] (-) TimerEvent: {}
+[36.974515] (-) TimerEvent: {}
+[37.075517] (-) TimerEvent: {}
+[37.176049] (-) TimerEvent: {}
+[37.279139] (-) TimerEvent: {}
+[37.379774] (-) TimerEvent: {}
+[37.480340] (-) TimerEvent: {}
+[37.581229] (-) TimerEvent: {}
+[37.683625] (-) TimerEvent: {}
+[37.789235] (-) TimerEvent: {}
+[37.889558] (-) TimerEvent: {}
+[37.990117] (-) TimerEvent: {}
+[38.090875] (-) TimerEvent: {}
+[38.192525] (-) TimerEvent: {}
+[38.298415] (-) TimerEvent: {}
+[38.399185] (-) TimerEvent: {}
+[38.508887] (-) TimerEvent: {}
+[38.609522] (-) TimerEvent: {}
+[38.714429] (-) TimerEvent: {}
+[38.815251] (-) TimerEvent: {}
+[38.915671] (-) TimerEvent: {}
+[39.016243] (-) TimerEvent: {}
+[39.118884] (-) TimerEvent: {}
+[39.221266] (-) TimerEvent: {}
+[39.330829] (-) TimerEvent: {}
+[39.431364] (-) TimerEvent: {}
+[39.534255] (-) TimerEvent: {}
+[39.634934] (-) TimerEvent: {}
+[39.736666] (-) TimerEvent: {}
+[39.837652] (-) TimerEvent: {}
+[39.939480] (-) TimerEvent: {}
+[40.041839] (-) TimerEvent: {}
+[40.142547] (-) TimerEvent: {}
+[40.250676] (-) TimerEvent: {}
+[40.353854] (-) TimerEvent: {}
+[40.457285] (-) TimerEvent: {}
+[40.558995] (-) TimerEvent: {}
+[40.659746] (-) TimerEvent: {}
+[40.761198] (-) TimerEvent: {}
+[40.864801] (-) TimerEvent: {}
+[40.965446] (-) TimerEvent: {}
+[41.069697] (-) TimerEvent: {}
+[41.170314] (-) TimerEvent: {}
+[41.271943] (-) TimerEvent: {}
+[41.372895] (-) TimerEvent: {}
+[41.475183] (-) TimerEvent: {}
+[41.595199] (-) TimerEvent: {}
+[41.700851] (-) TimerEvent: {}
+[41.802354] (-) TimerEvent: {}
+[41.903984] (-) TimerEvent: {}
+[42.008570] (-) TimerEvent: {}
+[42.110867] (-) TimerEvent: {}
+[42.220834] (-) TimerEvent: {}
+[42.326833] (-) TimerEvent: {}
+[42.431562] (-) TimerEvent: {}
+[42.601381] (-) TimerEvent: {}
+[42.705824] (-) TimerEvent: {}
+[42.811818] (-) TimerEvent: {}
+[42.912269] (-) TimerEvent: {}
+[43.012987] (-) TimerEvent: {}
+[43.113463] (-) TimerEvent: {}
+[43.214013] (-) TimerEvent: {}
+[43.314539] (-) TimerEvent: {}
+[43.417685] (-) TimerEvent: {}
+[43.520834] (-) TimerEvent: {}
+[43.621272] (-) TimerEvent: {}
+[43.721760] (-) TimerEvent: {}
+[43.822199] (-) TimerEvent: {}
+[43.924913] (-) TimerEvent: {}
+[44.028824] (-) TimerEvent: {}
+[44.129572] (-) TimerEvent: {}
+[44.230493] (-) TimerEvent: {}
+[44.331138] (-) TimerEvent: {}
+[44.433704] (-) TimerEvent: {}
+[44.534097] (-) TimerEvent: {}
+[44.634694] (-) TimerEvent: {}
+[44.740896] (-) TimerEvent: {}
+[44.866974] (-) TimerEvent: {}
+[44.979605] (-) TimerEvent: {}
+[45.169917] (-) TimerEvent: {}
+[45.276186] (-) TimerEvent: {}
+[45.389624] (-) TimerEvent: {}
+[45.492006] (-) TimerEvent: {}
+[45.602899] (-) TimerEvent: {}
+[45.708568] (-) TimerEvent: {}
+[45.815510] (-) TimerEvent: {}
+[45.917529] (-) TimerEvent: {}
+[46.025234] (-) TimerEvent: {}
+[46.139982] (-) TimerEvent: {}
+[46.256582] (-) TimerEvent: {}
+[46.357044] (-) TimerEvent: {}
+[46.457534] (-) TimerEvent: {}
+[46.568863] (-) TimerEvent: {}
+[46.670812] (-) TimerEvent: {}
+[46.771231] (-) TimerEvent: {}
+[46.871839] (-) TimerEvent: {}
+[46.974974] (-) TimerEvent: {}
+[47.101763] (-) TimerEvent: {}
+[47.206812] (-) TimerEvent: {}
+[47.307449] (-) TimerEvent: {}
+[47.409476] (-) TimerEvent: {}
+[47.522051] (-) TimerEvent: {}
+[47.624294] (-) TimerEvent: {}
+[47.725324] (-) TimerEvent: {}
+[47.835333] (-) TimerEvent: {}
+[47.936162] (-) TimerEvent: {}
+[48.048392] (-) TimerEvent: {}
+[48.150847] (-) TimerEvent: {}
+[48.255936] (-) TimerEvent: {}
+[48.361920] (-) TimerEvent: {}
+[48.468422] (-) TimerEvent: {}
+[48.570823] (-) TimerEvent: {}
+[48.671400] (-) TimerEvent: {}
+[48.777862] (-) TimerEvent: {}
+[48.878271] (-) TimerEvent: {}
+[48.978668] (-) TimerEvent: {}
+[49.079851] (-) TimerEvent: {}
+[49.180533] (-) TimerEvent: {}
+[49.281118] (-) TimerEvent: {}
+[49.383490] (-) TimerEvent: {}
+[49.486253] (-) TimerEvent: {}
+[49.586871] (-) TimerEvent: {}
+[49.705076] (-) TimerEvent: {}
+[49.831641] (-) TimerEvent: {}
+[49.932187] (-) TimerEvent: {}
+[50.032803] (-) TimerEvent: {}
+[50.133582] (-) TimerEvent: {}
+[50.239311] (-) TimerEvent: {}
+[50.340940] (-) TimerEvent: {}
+[50.441845] (-) TimerEvent: {}
+[50.550136] (-) TimerEvent: {}
+[50.650573] (-) TimerEvent: {}
+[50.751322] (-) TimerEvent: {}
+[50.851937] (-) TimerEvent: {}
+[50.961108] (-) TimerEvent: {}
+[51.061934] (-) TimerEvent: {}
+[51.169846] (-) TimerEvent: {}
+[51.271824] (-) TimerEvent: {}
+[51.372443] (-) TimerEvent: {}
+[51.473064] (-) TimerEvent: {}
+[51.574356] (-) TimerEvent: {}
+[51.701856] (-) TimerEvent: {}
+[51.802388] (-) TimerEvent: {}
+[51.904197] (-) TimerEvent: {}
+[52.006876] (-) TimerEvent: {}
+[52.117949] (-) TimerEvent: {}
+[52.218532] (-) TimerEvent: {}
+[52.336363] (-) TimerEvent: {}
+[52.443878] (-) TimerEvent: {}
+[52.546842] (-) TimerEvent: {}
+[52.647410] (-) TimerEvent: {}
+[52.760840] (-) TimerEvent: {}
+[52.898571] (-) TimerEvent: {}
+[53.000926] (-) TimerEvent: {}
+[53.113844] (-) TimerEvent: {}
+[53.218112] (-) TimerEvent: {}
+[53.353834] (-) TimerEvent: {}
+[53.457182] (-) TimerEvent: {}
+[53.562888] (-) TimerEvent: {}
+[53.701169] (-) TimerEvent: {}
+[53.833007] (-) TimerEvent: {}
+[53.949863] (-) TimerEvent: {}
+[54.050432] (-) TimerEvent: {}
+[54.211069] (-) TimerEvent: {}
+[54.316827] (-) TimerEvent: {}
+[54.457855] (-) TimerEvent: {}
+[54.574897] (-) TimerEvent: {}
+[54.764911] (-) TimerEvent: {}
+[54.877605] (-) TimerEvent: {}
+[54.986064] (-) TimerEvent: {}
+[55.089877] (-) TimerEvent: {}
+[55.190749] (-) TimerEvent: {}
+[55.291520] (-) TimerEvent: {}
+[55.392444] (-) TimerEvent: {}
+[55.496844] (-) TimerEvent: {}
+[55.597621] (-) TimerEvent: {}
+[55.699839] (-) TimerEvent: {}
+[55.800685] (-) TimerEvent: {}
+[55.901373] (-) TimerEvent: {}
+[56.001841] (-) TimerEvent: {}
+[56.103763] (-) TimerEvent: {}
+[56.205294] (-) TimerEvent: {}
+[56.306925] (-) TimerEvent: {}
+[56.408010] (-) TimerEvent: {}
+[56.511222] (-) TimerEvent: {}
+[56.617995] (-) TimerEvent: {}
+[56.720843] (-) TimerEvent: {}
+[56.821329] (-) TimerEvent: {}
+[56.921998] (-) TimerEvent: {}
+[57.025831] (-) TimerEvent: {}
+[57.135194] (-) TimerEvent: {}
+[57.238039] (-) TimerEvent: {}
+[57.348477] (-) TimerEvent: {}
+[57.462139] (-) TimerEvent: {}
+[57.582851] (-) TimerEvent: {}
+[57.767819] (-) TimerEvent: {}
+[57.880668] (-) TimerEvent: {}
+[57.981547] (-) TimerEvent: {}
+[58.082524] (-) TimerEvent: {}
+[58.196815] (-) TimerEvent: {}
+[58.298294] (-) TimerEvent: {}
+[58.398740] (-) TimerEvent: {}
+[58.500432] (-) TimerEvent: {}
+[58.604796] (-) TimerEvent: {}
+[58.705454] (-) TimerEvent: {}
+[58.825818] (-) TimerEvent: {}
+[58.927004] (-) TimerEvent: {}
+[59.027808] (-) TimerEvent: {}
+[59.139814] (-) TimerEvent: {}
+[59.243598] (-) TimerEvent: {}
+[59.347846] (-) TimerEvent: {}
+[59.452456] (-) TimerEvent: {}
+[59.556074] (-) TimerEvent: {}
+[59.656797] (-) TimerEvent: {}
+[59.765744] (-) TimerEvent: {}
+[59.866239] (-) TimerEvent: {}
+[59.966812] (-) TimerEvent: {}
+[60.089851] (-) TimerEvent: {}
+[60.190332] (-) TimerEvent: {}
+[60.290765] (-) TimerEvent: {}
+[60.391325] (-) TimerEvent: {}
+[60.492045] (-) TimerEvent: {}
+[60.602140] (-) TimerEvent: {}
+[60.703763] (-) TimerEvent: {}
+[60.805149] (-) TimerEvent: {}
+[60.907059] (-) TimerEvent: {}
+[61.007472] (-) TimerEvent: {}
+[61.108187] (-) TimerEvent: {}
+[61.210151] (-) TimerEvent: {}
+[61.314652] (-) TimerEvent: {}
+[61.415881] (-) TimerEvent: {}
+[61.517176] (-) TimerEvent: {}
+[61.619251] (-) TimerEvent: {}
+[61.722830] (-) TimerEvent: {}
+[61.823583] (-) TimerEvent: {}
+[61.927434] (-) TimerEvent: {}
+[62.028024] (-) TimerEvent: {}
+[62.128573] (-) TimerEvent: {}
+[62.229181] (-) TimerEvent: {}
+[62.341822] (-) TimerEvent: {}
+[62.442390] (-) TimerEvent: {}
+[62.543066] (-) TimerEvent: {}
+[62.649894] (-) TimerEvent: {}
+[62.750306] (-) TimerEvent: {}
+[62.856836] (-) TimerEvent: {}
+[62.958247] (-) TimerEvent: {}
+[63.058812] (-) TimerEvent: {}
+[63.163997] (-) TimerEvent: {}
+[63.264414] (-) TimerEvent: {}
+[63.364822] (-) TimerEvent: {}
+[63.465471] (-) TimerEvent: {}
+[63.611042] (-) TimerEvent: {}
+[63.712004] (-) TimerEvent: {}
+[63.812413] (-) TimerEvent: {}
+[63.912824] (-) TimerEvent: {}
+[64.013222] (-) TimerEvent: {}
+[64.114035] (-) TimerEvent: {}
+[64.214844] (-) TimerEvent: {}
+[64.319038] (-) TimerEvent: {}
+[64.420361] (-) TimerEvent: {}
+[64.523315] (-) TimerEvent: {}
+[64.623968] (-) TimerEvent: {}
+[64.726244] (-) TimerEvent: {}
+[64.830319] (-) TimerEvent: {}
+[64.931125] (-) TimerEvent: {}
+[65.035770] (-) TimerEvent: {}
+[65.139353] (-) TimerEvent: {}
+[65.246862] (-) TimerEvent: {}
+[65.349007] (-) TimerEvent: {}
+[65.451860] (-) TimerEvent: {}
+[65.565878] (-) TimerEvent: {}
+[65.666576] (-) TimerEvent: {}
+[65.767238] (-) TimerEvent: {}
+[65.867882] (-) TimerEvent: {}
+[65.968352] (-) TimerEvent: {}
+[66.070845] (-) TimerEvent: {}
+[66.178819] (-) TimerEvent: {}
+[66.279225] (-) TimerEvent: {}
+[66.380028] (-) TimerEvent: {}
+[66.480862] (-) TimerEvent: {}
+[66.602369] (-) TimerEvent: {}
+[66.721465] (-) TimerEvent: {}
+[66.821976] (-) TimerEvent: {}
+[66.930917] (-) TimerEvent: {}
+[67.098358] (-) TimerEvent: {}
+[67.200431] (-) TimerEvent: {}
+[67.305312] (-) TimerEvent: {}
+[67.409814] (-) TimerEvent: {}
+[67.510285] (-) TimerEvent: {}
+[67.615903] (-) TimerEvent: {}
+[67.754986] (-) TimerEvent: {}
+[67.856384] (-) TimerEvent: {}
+[67.977842] (-) TimerEvent: {}
+[68.079136] (-) TimerEvent: {}
+[68.180185] (-) TimerEvent: {}
+[68.282436] (-) TimerEvent: {}
+[68.388081] (-) TimerEvent: {}
+[68.490445] (-) TimerEvent: {}
+[68.593386] (-) TimerEvent: {}
+[68.697871] (-) TimerEvent: {}
+[68.799317] (-) TimerEvent: {}
+[68.899995] (-) TimerEvent: {}
+[69.026822] (-) TimerEvent: {}
+[69.129173] (-) TimerEvent: {}
+[69.229972] (-) TimerEvent: {}
+[69.339158] (-) TimerEvent: {}
+[69.448128] (-) TimerEvent: {}
+[69.561153] (-) TimerEvent: {}
+[69.665663] (-) TimerEvent: {}
+[69.774525] (-) TimerEvent: {}
+[69.875009] (-) TimerEvent: {}
+[69.975893] (-) TimerEvent: {}
+[70.079830] (-) TimerEvent: {}
+[70.180704] (-) TimerEvent: {}
+[70.282638] (-) TimerEvent: {}
+[70.383227] (-) TimerEvent: {}
+[70.484845] (-) TimerEvent: {}
+[70.586941] (-) TimerEvent: {}
+[70.693185] (-) TimerEvent: {}
+[70.799616] (-) TimerEvent: {}
+[70.904112] (-) TimerEvent: {}
+[71.010940] (-) TimerEvent: {}
+[71.117993] (-) TimerEvent: {}
+[71.222121] (-) TimerEvent: {}
+[71.326595] (-) TimerEvent: {}
+[71.433467] (-) TimerEvent: {}
+[71.568934] (-) TimerEvent: {}
+[71.672333] (-) TimerEvent: {}
+[71.774870] (-) TimerEvent: {}
+[71.875495] (-) TimerEvent: {}
+[71.977435] (-) TimerEvent: {}
+[72.078029] (-) TimerEvent: {}
+[72.182529] (-) TimerEvent: {}
+[72.284833] (-) TimerEvent: {}
+[72.385290] (-) TimerEvent: {}
+[72.487825] (-) TimerEvent: {}
+[72.588284] (-) TimerEvent: {}
+[72.689755] (-) TimerEvent: {}
+[72.791818] (-) TimerEvent: {}
+[72.892243] (-) TimerEvent: {}
+[72.992672] (-) TimerEvent: {}
+[73.093264] (-) TimerEvent: {}
+[73.194629] (-) TimerEvent: {}
+[73.295503] (-) TimerEvent: {}
+[73.398980] (-) TimerEvent: {}
+[73.499692] (-) TimerEvent: {}
+[73.600173] (-) TimerEvent: {}
+[73.700786] (-) TimerEvent: {}
+[73.801324] (-) TimerEvent: {}
+[73.901914] (-) TimerEvent: {}
+[74.002751] (-) TimerEvent: {}
+[74.103555] (-) TimerEvent: {}
+[74.205274] (-) TimerEvent: {}
+[74.305912] (-) TimerEvent: {}
+[74.406673] (-) TimerEvent: {}
+[74.509453] (-) TimerEvent: {}
+[74.610125] (-) TimerEvent: {}
+[74.711858] (-) TimerEvent: {}
+[74.812304] (-) TimerEvent: {}
+[74.912982] (-) TimerEvent: {}
+[75.017474] (-) TimerEvent: {}
+[75.119822] (-) TimerEvent: {}
+[75.229146] (-) TimerEvent: {}
+[75.354705] (-) TimerEvent: {}
+[75.456196] (-) TimerEvent: {}
+[75.558865] (-) TimerEvent: {}
+[75.659481] (-) TimerEvent: {}
+[75.760121] (-) TimerEvent: {}
+[75.862187] (-) TimerEvent: {}
+[75.962864] (-) TimerEvent: {}
+[76.063593] (-) TimerEvent: {}
+[76.165204] (-) TimerEvent: {}
+[76.268026] (-) TimerEvent: {}
+[76.368621] (-) TimerEvent: {}
+[76.469172] (-) TimerEvent: {}
+[76.570885] (-) TimerEvent: {}
+[76.673842] (-) TimerEvent: {}
+[76.776823] (-) TimerEvent: {}
+[76.877820] (-) TimerEvent: {}
+[76.979003] (-) TimerEvent: {}
+[77.080798] (-) TimerEvent: {}
+[77.183901] (-) TimerEvent: {}
+[77.284840] (-) TimerEvent: {}
+[77.385480] (-) TimerEvent: {}
+[77.487771] (-) TimerEvent: {}
+[77.573930] (aktuator) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX executable actuator_uart_node\x1b[0m\n'}
+[77.587825] (-) TimerEvent: {}
+[77.699863] (-) TimerEvent: {}
+[77.810848] (-) TimerEvent: {}
+[77.928813] (-) TimerEvent: {}
+[78.029244] (-) TimerEvent: {}
+[78.131849] (-) TimerEvent: {}
+[78.234269] (-) TimerEvent: {}
+[78.335129] (-) TimerEvent: {}
+[78.435846] (-) TimerEvent: {}
+[78.537703] (-) TimerEvent: {}
+[78.646441] (-) TimerEvent: {}
+[78.747040] (-) TimerEvent: {}
+[78.850812] (-) TimerEvent: {}
+[78.951415] (-) TimerEvent: {}
+[79.059003] (-) TimerEvent: {}
+[79.165926] (-) TimerEvent: {}
+[79.277218] (-) TimerEvent: {}
+[79.377890] (-) TimerEvent: {}
+[79.478843] (-) TimerEvent: {}
+[79.580822] (-) TimerEvent: {}
+[79.681328] (-) TimerEvent: {}
+[79.783701] (-) TimerEvent: {}
+[79.885830] (-) TimerEvent: {}
+[79.959813] (aktuator) StdoutLine: {'line': b'[100%] Built target actuator_uart_node\n'}
+[79.983509] (aktuator) CommandEnded: {'returncode': 0}
+[79.985345] (aktuator) JobProgress: {'identifier': 'aktuator', 'progress': 'install'}
+[79.987127] (aktuator) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/arjuna/KRSRI2026/build/aktuator'], 'cwd': '/home/arjuna/KRSRI2026/build/aktuator', 'env': OrderedDict({'NX_ROOT': '/home/arjuna/.nx', 'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/2402-4-arjuna-desktop_TIME1142955', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'MAIL': '/var/mail/arjuna', 'USER': 'arjuna', 'ROS_PACKAGE_PATH': '/home/arjuna/KRSRI2026/install/msgs/share', 'XDG_SESSION_TYPE': 'x11', 'NX_SYSTEM': '/usr/NX', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arjuna', 'OLDPWD': '/home/arjuna', 'DESKTOP_SESSION': 'ubuntu-xorg', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/tmp/dbus-ACjRDv1c5E,guid=6e94b56196fddf47216f447b69fdf13d', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator2cc6ef39a2546eceee281685e3dda79f7', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '35062', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'no', 'COLCON_PREFIX_PATH': '/home/arjuna/KRSRI2026/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'arjuna', 'PULSE_SERVER': 'tcp:127.0.0.1:3001', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/pkgconfig', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'arjuna', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/home/arjuna/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/arjuna/.local/bin', 'SESSION_MANAGER': 'local/arjuna-desktop:@/tmp/.ICE-unix/2252,unix/arjuna-desktop:/tmp/.ICE-unix/2252', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':1001', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'NX_TEMP': '/tmp', 'XMODIFIERS': '@im=ibus', 'XAUTHORITY': '/home/arjuna/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/krsri_vision:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/hexapod_controller:/home/arjuna/KRSRI2026/install/hexapod_bringup:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:39e9746b-a3df-41be-9721-99ad5c041d0f', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'NX_CUPS_BIN': '/usr/bin', 'PIPEWIRE_REMOTE': 'pipewire-1001', 'NX_SESSION_ID': '062FFF4B75860AD880AE59A11163FFAE', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/arjuna/KRSRI2026/build/aktuator', 'NX_RUNNER': '/usr/NX/bin/nxrunner', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/krsri_vision/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/hexapod_bringup/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages:/home/arjuna/.local/lib/python3.12/site-packages', 'COLCON': '1', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/krsri_vision:/home/arjuna/KRSRI2026/install/hexapod_bringup:/opt/ros/jazzy:/home/arjuna/KRSRI2026/install/msgs:/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'NX_CONNECTION': '172.20.10.3 49468 172.20.10.2 4000', 'NXDIR': '/usr/NX'}), 'shell': False}
+[79.988341] (-) TimerEvent: {}
+[80.003088] (aktuator) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[80.004186] (aktuator) StdoutLine: {'line': b'-- Execute custom install script\n'}
+[80.007069] (aktuator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/aktuator/lib/aktuator/actuator_uart_node\n'}
+[80.008966] (aktuator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/aktuator/share/ament_index/resource_index/package_run_dependencies/aktuator\n'}
+[80.009304] (aktuator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/aktuator/share/ament_index/resource_index/parent_prefix_path/aktuator\n'}
+[80.010419] (aktuator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/aktuator/share/aktuator/environment/ament_prefix_path.sh\n'}
+[80.011143] (aktuator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/aktuator/share/aktuator/environment/ament_prefix_path.dsv\n'}
+[80.011564] (aktuator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/aktuator/share/aktuator/environment/path.sh\n'}
+[80.014034] (aktuator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/aktuator/share/aktuator/environment/path.dsv\n'}
+[80.015135] (aktuator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/aktuator/share/aktuator/local_setup.bash\n'}
+[80.015823] (aktuator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/aktuator/share/aktuator/local_setup.sh\n'}
+[80.016189] (aktuator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/aktuator/share/aktuator/local_setup.zsh\n'}
+[80.018884] (aktuator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/aktuator/share/aktuator/local_setup.dsv\n'}
+[80.020076] (aktuator) StdoutLine: {'line': b'-- Symlinking: /home/arjuna/KRSRI2026/install/aktuator/share/aktuator/package.dsv\n'}
+[80.052823] (aktuator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/aktuator/share/ament_index/resource_index/packages/aktuator\n'}
+[80.054145] (aktuator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/aktuator/share/aktuator/cmake/aktuatorConfig.cmake\n'}
+[80.061050] (aktuator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/aktuator/share/aktuator/cmake/aktuatorConfig-version.cmake\n'}
+[80.061281] (aktuator) StdoutLine: {'line': b'-- Up-to-date symlink: /home/arjuna/KRSRI2026/install/aktuator/share/aktuator/package.xml\n'}
+[80.068832] (aktuator) CommandEnded: {'returncode': 0}
+[80.096240] (-) TimerEvent: {}
+[80.127847] (aktuator) JobEnded: {'identifier': 'aktuator', 'rc': 0}
+[80.130365] (-) EventReactorShutdown: {}

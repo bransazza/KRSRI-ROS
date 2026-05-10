@@ -1,0 +1,81 @@
+[ 50%] Built target wall_pid_test_node
+[ 66%] [32mBuilding CXX object CMakeFiles/fsm_node.dir/src/fsm.cpp.o[0m
+[01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:[m[K In constructor ‘[01m[KFSMNode::[01;32m[KFSMNode[m[K()[m[K’:
+[01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:35:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_lengan_[m[K’ was not declared in this scope
+   35 |         [01;31m[Kpub_lengan_[m[K = this->create_publisher<msgs::msg::Lengan>("/hexapod/lengan", 10);
+      |         [01;31m[K^~~~~~~~~~~[m[K
+[01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:37:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kfsm_timer_[m[K’ was not declared in this scope
+   37 |         [01;31m[Kfsm_timer_[m[K = this->create_wall_timer(100ms, std::bind(&WallPidTestNode::fsmLoop, this));
+      |         [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:37:64:[m[K [01;31m[Kerror: [m[K‘[01m[KWallPidTestNode[m[K’ has not been declared
+   37 |      fsm_timer_ = this->create_wall_timer(100ms, std::bind(&[01;31m[KWallPidTestNode[m[K::fsmLoop, this));
+      |                                                             [01;31m[K^~~~~~~~~~~~~~~[m[K
+
+[01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:[m[K In member function ‘[01m[Kvoid FSMNode::[01;32m[KtofCallback[m[K(msgs::msg::Tof_<std::allocator<void> >::SharedPtr)[m[K’:
+[01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:88:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+   88 |                 if ([01;31m[Kcurrent_tof_[m[K.back < 50.0) {
+      |                     [01;31m[K^~~~~~~~~~~~[m[K
+      |                     [32m[Kcurrent_time[m[K
+[01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:119:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+  119 |                 if ([01;31m[Kcurrent_tof_[m[K.back < 110.0) {
+      |                     [01;31m[K^~~~~~~~~~~~[m[K
+      |                     [32m[Kcurrent_time[m[K
+[01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:158:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+  158 |                 if ([01;31m[Kcurrent_tof_[m[K.front > 30.0) {
+      |                     [01;31m[K^~~~~~~~~~~~[m[K
+      |                     [32m[Kcurrent_time[m[K
+[01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:198:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+  198 |                 if ([01;31m[Kcurrent_tof_[m[K.front > 3.0) {
+      |                     [01;31m[K^~~~~~~~~~~~[m[K
+      |                     [32m[Kcurrent_time[m[K
+[01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:241:42:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+  241 |                     double error_depan = [01;31m[Kcurrent_tof_[m[K.front - target_jarak_depan;
+      |                                          [01;31m[K^~~~~~~~~~~~[m[K
+      |                                          [32m[Kcurrent_time[m[K
+[01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:275:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+  275 |                 if ([01;31m[Kcurrent_tof_[m[K.front < 20.0) {
+      |                     [01;31m[K^~~~~~~~~~~~[m[K
+      |                     [32m[Kcurrent_time[m[K
+[01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:321:42:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+  321 |                     double error_depan = [01;31m[Kcurrent_tof_[m[K.front - target_jarak_depan;
+      |                                          [01;31m[K^~~~~~~~~~~~[m[K
+      |                                          [32m[Kcurrent_time[m[K
+[01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:358:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+  358 |                 if ([01;31m[Kcurrent_tof_[m[K.front < 49.0) {
+      |                     [01;31m[K^~~~~~~~~~~~[m[K
+      |                     [32m[Kcurrent_time[m[K
+[01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:404:42:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+  404 |                     double error_depan = [01;31m[Kcurrent_tof_[m[K.front - target_jarak_depan;
+      |                                          [01;31m[K^~~~~~~~~~~~[m[K
+      |                                          [32m[Kcurrent_time[m[K
+[01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:437:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+  437 |                 if ([01;31m[Kcurrent_tof_[m[K.front < 105.0) {
+      |                     [01;31m[K^~~~~~~~~~~~[m[K
+      |                     [32m[Kcurrent_time[m[K
+[01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:475:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+  475 |                 if ([01;31m[Kcurrent_tof_[m[K.front < 187.0) {
+      |                     [01;31m[K^~~~~~~~~~~~[m[K
+      |                     [32m[Kcurrent_time[m[K
+[01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:512:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+  512 |                 if ([01;31m[Kcurrent_tof_[m[K.front > 105.0) {
+      |                     [01;31m[K^~~~~~~~~~~~[m[K
+      |                     [32m[Kcurrent_time[m[K
+[01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:549:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+  549 |                 if ([01;31m[Kcurrent_tof_[m[K.front < 187.0) {
+      |                     [01;31m[K^~~~~~~~~~~~[m[K
+      |                     [32m[Kcurrent_time[m[K
+[01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:594:69:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+  594 |             double error_belakang = target_jarak_belakang - [01;31m[Kcurrent_tof_[m[K.back;
+      |                                                             [01;31m[K^~~~~~~~~~~~[m[K
+      |                                                             [32m[Kcurrent_time[m[K
+[01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:633:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+  633 |                 if ([01;31m[Kcurrent_tof_[m[K.back > 30.0) {
+      |                     [01;31m[K^~~~~~~~~~~~[m[K
+      |                     [32m[Kcurrent_time[m[K
+[01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:680:42:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+  680 |                     double error_depan = [01;31m[Kcurrent_tof_[m[K.front - target_jarak_depan;
+      |                                          [01;31m[K^~~~~~~~~~~~[m[K
+      |                                          [32m[Kcurrent_time[m[K
+gmake[2]: *** [CMakeFiles/fsm_node.dir/build.make:76: CMakeFiles/fsm_node.dir/src/fsm.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/fsm_node.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

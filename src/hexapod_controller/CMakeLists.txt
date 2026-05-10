@@ -13,20 +13,31 @@ find_package(msgs REQUIRED)
 # 1. Daftarkan folder include agar file pid.hpp terbaca
 include_directories(include)
 
-# 2. Tambahkan src/pid.cpp ke dalam executable bersama src/fsm.cpp
+# ===================================================
+# 2. EXECUTABLE 1: Node FSM Utama (Atau FSM Grab Test)
+# ===================================================
 add_executable(fsm_node 
   src/fsm.cpp
   src/pid.cpp
 )
+ament_target_dependencies(fsm_node rclcpp msgs)
 
-ament_target_dependencies(
-  fsm_node
-  rclcpp
-  msgs
+# ===================================================
+# 3. EXECUTABLE 2: Node Test Wall PID (BARU)
+# ===================================================
+add_executable(wall_pid_test_node 
+  src/wall_pid_test_node.cpp   # Sesuaikan jika nama file .cpp kamu berbeda
+  src/pid.cpp             # Wajib ikut di-build karena node ini pakai fungsi PID
 )
+ament_target_dependencies(wall_pid_test_node rclcpp msgs)
 
+
+# ===================================================
+# 4. INSTALL TARGETS (Agar bisa di-run lewat terminal)
+# ===================================================
 install(TARGETS
   fsm_node
+  wall_pid_test_node
   DESTINATION lib/${PROJECT_NAME}
 )
 

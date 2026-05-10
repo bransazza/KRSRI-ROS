@@ -401,6 +401,12 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
   /opt/ros/jazzy/include/statistics_msgs/statistics_msgs/msg/detail/statistic_data_point__traits.hpp \
   /opt/ros/jazzy/include/statistics_msgs/statistics_msgs/msg/metrics_message.hpp \
   /opt/ros/jazzy/include/statistics_msgs/statistics_msgs/msg/rosidl_generator_cpp__visibility_control.hpp \
+  /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/string__builder.hpp \
+  /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/string__struct.hpp \
+  /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/string__traits.hpp \
+  /opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/string__type_support.hpp \
+  /opt/ros/jazzy/include/std_msgs/std_msgs/msg/rosidl_generator_cpp__visibility_control.hpp \
+  /opt/ros/jazzy/include/std_msgs/std_msgs/msg/string.hpp \
   /opt/ros/jazzy/include/tracetools/tracetools/config.h \
   /opt/ros/jazzy/include/tracetools/tracetools/tracetools.h \
   /opt/ros/jazzy/include/tracetools/tracetools/utils.hpp \
@@ -430,6 +436,8 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
   /usr/include/aarch64-linux-gnu/bits/endianness.h \
   /usr/include/aarch64-linux-gnu/bits/environments.h \
   /usr/include/aarch64-linux-gnu/bits/errno.h \
+  /usr/include/aarch64-linux-gnu/bits/fcntl-linux.h \
+  /usr/include/aarch64-linux-gnu/bits/fcntl.h \
   /usr/include/aarch64-linux-gnu/bits/floatn-common.h \
   /usr/include/aarch64-linux-gnu/bits/floatn.h \
   /usr/include/aarch64-linux-gnu/bits/flt-eval-method.h \
@@ -470,6 +478,7 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
   /usr/include/aarch64-linux-gnu/bits/sigstksz.h \
   /usr/include/aarch64-linux-gnu/bits/sigthread.h \
   /usr/include/aarch64-linux-gnu/bits/ss_flags.h \
+  /usr/include/aarch64-linux-gnu/bits/stat.h \
   /usr/include/aarch64-linux-gnu/bits/stdint-intn.h \
   /usr/include/aarch64-linux-gnu/bits/stdint-least.h \
   /usr/include/aarch64-linux-gnu/bits/stdint-uintn.h \
@@ -477,6 +486,7 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
   /usr/include/aarch64-linux-gnu/bits/stdlib-float.h \
   /usr/include/aarch64-linux-gnu/bits/struct_mutex.h \
   /usr/include/aarch64-linux-gnu/bits/struct_rwlock.h \
+  /usr/include/aarch64-linux-gnu/bits/struct_stat.h \
   /usr/include/aarch64-linux-gnu/bits/termios-baud.h \
   /usr/include/aarch64-linux-gnu/bits/termios-c_cc.h \
   /usr/include/aarch64-linux-gnu/bits/termios-c_cflag.h \
@@ -515,6 +525,7 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
   /usr/include/aarch64-linux-gnu/bits/types/stack_t.h \
   /usr/include/aarch64-linux-gnu/bits/types/struct_FILE.h \
   /usr/include/aarch64-linux-gnu/bits/types/struct___jmp_buf_tag.h \
+  /usr/include/aarch64-linux-gnu/bits/types/struct_iovec.h \
   /usr/include/aarch64-linux-gnu/bits/types/struct_itimerspec.h \
   /usr/include/aarch64-linux-gnu/bits/types/struct_sched_param.h \
   /usr/include/aarch64-linux-gnu/bits/types/struct_sigstack.h \
@@ -768,13 +779,13 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
   /usr/include/ctype.h \
   /usr/include/endian.h \
   /usr/include/errno.h \
+  /usr/include/fcntl.h \
   /usr/include/features-time64.h \
   /usr/include/features.h \
   /usr/include/libintl.h \
-  /usr/include/libserial/SerialPort.h \
-  /usr/include/libserial/SerialPortConstants.h \
   /usr/include/linux/close_range.h \
   /usr/include/linux/errno.h \
+  /usr/include/linux/falloc.h \
   /usr/include/linux/posix_types.h \
   /usr/include/linux/stddef.h \
   /usr/include/linux/types.h \
@@ -833,13 +844,13 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 
 /usr/include/linux/posix_types.h:
 
+/usr/include/linux/falloc.h:
+
 /usr/include/linux/close_range.h:
 
-/usr/include/libserial/SerialPortConstants.h:
-
-/usr/include/libserial/SerialPort.h:
-
 /usr/include/libintl.h:
+
+/usr/include/fcntl.h:
 
 /usr/include/errno.h:
 
@@ -854,10 +865,6 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 /usr/include/c++/13/unordered_map:
 
 /usr/include/c++/13/tr1/riemann_zeta.tcc:
-
-/usr/include/c++/13/tr1/special_function_util.h:
-
-/usr/include/c++/13/tr1/poly_laguerre.tcc:
 
 /usr/include/c++/13/tr1/poly_hermite.tcc:
 
@@ -976,8 +983,6 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 /usr/include/c++/13/bits/stl_list.h:
 
 /usr/include/c++/13/bits/stl_iterator_base_types.h:
-
-/usr/include/c++/13/bits/stl_function.h:
 
 /usr/include/c++/13/bits/stl_deque.h:
 
@@ -1127,6 +1132,22 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 
 /usr/include/aarch64-linux-gnu/c++/13/bits/gthr.h:
 
+/usr/include/aarch64-linux-gnu/c++/13/bits/gthr-default.h:
+
+/usr/include/aarch64-linux-gnu/c++/13/bits/error_constants.h:
+
+/usr/include/aarch64-linux-gnu/c++/13/bits/cxxabi_tweaks.h:
+
+/usr/include/aarch64-linux-gnu/c++/13/bits/ctype_inline.h:
+
+/usr/include/aarch64-linux-gnu/c++/13/bits/ctype_base.h:
+
+/usr/include/aarch64-linux-gnu/c++/13/bits/c++config.h:
+
+/usr/include/aarch64-linux-gnu/c++/13/bits/c++allocator.h:
+
+/usr/include/aarch64-linux-gnu/c++/13/bits/atomic_word.h:
+
 /usr/include/c++/13/bits/unique_lock.h:
 
 /usr/include/aarch64-linux-gnu/bits/typesizes.h:
@@ -1134,8 +1155,6 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 /opt/ros/jazzy/include/rclcpp/rclcpp/service.hpp:
 
 /opt/ros/jazzy/include/rmw/rmw/get_topic_names_and_types.h:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/serialization.hpp:
 
 /opt/ros/jazzy/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:
 
@@ -1152,6 +1171,10 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 /opt/ros/jazzy/include/rclcpp/rclcpp/node_interfaces/node_type_descriptions_interface.hpp:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/node_interfaces/node_topics_interface_traits.hpp:
+
+/usr/include/aarch64-linux-gnu/c++/13/bits/cpu_defines.h:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/node_interfaces/node_topics_interface.hpp:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/node_interfaces/node_timers_interface_traits.hpp:
 
@@ -1222,8 +1245,6 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 /usr/include/c++/13/cmath:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/message_memory_strategy.hpp:
-
-/usr/include/aarch64-linux-gnu/c++/13/bits/gthr-default.h:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/memory_strategy.hpp:
 
@@ -1303,6 +1324,12 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/event.hpp:
 
+/usr/include/aarch64-linux-gnu/gnu/stubs-lp64.h:
+
+/usr/include/aarch64-linux-gnu/bits/wordsize.h:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/expand_topic_or_service_name.hpp:
+
 /opt/ros/jazzy/include/libstatistics_collector/libstatistics_collector/moving_average_statistics/moving_average.hpp:
 
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter_value__builder.hpp:
@@ -1344,6 +1371,10 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 /usr/include/aarch64-linux-gnu/bits/stdio_lim.h:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/create_client.hpp:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/serialization.hpp:
+
+/usr/include/aarch64-linux-gnu/bits/fcntl.h:
 
 /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/visibility_control.h:
 
@@ -1424,6 +1455,8 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 /opt/ros/jazzy/include/rcl/rcl/graph.h:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:
+
+/usr/include/aarch64-linux-gnu/bits/fcntl-linux.h:
 
 /opt/ros/jazzy/include/rcl/rcl/context.h:
 
@@ -1514,6 +1547,10 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 /home/arjuna/KRSRI2026/src/aktuator/src/aktuator.cpp:
 
 /opt/ros/jazzy/include/rmw/rmw/incompatible_qos_events_statuses.h:
+
+/usr/include/aarch64-linux-gnu/c++/13/bits/c++locale.h:
+
+/opt/ros/jazzy/include/type_description_interfaces/type_description_interfaces/msg/rosidl_generator_c__visibility_control.h:
 
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/integer_range__struct.hpp:
 
@@ -1627,8 +1664,6 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/executors/single_threaded_executor.hpp:
 
-/usr/include/aarch64-linux-gnu/c++/13/bits/ctype_inline.h:
-
 /usr/include/c++/13/bits/stl_iterator_base_funcs.h:
 
 /opt/ros/jazzy/include/libstatistics_collector/libstatistics_collector/visibility_control.hpp:
@@ -1639,6 +1674,8 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 
 /opt/ros/jazzy/include/rmw/rmw/impl/config.h:
 
+/opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/string__struct.hpp:
+
 /opt/ros/jazzy/include/rclcpp/rclcpp/duration.hpp:
 
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter_type__traits.hpp:
@@ -1646,10 +1683,6 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 /opt/ros/jazzy/include/rmw/rmw/domain_id.h:
 
 /opt/ros/jazzy/include/libstatistics_collector/libstatistics_collector/topic_statistics_collector/received_message_age.hpp:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/is_ros_compatible_type.hpp:
-
-/opt/ros/jazzy/include/builtin_interfaces/builtin_interfaces/msg/detail/time__type_support.hpp:
 
 /opt/ros/jazzy/include/rcl/rcl/wait.h:
 
@@ -1809,6 +1842,10 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 
 /opt/ros/jazzy/include/rcl/rcl/macros.h:
 
+/usr/include/c++/13/bits/stl_function.h:
+
+/usr/include/aarch64-linux-gnu/bits/stat.h:
+
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter_descriptor__struct.hpp:
 
 /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/action_type_support_struct.h:
@@ -1830,8 +1867,6 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 /usr/include/c++/13/tr1/gamma.tcc:
 
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/get_parameters__type_support.hpp:
-
-/usr/include/aarch64-linux-gnu/c++/13/bits/atomic_word.h:
 
 /usr/include/c++/13/bit:
 
@@ -1909,6 +1944,8 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/wait_set_policies/thread_safe_synchronization.hpp:
 
+/usr/include/aarch64-linux-gnu/bits/struct_stat.h:
+
 /opt/ros/jazzy/include/rclcpp/rclcpp/wait_set_template.hpp:
 
 /opt/ros/jazzy/include/libstatistics_collector/libstatistics_collector/moving_average_statistics/types.hpp:
@@ -1981,11 +2018,15 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 
 /opt/ros/jazzy/include/rmw/rmw/event_callback_type.h:
 
+/opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/string__traits.hpp:
+
 /opt/ros/jazzy/include/rmw/rmw/events_statuses/events_statuses.h:
 
 /usr/include/asm-generic/posix_types.h:
 
 /opt/ros/jazzy/include/rmw/rmw/events_statuses/incompatible_type.h:
+
+/opt/ros/jazzy/include/std_msgs/std_msgs/msg/string.hpp:
 
 /usr/include/c++/13/pstl/glue_memory_defs.h:
 
@@ -2059,6 +2100,12 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 
 /opt/ros/jazzy/include/rmw/rmw/topic_endpoint_info_array.h:
 
+/opt/ros/jazzy/include/rclcpp/rclcpp/is_ros_compatible_type.hpp:
+
+/opt/ros/jazzy/include/builtin_interfaces/builtin_interfaces/msg/detail/time__type_support.hpp:
+
+/opt/ros/jazzy/include/std_msgs/std_msgs/msg/rosidl_generator_cpp__visibility_control.hpp:
+
 /opt/ros/jazzy/include/rclcpp/rclcpp/subscription_traits.hpp:
 
 /opt/ros/jazzy/include/rmw/rmw/types.h:
@@ -2084,8 +2131,6 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 /opt/ros/jazzy/include/rosidl_dynamic_typesupport/rosidl_dynamic_typesupport/dynamic_message_type_support_struct.h:
 
 /usr/include/aarch64-linux-gnu/bits/sigstksz.h:
-
-/usr/include/aarch64-linux-gnu/c++/13/bits/ctype_base.h:
 
 /opt/ros/jazzy/include/rosidl_dynamic_typesupport/rosidl_dynamic_typesupport/types.h:
 
@@ -2115,10 +2160,6 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 
 /opt/ros/jazzy/include/rosidl_runtime_cpp/rosidl_runtime_cpp/message_type_support_decl.hpp:
 
-/opt/ros/jazzy/include/rclcpp/rclcpp/node_interfaces/node_topics_interface.hpp:
-
-/usr/include/aarch64-linux-gnu/c++/13/bits/cpu_defines.h:
-
 /opt/ros/jazzy/include/rosidl_typesupport_introspection_cpp/rosidl_typesupport_introspection_cpp/message_introspection.hpp:
 
 /opt/ros/jazzy/include/tracetools/tracetools/tracetools.h:
@@ -2143,6 +2184,8 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 
 /opt/ros/jazzy/include/statistics_msgs/statistics_msgs/msg/rosidl_generator_cpp__visibility_control.hpp:
 
+/opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/string__builder.hpp:
+
 /opt/ros/jazzy/include/tracetools/tracetools/config.h:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/any_subscription_callback.hpp:
@@ -2150,8 +2193,6 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 /opt/ros/jazzy/include/tracetools/tracetools/utils.hpp:
 
 /usr/include/aarch64-linux-gnu/bits/types/stack_t.h:
-
-/usr/include/aarch64-linux-gnu/c++/13/bits/c++config.h:
 
 /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/message_type_support_struct.h:
 
@@ -2206,6 +2247,8 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 /usr/include/aarch64-linux-gnu/bits/cpu-set.h:
 
 /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__builder.hpp:
+
+/opt/ros/jazzy/include/std_msgs/std_msgs/msg/detail/string__type_support.hpp:
 
 /usr/include/aarch64-linux-gnu/bits/endian.h:
 
@@ -2299,8 +2342,6 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 
 /usr/include/aarch64-linux-gnu/bits/sigstack.h:
 
-/usr/include/aarch64-linux-gnu/c++/13/bits/c++allocator.h:
-
 /usr/include/c++/13/bits/stl_numeric.h:
 
 /usr/include/aarch64-linux-gnu/bits/sigthread.h:
@@ -2355,6 +2396,12 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 
 /usr/include/aarch64-linux-gnu/bits/types/sigset_t.h:
 
+/usr/include/c++/13/tr1/special_function_util.h:
+
+/usr/include/c++/13/tr1/poly_laguerre.tcc:
+
+/usr/include/aarch64-linux-gnu/bits/types/struct_iovec.h:
+
 /usr/include/c++/13/pstl/pstl_config.h:
 
 /usr/include/aarch64-linux-gnu/bits/types/struct_sigstack.h:
@@ -2382,17 +2429,3 @@ CMakeFiles/actuator_uart_node.dir/src/aktuator.cpp.o: /home/arjuna/KRSRI2026/src
 /usr/include/aarch64-linux-gnu/bits/waitstatus.h:
 
 /usr/include/aarch64-linux-gnu/bits/wctype-wchar.h:
-
-/usr/include/aarch64-linux-gnu/gnu/stubs-lp64.h:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/expand_topic_or_service_name.hpp:
-
-/usr/include/aarch64-linux-gnu/bits/wordsize.h:
-
-/opt/ros/jazzy/include/type_description_interfaces/type_description_interfaces/msg/rosidl_generator_c__visibility_control.h:
-
-/usr/include/aarch64-linux-gnu/c++/13/bits/c++locale.h:
-
-/usr/include/aarch64-linux-gnu/c++/13/bits/cxxabi_tweaks.h:
-
-/usr/include/aarch64-linux-gnu/c++/13/bits/error_constants.h:

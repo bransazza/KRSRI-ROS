@@ -315,7 +315,7 @@ message(STATUS "Execute custom install script")
 
 # begin of custom install code
 
-# install("TARGETS" "fsm_node" "DESTINATION" "lib/hexapod_controller")
+# install("TARGETS" "fsm_node" "wall_pid_test_node" "DESTINATION" "lib/hexapod_controller")
 include("/home/arjuna/KRSRI2026/build/hexapod_controller/ament_cmake_symlink_install_targets_0_${CMAKE_INSTALL_CONFIG_NAME}.cmake")
 
 # install(FILES "/home/arjuna/KRSRI2026/build/hexapod_controller/ament_cmake_index/share/ament_index/resource_index/package_run_dependencies/hexapod_controller" "DESTINATION" "share/ament_index/resource_index/package_run_dependencies")

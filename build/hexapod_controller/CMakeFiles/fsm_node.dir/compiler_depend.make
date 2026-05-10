@@ -11,6 +11,10 @@ CMakeFiles/fsm_node.dir/src/fsm.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
   /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__struct.hpp \
   /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__traits.hpp \
   /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__type_support.hpp \
+  /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__builder.hpp \
+  /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__struct.hpp \
+  /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__traits.hpp \
+  /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__type_support.hpp \
   /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/tof__builder.hpp \
   /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/tof__struct.hpp \
   /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/tof__traits.hpp \
@@ -20,6 +24,7 @@ CMakeFiles/fsm_node.dir/src/fsm.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
   /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/wallpid__traits.hpp \
   /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/wallpid__type_support.hpp \
   /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/jalan.hpp \
+  /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/lengan.hpp \
   /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/rosidl_generator_cpp__visibility_control.hpp \
   /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/tof.hpp \
   /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/wallpid.hpp \
@@ -1120,11 +1125,23 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 
 /usr/include/aarch64-linux-gnu/c++/13/bits/gthr-default.h:
 
+/usr/include/aarch64-linux-gnu/c++/13/bits/error_constants.h:
+
+/usr/include/aarch64-linux-gnu/c++/13/bits/cxxabi_tweaks.h:
+
+/usr/include/aarch64-linux-gnu/c++/13/bits/ctype_inline.h:
+
+/usr/include/aarch64-linux-gnu/c++/13/bits/ctype_base.h:
+
 /opt/ros/jazzy/include/rclcpp/rclcpp/detail/rmw_implementation_specific_subscription_payload.hpp:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/node_interfaces/node_type_descriptions_interface.hpp:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/node_interfaces/node_topics_interface_traits.hpp:
+
+/usr/include/aarch64-linux-gnu/c++/13/bits/cpu_defines.h:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/node_interfaces/node_topics_interface.hpp:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/node_interfaces/node_time_source_interface.hpp:
 
@@ -1198,13 +1215,7 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 
 /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/jalan.hpp:
 
-/opt/ros/jazzy/include/rclcpp/rclcpp/experimental/executors/events_executor/events_queue.hpp:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/parameter.hpp:
-
 /opt/ros/jazzy/include/rcl/rcl/network_flow_endpoints.h:
-
-/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/set_parameters.hpp:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/guard_condition.hpp:
 
@@ -1257,14 +1268,6 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 /usr/include/c++/13/bits/stl_pair.h:
 
 /usr/include/aarch64-linux-gnu/bits/fp-fast.h:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/create_publisher.hpp:
-
-/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/integer_range__struct.hpp:
-
-/usr/include/aarch64-linux-gnu/bits/unistd_ext.h:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/parameter_value.hpp:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/detail/resolve_use_intra_process.hpp:
 
@@ -1336,11 +1339,17 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 
 /opt/ros/jazzy/include/builtin_interfaces/builtin_interfaces/msg/detail/time__struct.hpp:
 
-/usr/include/c++/13/bits/chrono.h:
+/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/list_parameters__struct.hpp:
 
-/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter_type__type_support.hpp:
+/opt/ros/jazzy/include/rclcpp/rclcpp/detail/cpp_callback_trampoline.hpp:
 
-/opt/ros/jazzy/include/rcl/rcl/guard_condition.h:
+/usr/include/aarch64-linux-gnu/bits/siginfo-consts-arch.h:
+
+/usr/include/c++/13/tr1/gamma.tcc:
+
+/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/get_parameters__type_support.hpp:
+
+/usr/include/aarch64-linux-gnu/c++/13/bits/atomic_word.h:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/executors.hpp:
 
@@ -1348,17 +1357,73 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 
 /opt/ros/jazzy/include/rcl/rcl/context.h:
 
+/opt/ros/jazzy/include/rclcpp/rclcpp/parameter.hpp:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/experimental/executors/events_executor/events_queue.hpp:
+
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter_type__builder.hpp:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/experimental/buffers/ring_buffer_implementation.hpp:
 
 /usr/include/aarch64-linux-gnu/bits/wchar.h:
 
+/usr/include/aarch64-linux-gnu/bits/types/wint_t.h:
+
+/opt/ros/jazzy/include/rcl/rcl/allocator.h:
+
+/home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__builder.hpp:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/init_options.hpp:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/node_interfaces/get_node_clock_interface.hpp:
+
+/opt/ros/jazzy/include/rcutils/rcutils/visibility_control.h:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/logger.hpp:
+
+/opt/ros/jazzy/include/libstatistics_collector/libstatistics_collector/collector/metric_details_interface.hpp:
+
+/opt/ros/jazzy/include/rmw/rmw/events_statuses/offered_deadline_missed.h:
+
+/usr/include/aarch64-linux-gnu/bits/types/struct_timeval.h:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/intra_process_buffer_type.hpp:
+
+/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/parameter.hpp:
+
+/usr/include/c++/13/bits/streambuf_iterator.h:
+
+/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/describe_parameters__builder.hpp:
+
+/usr/include/aarch64-linux-gnu/c++/13/bits/messages_members.h:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/experimental/subscription_intra_process.hpp:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/node_interfaces/node_timers_interface_traits.hpp:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/serialization.hpp:
+
+/opt/ros/jazzy/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:
+
+/opt/ros/jazzy/include/libstatistics_collector/libstatistics_collector/topic_statistics_collector/received_message_age.hpp:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/is_ros_compatible_type.hpp:
+
+/opt/ros/jazzy/include/builtin_interfaces/builtin_interfaces/msg/detail/time__type_support.hpp:
+
+/opt/ros/jazzy/include/builtin_interfaces/builtin_interfaces/msg/detail/time__traits.hpp:
+
+/usr/include/aarch64-linux-gnu/c++/13/bits/os_defines.h:
+
+/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/set_parameters_result__builder.hpp:
+
+/usr/include/aarch64-linux-gnu/bits/types/siginfo_t.h:
+
+/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/set_parameters_result__type_support.hpp:
+
+/opt/ros/jazzy/include/rmw/rmw/incompatible_qos_events_statuses.h:
+
 /opt/ros/jazzy/include/rcl/rcl/domain_id.h:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:
-
-/usr/include/aarch64-linux-gnu/bits/types/struct_itimerspec.h:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/executors/static_single_threaded_executor.hpp:
 
@@ -1382,103 +1447,41 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 
 /usr/include/aarch64-linux-gnu/bits/procfs-extra.h:
 
-/home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__traits.hpp:
+/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/get_parameters__traits.hpp:
 
-/opt/ros/jazzy/include/rclcpp/rclcpp/executor_options.hpp:
+/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/set_parameters__traits.hpp:
+
+/opt/ros/jazzy/include/rcl/rcl/node_options.h:
+
+/opt/ros/jazzy/include/rcpputils/rcpputils/visibility_control.hpp:
+
+/home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__traits.hpp:
+
+/opt/ros/jazzy/include/rosidl_dynamic_typesupport/rosidl_dynamic_typesupport/visibility_control.h:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/client.hpp:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/type_support_decl.hpp:
 
 /usr/include/c++/13/bits/nested_exception.h:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/experimental/executors/events_executor/events_executor.hpp:
 
+/home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__traits.hpp:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/executor_options.hpp:
+
 /usr/include/c++/13/bits/stl_iterator.h:
 
 /opt/ros/jazzy/include/rmw/rmw/events_statuses/incompatible_qos.h:
 
-/usr/include/c++/13/deque:
+/opt/ros/jazzy/include/rmw/rmw/events_statuses/message_lost.h:
 
-/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter_event__traits.hpp:
+/usr/include/aarch64-linux-gnu/bits/types/struct_sched_param.h:
 
-/usr/include/aarch64-linux-gnu/bits/types/wint_t.h:
+/opt/ros/jazzy/include/rclcpp/rclcpp/create_timer.hpp:
 
-/opt/ros/jazzy/include/rcl/rcl/allocator.h:
-
-/home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__builder.hpp:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/init_options.hpp:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/node_interfaces/get_node_clock_interface.hpp:
-
-/opt/ros/jazzy/include/rcutils/rcutils/visibility_control.h:
-
-/usr/include/c++/13/bits/hashtable_policy.h:
-
-/opt/ros/jazzy/include/rcl/rcl/logging_rosout.h:
-
-/opt/ros/jazzy/include/rcpputils/rcpputils/thread_safety_annotations.hpp:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/experimental/subscription_intra_process_base.hpp:
-
-/opt/ros/jazzy/include/rmw/rmw/impl/config.h:
-
-/opt/ros/jazzy/include/rmw/rmw/domain_id.h:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/logger.hpp:
-
-/opt/ros/jazzy/include/libstatistics_collector/libstatistics_collector/collector/metric_details_interface.hpp:
-
-/opt/ros/jazzy/include/rmw/rmw/events_statuses/offered_deadline_missed.h:
-
-/usr/include/aarch64-linux-gnu/bits/types/struct_timeval.h:
-
-/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/list_parameters__struct.hpp:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/detail/cpp_callback_trampoline.hpp:
-
-/usr/include/aarch64-linux-gnu/bits/siginfo-consts-arch.h:
-
-/usr/include/aarch64-linux-gnu/c++/13/bits/ctype_inline.h:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/intra_process_buffer_type.hpp:
-
-/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/parameter.hpp:
-
-/usr/include/c++/13/bits/streambuf_iterator.h:
-
-/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/describe_parameters__builder.hpp:
-
-/usr/include/aarch64-linux-gnu/c++/13/bits/messages_members.h:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/experimental/subscription_intra_process.hpp:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/node_interfaces/node_timers_interface_traits.hpp:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/serialization.hpp:
-
-/opt/ros/jazzy/include/rosidl_runtime_cpp/rosidl_runtime_cpp/traits.hpp:
-
-/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter_type__traits.hpp:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/duration.hpp:
-
-/opt/ros/jazzy/include/libstatistics_collector/libstatistics_collector/topic_statistics_collector/received_message_age.hpp:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/is_ros_compatible_type.hpp:
-
-/opt/ros/jazzy/include/builtin_interfaces/builtin_interfaces/msg/detail/time__type_support.hpp:
-
-/opt/ros/jazzy/include/builtin_interfaces/builtin_interfaces/msg/detail/time__traits.hpp:
-
-/usr/include/aarch64-linux-gnu/c++/13/bits/os_defines.h:
-
-/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/set_parameters_result__builder.hpp:
-
-/usr/include/c++/13/bits/functional_hash.h:
-
-/home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/cmps__traits.hpp:
-
-/usr/include/c++/13/bits/move.h:
-
-/usr/include/aarch64-linux-gnu/bits/sigcontext.h:
+/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter_event__type_support.hpp:
 
 /usr/include/c++/13/bits/invoke.h:
 
@@ -1488,9 +1491,23 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 
 /usr/include/aarch64-linux-gnu/bits/types/sig_atomic_t.h:
 
-/home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/tof__struct.hpp:
-
 /opt/ros/jazzy/include/rcl/rcl/event.h:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/create_publisher.hpp:
+
+/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/integer_range__struct.hpp:
+
+/usr/include/aarch64-linux-gnu/bits/unistd_ext.h:
+
+/usr/include/c++/13/deque:
+
+/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter_event__traits.hpp:
+
+/home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__struct.hpp:
+
+/opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/primitives_sequence.h:
+
+/usr/include/aarch64-linux-gnu/bits/types/__sigset_t.h:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/node_interfaces/get_node_timers_interface.hpp:
 
@@ -1502,15 +1519,41 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/set_parameters__builder.hpp:
 
+/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/list_parameters__traits.hpp:
+
+/opt/ros/jazzy/include/rcpputils/rcpputils/scope_exit.hpp:
+
 /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_hash.h:
 
-/opt/ros/jazzy/include/rclcpp/rclcpp/loaned_message.hpp:
+/usr/include/c++/13/bits/functional_hash.h:
 
-/opt/ros/jazzy/include/rcl/rcl/visibility_control.h:
+/home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/cmps__traits.hpp:
 
-/home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__type_support.hpp:
+/usr/include/c++/13/bits/move.h:
+
+/usr/include/aarch64-linux-gnu/bits/sigcontext.h:
 
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter__traits.hpp:
+
+/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/list_parameters__builder.hpp:
+
+/usr/include/c++/13/cwctype:
+
+/usr/include/aarch64-linux-gnu/bits/types/__sigval_t.h:
+
+/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/list_parameters_result__struct.hpp:
+
+/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/set_parameters.hpp:
+
+/opt/ros/jazzy/include/rmw/rmw/init.h:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/generic_subscription.hpp:
+
+/home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/tof__struct.hpp:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/executor.hpp:
+
+/opt/ros/jazzy/include/rcl/rcl/types.h:
 
 /opt/ros/jazzy/include/builtin_interfaces/builtin_interfaces/msg/rosidl_generator_cpp__visibility_control.hpp:
 
@@ -1527,6 +1570,10 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 /usr/include/endian.h:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/subscription_options.hpp:
+
+/home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/lengan.hpp:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/parameter_service.hpp:
 
 /usr/include/c++/13/cctype:
 
@@ -1576,41 +1623,9 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 
 /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/wallpid__struct.hpp:
 
-/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/set_parameters__traits.hpp:
-
-/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/get_parameters__traits.hpp:
-
-/opt/ros/jazzy/include/rcl/rcl/node_options.h:
-
-/opt/ros/jazzy/include/rcpputils/rcpputils/visibility_control.hpp:
-
-/opt/ros/jazzy/include/rosidl_dynamic_typesupport/rosidl_dynamic_typesupport/visibility_control.h:
-
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/list_parameters_result__traits.hpp:
 
 /usr/include/aarch64-linux-gnu/bits/libc-header-start.h:
-
-/opt/ros/jazzy/include/rmw/rmw/incompatible_qos_events_statuses.h:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/parameter_event_handler.hpp:
-
-/usr/include/c++/13/bits/shared_ptr.h:
-
-/opt/ros/jazzy/include/rcpputils/rcpputils/pointer_traits.hpp:
-
-/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/list_parameters_result__struct.hpp:
-
-/opt/ros/jazzy/include/builtin_interfaces/builtin_interfaces/msg/time.hpp:
-
-/usr/include/aarch64-linux-gnu/bits/stdint-least.h:
-
-/opt/ros/jazzy/include/rcl/rcl/service_introspection.h:
-
-/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/list_parameters__builder.hpp:
-
-/usr/include/c++/13/cwctype:
-
-/usr/include/aarch64-linux-gnu/bits/types/__sigval_t.h:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/future_return_code.hpp:
 
@@ -1632,23 +1647,45 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/parameter_descriptor.hpp:
 
-/usr/include/c++/13/bits/allocator.h:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/parameter_map.hpp:
-
-/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/set_parameters_result__type_support.hpp:
-
 /usr/include/c++/13/cstddef:
-
-/opt/ros/jazzy/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__builder.hpp:
 
 /opt/ros/jazzy/include/builtin_interfaces/builtin_interfaces/msg/detail/time__builder.hpp:
 
-/opt/ros/jazzy/include/rcl/rcl/types.h:
+/opt/ros/jazzy/include/builtin_interfaces/builtin_interfaces/msg/detail/duration__builder.hpp:
 
-/opt/ros/jazzy/include/rclcpp/rclcpp/executor.hpp:
+/opt/ros/jazzy/include/rcl/rcl/guard_condition.h:
 
-/usr/include/aarch64-linux-gnu/bits/types/siginfo_t.h:
+/home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__type_support.hpp:
+
+/opt/ros/jazzy/include/rcl/rcl/visibility_control.h:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/loaned_message.hpp:
+
+/usr/include/c++/13/bits/chrono.h:
+
+/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter_type__type_support.hpp:
+
+/opt/ros/jazzy/include/builtin_interfaces/builtin_interfaces/msg/time.hpp:
+
+/opt/ros/jazzy/include/rcl/rcl/service_introspection.h:
+
+/usr/include/aarch64-linux-gnu/bits/stdint-least.h:
+
+/usr/include/c++/13/bits/hashtable_policy.h:
+
+/opt/ros/jazzy/include/rcl/rcl/logging_rosout.h:
+
+/opt/ros/jazzy/include/rcpputils/rcpputils/thread_safety_annotations.hpp:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/experimental/subscription_intra_process_base.hpp:
+
+/opt/ros/jazzy/include/rmw/rmw/impl/config.h:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/duration.hpp:
+
+/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter_type__traits.hpp:
+
+/opt/ros/jazzy/include/rmw/rmw/domain_id.h:
 
 /opt/ros/jazzy/include/rcl/rcl/node.h:
 
@@ -1678,10 +1715,6 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/set_parameters_atomically__builder.hpp:
 
-/opt/ros/jazzy/include/rcpputils/rcpputils/scope_exit.hpp:
-
-/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/list_parameters__traits.hpp:
-
 /usr/include/stdint.h:
 
 /opt/ros/jazzy/include/rcl/rcl/subscription.h:
@@ -1705,8 +1738,6 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/sequence_bound.h:
 
 /opt/ros/jazzy/include/rosidl_dynamic_typesupport/rosidl_dynamic_typesupport/api/dynamic_data.h:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/parameter_service.hpp:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/allocator/allocator_deleter.hpp:
 
@@ -1744,10 +1775,6 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/set_parameters_result__traits.hpp:
 
-/opt/ros/jazzy/include/rclcpp/rclcpp/client.hpp:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/type_support_decl.hpp:
-
 /opt/ros/jazzy/include/rclcpp/rclcpp/experimental/timers_manager.hpp:
 
 /opt/ros/jazzy/include/rcl/rcl/error_handling.h:
@@ -1759,10 +1786,6 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter_descriptor__type_support.hpp:
 
 /opt/ros/jazzy/include/rcl_yaml_param_parser/rcl_yaml_param_parser/types.h:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/create_timer.hpp:
-
-/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter_event__type_support.hpp:
 
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter_type__struct.hpp:
 
@@ -1800,8 +1823,6 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/get_parameter_types__struct.hpp:
 
-/opt/ros/jazzy/include/rclcpp/rclcpp/generic_subscription.hpp:
-
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/get_parameter_types__type_support.hpp:
 
 /opt/ros/jazzy/include/rclcpp/rclcpp/node_interfaces/node_timers_interface.hpp:
@@ -1820,11 +1841,21 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/get_parameters__struct.hpp:
 
-/usr/include/c++/13/tr1/gamma.tcc:
+/opt/ros/jazzy/include/rclcpp/rclcpp/parameter_event_handler.hpp:
 
-/opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/get_parameters__type_support.hpp:
+/usr/include/c++/13/bits/shared_ptr.h:
 
-/usr/include/aarch64-linux-gnu/c++/13/bits/atomic_word.h:
+/opt/ros/jazzy/include/rcpputils/rcpputils/pointer_traits.hpp:
+
+/usr/include/c++/13/bits/allocator.h:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/parameter_map.hpp:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/parameter_value.hpp:
+
+/usr/include/aarch64-linux-gnu/bits/types/struct_itimerspec.h:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/publisher.hpp:
 
 /usr/include/signal.h:
 
@@ -1908,9 +1939,9 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 
 /opt/ros/jazzy/include/rmw/rmw/names_and_types.h:
 
-/opt/ros/jazzy/include/rclcpp/rclcpp/detail/resolve_enable_topic_statistics.hpp:
-
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/msg/detail/parameter_value__struct.hpp:
+
+/opt/ros/jazzy/include/rclcpp/rclcpp/detail/resolve_enable_topic_statistics.hpp:
 
 /opt/ros/jazzy/include/rcutils/rcutils/types/char_array.h:
 
@@ -2006,10 +2037,6 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 
 /opt/ros/jazzy/include/rmw/rmw/serialized_message.h:
 
-/opt/ros/jazzy/include/rmw/rmw/events_statuses/message_lost.h:
-
-/usr/include/aarch64-linux-gnu/bits/types/struct_sched_param.h:
-
 /usr/include/c++/13/typeindex:
 
 /usr/include/c++/13/bits/stl_uninitialized.h:
@@ -2027,8 +2054,6 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 /opt/ros/jazzy/include/rclcpp/rclcpp/executors/executor_entities_collector.hpp:
 
 /opt/ros/jazzy/include/rmw/rmw/impl/cpp/demangle.hpp:
-
-/opt/ros/jazzy/include/rmw/rmw/init.h:
 
 /opt/ros/jazzy/include/rmw/rmw/localhost.h:
 
@@ -2096,17 +2121,11 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 
 /usr/include/aarch64-linux-gnu/bits/sigstksz.h:
 
-/usr/include/aarch64-linux-gnu/c++/13/bits/ctype_base.h:
-
 /opt/ros/jazzy/include/rosidl_dynamic_typesupport/rosidl_dynamic_typesupport/types.h:
 
 /opt/ros/jazzy/include/rmw/rmw/topic_endpoint_info.h:
 
 /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/message_initialization.h:
-
-/opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/primitives_sequence.h:
-
-/usr/include/aarch64-linux-gnu/bits/types/__sigset_t.h:
 
 /usr/include/c++/13/bits/basic_string.tcc:
 
@@ -2118,6 +2137,8 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 
 /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/field__struct.h:
 
+/home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__type_support.hpp:
+
 /opt/ros/jazzy/include/rosidl_runtime_c/rosidl_runtime_c/type_description/field_type__struct.h:
 
 /opt/ros/jazzy/include/rcl_interfaces/rcl_interfaces/srv/detail/describe_parameters__traits.hpp:
@@ -2127,10 +2148,6 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 /opt/ros/jazzy/include/rosidl_runtime_cpp/rosidl_runtime_cpp/message_initialization.hpp:
 
 /opt/ros/jazzy/include/rosidl_runtime_cpp/rosidl_runtime_cpp/message_type_support_decl.hpp:
-
-/opt/ros/jazzy/include/rclcpp/rclcpp/node_interfaces/node_topics_interface.hpp:
-
-/usr/include/aarch64-linux-gnu/c++/13/bits/cpu_defines.h:
 
 /opt/ros/jazzy/include/rosidl_typesupport_introspection_cpp/rosidl_typesupport_introspection_cpp/message_introspection.hpp:
 
@@ -2219,6 +2236,8 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 /usr/include/aarch64-linux-gnu/bits/confname.h:
 
 /usr/include/aarch64-linux-gnu/bits/cpu-set.h:
+
+/home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__builder.hpp:
 
 /usr/include/aarch64-linux-gnu/bits/endian.h:
 
@@ -2389,7 +2408,3 @@ CMakeFiles/fsm_node.dir/src/pid.cpp.o: /home/arjuna/KRSRI2026/src/hexapod_contro
 /opt/ros/jazzy/include/type_description_interfaces/type_description_interfaces/msg/rosidl_generator_c__visibility_control.h:
 
 /usr/include/aarch64-linux-gnu/c++/13/bits/c++locale.h:
-
-/usr/include/aarch64-linux-gnu/c++/13/bits/cxxabi_tweaks.h:
-
-/usr/include/aarch64-linux-gnu/c++/13/bits/error_constants.h:

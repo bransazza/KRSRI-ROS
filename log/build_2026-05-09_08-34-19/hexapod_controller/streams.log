@@ -1,0 +1,83 @@
+[0.029s] Invoking command in '/home/arjuna/KRSRI2026/build/hexapod_controller': CMAKE_PREFIX_PATH=/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/krsri_vision:/home/arjuna/KRSRI2026/install/hexapod_bringup:/opt/ros/jazzy:/home/arjuna/KRSRI2026/install/msgs:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/arjuna/KRSRI2026/build/hexapod_controller -- -j4 -l4
+[0.178s] [ 50%] Built target wall_pid_test_node
+[0.181s] [ 66%] [32mBuilding CXX object CMakeFiles/fsm_node.dir/src/fsm.cpp.o[0m
+[4.721s] [01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:[m[K In constructor ‘[01m[KFSMNode::[01;32m[KFSMNode[m[K()[m[K’:
+[4.721s] [01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:35:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kpub_lengan_[m[K’ was not declared in this scope
+[4.721s]    35 |         [01;31m[Kpub_lengan_[m[K = this->create_publisher<msgs::msg::Lengan>("/hexapod/lengan", 10);
+[4.721s]       |         [01;31m[K^~~~~~~~~~~[m[K
+[4.735s] [01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:37:9:[m[K [01;31m[Kerror: [m[K‘[01m[Kfsm_timer_[m[K’ was not declared in this scope
+[4.735s]    37 |         [01;31m[Kfsm_timer_[m[K = this->create_wall_timer(100ms, std::bind(&WallPidTestNode::fsmLoop, this));
+[4.735s]       |         [01;31m[K^~~~~~~~~~[m[K
+[4.735s] [01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:37:64:[m[K [01;31m[Kerror: [m[K‘[01m[KWallPidTestNode[m[K’ has not been declared
+[4.735s]    37 |      fsm_timer_ = this->create_wall_timer(100ms, std::bind(&[01;31m[KWallPidTestNode[m[K::fsmLoop, this));
+[4.735s]       |                                                             [01;31m[K^~~~~~~~~~~~~~~[m[K
+[4.735s] 
+[4.755s] [01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:[m[K In member function ‘[01m[Kvoid FSMNode::[01;32m[KtofCallback[m[K(msgs::msg::Tof_<std::allocator<void> >::SharedPtr)[m[K’:
+[4.755s] [01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:88:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+[4.755s]    88 |                 if ([01;31m[Kcurrent_tof_[m[K.back < 50.0) {
+[4.756s]       |                     [01;31m[K^~~~~~~~~~~~[m[K
+[4.756s]       |                     [32m[Kcurrent_time[m[K
+[4.768s] [01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:119:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+[4.768s]   119 |                 if ([01;31m[Kcurrent_tof_[m[K.back < 110.0) {
+[4.768s]       |                     [01;31m[K^~~~~~~~~~~~[m[K
+[4.769s]       |                     [32m[Kcurrent_time[m[K
+[4.781s] [01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:158:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+[4.781s]   158 |                 if ([01;31m[Kcurrent_tof_[m[K.front > 30.0) {
+[4.781s]       |                     [01;31m[K^~~~~~~~~~~~[m[K
+[4.781s]       |                     [32m[Kcurrent_time[m[K
+[4.794s] [01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:198:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+[4.794s]   198 |                 if ([01;31m[Kcurrent_tof_[m[K.front > 3.0) {
+[4.794s]       |                     [01;31m[K^~~~~~~~~~~~[m[K
+[4.794s]       |                     [32m[Kcurrent_time[m[K
+[4.806s] [01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:241:42:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+[4.806s]   241 |                     double error_depan = [01;31m[Kcurrent_tof_[m[K.front - target_jarak_depan;
+[4.806s]       |                                          [01;31m[K^~~~~~~~~~~~[m[K
+[4.807s]       |                                          [32m[Kcurrent_time[m[K
+[4.823s] [01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:275:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+[4.823s]   275 |                 if ([01;31m[Kcurrent_tof_[m[K.front < 20.0) {
+[4.824s]       |                     [01;31m[K^~~~~~~~~~~~[m[K
+[4.824s]       |                     [32m[Kcurrent_time[m[K
+[4.836s] [01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:321:42:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+[4.836s]   321 |                     double error_depan = [01;31m[Kcurrent_tof_[m[K.front - target_jarak_depan;
+[4.836s]       |                                          [01;31m[K^~~~~~~~~~~~[m[K
+[4.836s]       |                                          [32m[Kcurrent_time[m[K
+[4.849s] [01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:358:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+[4.849s]   358 |                 if ([01;31m[Kcurrent_tof_[m[K.front < 49.0) {
+[4.849s]       |                     [01;31m[K^~~~~~~~~~~~[m[K
+[4.849s]       |                     [32m[Kcurrent_time[m[K
+[4.863s] [01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:404:42:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+[4.863s]   404 |                     double error_depan = [01;31m[Kcurrent_tof_[m[K.front - target_jarak_depan;
+[4.863s]       |                                          [01;31m[K^~~~~~~~~~~~[m[K
+[4.863s]       |                                          [32m[Kcurrent_time[m[K
+[4.876s] [01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:437:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+[4.876s]   437 |                 if ([01;31m[Kcurrent_tof_[m[K.front < 105.0) {
+[4.876s]       |                     [01;31m[K^~~~~~~~~~~~[m[K
+[4.876s]       |                     [32m[Kcurrent_time[m[K
+[4.888s] [01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:475:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+[4.889s]   475 |                 if ([01;31m[Kcurrent_tof_[m[K.front < 187.0) {
+[4.889s]       |                     [01;31m[K^~~~~~~~~~~~[m[K
+[4.889s]       |                     [32m[Kcurrent_time[m[K
+[4.901s] [01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:512:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+[4.901s]   512 |                 if ([01;31m[Kcurrent_tof_[m[K.front > 105.0) {
+[4.901s]       |                     [01;31m[K^~~~~~~~~~~~[m[K
+[4.901s]       |                     [32m[Kcurrent_time[m[K
+[4.919s] [01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:549:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+[4.919s]   549 |                 if ([01;31m[Kcurrent_tof_[m[K.front < 187.0) {
+[4.919s]       |                     [01;31m[K^~~~~~~~~~~~[m[K
+[4.920s]       |                     [32m[Kcurrent_time[m[K
+[4.932s] [01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:594:69:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+[4.932s]   594 |             double error_belakang = target_jarak_belakang - [01;31m[Kcurrent_tof_[m[K.back;
+[4.932s]       |                                                             [01;31m[K^~~~~~~~~~~~[m[K
+[4.933s]       |                                                             [32m[Kcurrent_time[m[K
+[4.945s] [01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:633:21:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+[4.945s]   633 |                 if ([01;31m[Kcurrent_tof_[m[K.back > 30.0) {
+[4.945s]       |                     [01;31m[K^~~~~~~~~~~~[m[K
+[4.945s]       |                     [32m[Kcurrent_time[m[K
+[4.957s] [01m[K/home/arjuna/KRSRI2026/src/hexapod_controller/src/fsm.cpp:680:42:[m[K [01;31m[Kerror: [m[K‘[01m[Kcurrent_tof_[m[K’ was not declared in this scope; did you mean ‘[01m[Kcurrent_time[m[K’?
+[4.958s]   680 |                     double error_depan = [01;31m[Kcurrent_tof_[m[K.front - target_jarak_depan;
+[4.958s]       |                                          [01;31m[K^~~~~~~~~~~~[m[K
+[4.958s]       |                                          [32m[Kcurrent_time[m[K
+[10.976s] gmake[2]: *** [CMakeFiles/fsm_node.dir/build.make:76: CMakeFiles/fsm_node.dir/src/fsm.cpp.o] Error 1
+[10.976s] gmake[1]: *** [CMakeFiles/Makefile2:139: CMakeFiles/fsm_node.dir/all] Error 2
+[10.977s] gmake: *** [Makefile:146: all] Error 2
+[10.980s] Invoked command in '/home/arjuna/KRSRI2026/build/hexapod_controller' returned '2': CMAKE_PREFIX_PATH=/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/krsri_vision:/home/arjuna/KRSRI2026/install/hexapod_bringup:/opt/ros/jazzy:/home/arjuna/KRSRI2026/install/msgs:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/arjuna/KRSRI2026/build/hexapod_controller -- -j4 -l4

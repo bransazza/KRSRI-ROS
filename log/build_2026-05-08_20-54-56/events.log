@@ -1,0 +1,94 @@
+[0.000000] (-) TimerEvent: {}
+[0.001443] (hexapod_bringup) JobQueued: {'identifier': 'hexapod_bringup', 'dependencies': OrderedDict()}
+[0.002950] (hexapod_controller) JobQueued: {'identifier': 'hexapod_controller', 'dependencies': OrderedDict()}
+[0.003059] (msgs) JobQueued: {'identifier': 'msgs', 'dependencies': OrderedDict()}
+[0.003358] (aktuator) JobQueued: {'identifier': 'aktuator', 'dependencies': OrderedDict({'msgs': '/home/arjuna/KRSRI2026/install/msgs'})}
+[0.003474] (hexapod_sensor) JobQueued: {'identifier': 'hexapod_sensor', 'dependencies': OrderedDict({'msgs': '/home/arjuna/KRSRI2026/install/msgs'})}
+[0.003513] (krsri_vision) JobQueued: {'identifier': 'krsri_vision', 'dependencies': OrderedDict({'msgs': '/home/arjuna/KRSRI2026/install/msgs'})}
+[0.003560] (msgs) JobStarted: {'identifier': 'msgs'}
+[0.028597] (hexapod_bringup) JobStarted: {'identifier': 'hexapod_bringup'}
+[0.051061] (hexapod_controller) JobStarted: {'identifier': 'hexapod_controller'}
+[0.084905] (msgs) JobProgress: {'identifier': 'msgs', 'progress': 'cmake'}
+[0.086101] (msgs) JobProgress: {'identifier': 'msgs', 'progress': 'build'}
+[0.087103] (msgs) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/arjuna/KRSRI2026/build/msgs', '--', '-j4', '-l4'], 'cwd': '/home/arjuna/KRSRI2026/build/msgs', 'env': OrderedDict({'NX_ROOT': '/home/arjuna/.nx', 'GJS_DEBUG_TOPICS': 'JS ERROR;JS LOG', 'XDG_ACTIVATION_TOKEN': 'gnome-shell/Terminator/2431-1-arjuna-desktop_TIME226338', 'LESSOPEN': '| /usr/bin/lesspipe %s', 'MAIL': '/var/mail/arjuna', 'USER': 'arjuna', 'ROS_PACKAGE_PATH': '/home/arjuna/KRSRI2026/install/msgs/share', 'XDG_SESSION_TYPE': 'x11', 'NX_SYSTEM': '/usr/NX', 'CLUTTER_DISABLE_MIPMAPPED_TEXT': '1', 'SHLVL': '1', 'LD_LIBRARY_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/aarch64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib', 'HOME': '/home/arjuna', 'OLDPWD': '/home/arjuna', 'DESKTOP_SESSION': 'ubuntu-xorg', 'GIO_LAUNCHED_DESKTOP_FILE': '/usr/share/applications/terminator.desktop', 'ROS_PYTHON_VERSION': '3', 'GNOME_SHELL_SESSION_MODE': 'ubuntu', 'DBUS_SESSION_BUS_ADDRESS': 'unix:path=/tmp/dbus-NBwN9aWmFD,guid=45ba782092feac3d1bae898269fdea44', 'COLORTERM': 'truecolor', 'TERMINATOR_DBUS_NAME': 'net.tenshu.Terminator2cc6ef39a2546eceee281685e3dda79f7', 'GIO_LAUNCHED_DESKTOP_FILE_PID': '7936', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'WAYLAND_DISPLAY': 'no', 'COLCON_PREFIX_PATH': '/home/arjuna/KRSRI2026/install', 'ROS_DISTRO': 'jazzy', 'LOGNAME': 'arjuna', 'PULSE_SERVER': 'tcp:127.0.0.1:3001', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'PKG_CONFIG_PATH': '/home/arjuna/KRSRI2026/install/msgs/lib/aarch64-linux-gnu/pkgconfig:/home/arjuna/KRSRI2026/install/msgs/lib/pkgconfig', 'XDG_SESSION_CLASS': 'user', 'USERNAME': 'arjuna', 'TERM': 'xterm-256color', 'GNOME_DESKTOP_SESSION_ID': 'this-is-deprecated', 'PATH': '/opt/ros/jazzy/bin:/home/arjuna/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/home/arjuna/.local/bin', 'SESSION_MANAGER': 'local/arjuna-desktop:@/tmp/.ICE-unix/2281,unix/arjuna-desktop:/tmp/.ICE-unix/2281', 'XDG_MENU_PREFIX': 'gnome-', 'XDG_RUNTIME_DIR': '/run/user/1000', 'GDK_BACKEND': 'x11', 'DISPLAY': ':1001', 'TERMINATOR_DBUS_PATH': '/net/tenshu/Terminator2', 'LANG': 'en_US.UTF-8', 'XDG_CURRENT_DESKTOP': 'ubuntu:GNOME', 'NX_TEMP': '/tmp', 'XMODIFIERS': '@im=ibus', 'XAUTHORITY': '/home/arjuna/.Xauthority', 'LS_COLORS': 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=00:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.avif=01;35:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:*~=00;90:*#=00;90:*.bak=00;90:*.crdownload=00;90:*.dpkg-dist=00;90:*.dpkg-new=00;90:*.dpkg-old=00;90:*.dpkg-tmp=00;90:*.old=00;90:*.orig=00;90:*.part=00;90:*.rej=00;90:*.rpmnew=00;90:*.rpmorig=00;90:*.rpmsave=00;90:*.swp=00;90:*.tmp=00;90:*.ucf-dist=00;90:*.ucf-new=00;90:*.ucf-old=00;90:', 'AMENT_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/krsri_vision:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/hexapod_controller:/home/arjuna/KRSRI2026/install/hexapod_bringup:/opt/ros/jazzy', 'SHELL': '/bin/bash', 'TERMINATOR_UUID': 'urn:uuid:82005188-a7eb-4797-8506-e939acb65e11', 'LESSCLOSE': '/usr/bin/lesspipe %s %s', 'NX_CUPS_BIN': '/usr/bin', 'PIPEWIRE_REMOTE': 'pipewire-1001', 'NX_SESSION_ID': 'B8D6A1A3A9E35ACF2F91DE0A3D431B4F', 'GJS_DEBUG_OUTPUT': 'stderr', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'QT_IM_MODULE': 'ibus', 'PWD': '/home/arjuna/KRSRI2026/build/msgs', 'NX_RUNNER': '/usr/NX/bin/nxrunner', 'LC_ALL': 'en_US.UTF-8', 'XDG_CONFIG_DIRS': '/etc/xdg/xdg-ubuntu-xorg:/etc/xdg', 'XDG_DATA_DIRS': '/usr/share/ubuntu-xorg:/usr/share/gnome:/usr/local/share:/usr/share:/var/lib/snapd/desktop', 'PYTHONPATH': '/home/arjuna/KRSRI2026/install/krsri_vision/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/msgs/lib/python3.12/site-packages:/home/arjuna/KRSRI2026/install/hexapod_bringup/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages:/home/arjuna/.local/lib/python3.12/site-packages', 'COLCON': '1', 'VTE_VERSION': '7600', 'CMAKE_PREFIX_PATH': '/home/arjuna/KRSRI2026/install/lengan:/home/arjuna/KRSRI2026/install/hexapod_sensor:/home/arjuna/KRSRI2026/install/aktuator:/home/arjuna/KRSRI2026/install/msgs:/home/arjuna/KRSRI2026/install/hexapod_controller:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor', 'NX_CONNECTION': '172.20.10.3 53472 172.20.10.2 4000', 'NXDIR': '/usr/NX'}), 'shell': False}
+[0.109452] (-) TimerEvent: {}
+[0.210200] (-) TimerEvent: {}
+[0.310643] (-) TimerEvent: {}
+[0.411446] (-) TimerEvent: {}
+[0.519961] (-) TimerEvent: {}
+[0.620999] (-) TimerEvent: {}
+[0.723554] (-) TimerEvent: {}
+[0.759906] (hexapod_bringup) JobEnded: {'identifier': 'hexapod_bringup', 'rc': 0}
+[0.776653] (msgs) StdoutLine: {'line': b'[  1%] Built target msgs__rosidl_generator_type_description\n'}
+[0.777564] (msgs) StdoutLine: {'line': b'[  1%] Built target ament_cmake_python_copy_msgs\n'}
+[0.777712] (msgs) StdoutLine: {'line': b'[  2%] Built target msgs__cpp\n'}
+[0.777865] (msgs) StdoutLine: {'line': b'[ 26%] Built target msgs__rosidl_generator_c\n'}
+[0.777997] (msgs) StdoutLine: {'line': b'[ 35%] Built target msgs__rosidl_typesupport_introspection_c\n'}
+[0.778101] (msgs) StdoutLine: {'line': b'[ 45%] Built target msgs__rosidl_typesupport_introspection_cpp\n'}
+[0.778195] (msgs) StdoutLine: {'line': b'[ 54%] Built target msgs__rosidl_typesupport_cpp\n'}
+[0.778294] (msgs) StdoutLine: {'line': b'[ 64%] Built target msgs__rosidl_typesupport_c\n'}
+[0.778383] (msgs) StdoutLine: {'line': b'[ 73%] Built target msgs__rosidl_typesupport_fastrtps_cpp\n'}
+[0.778510] (msgs) StdoutLine: {'line': b'[ 83%] Built target msgs__rosidl_typesupport_fastrtps_c\n'}
+[0.778600] (hexapod_controller) JobEnded: {'identifier': 'hexapod_controller', 'rc': 'SIGINT'}
+[0.785677] (msgs) StderrLine: {'line': b'Traceback (most recent call last):\n'}
+[0.786194] (msgs) StderrLine: {'line': b'  File "/home/arjuna/KRSRI2026/build/msgs/ament_cmake_python/msgs/setup.py", line 1, in <module>\n'}
+[0.786408] (msgs) StderrLine: {'line': b'    from setuptools import find_packages\n'}
+[0.790227] (msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/setuptools/__init__.py", line 7, in <module>\n'}
+[0.790408] (msgs) StderrLine: {'line': b'    import _distutils_hack.override  # noqa: F401\n'}
+[0.790508] (msgs) StderrLine: {'line': b'    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[0.790599] (msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/_distutils_hack/override.py", line 1, in <module>\n'}
+[0.790687] (msgs) StderrLine: {'line': b"    __import__('_distutils_hack').do_override()\n"}
+[0.790768] (msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/_distutils_hack/__init__.py", line 77, in do_override\n'}
+[0.794011] (msgs) StderrLine: {'line': b'    ensure_local_distutils()\n'}
+[0.794418] (msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/_distutils_hack/__init__.py", line 60, in ensure_local_distutils\n'}
+[0.794756] (msgs) StderrLine: {'line': b"    importlib.import_module('distutils')\n"}
+[0.795098] (msgs) StderrLine: {'line': b'  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module\n'}
+[0.795668] (msgs) StderrLine: {'line': b'    return _bootstrap._gcd_import(name[level:], package, level)\n'}
+[0.796002] (msgs) StderrLine: {'line': b'           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[0.796197] (msgs) StderrLine: {'line': b'  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import\n'}
+[0.796355] (msgs) StderrLine: {'line': b'  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load\n'}
+[0.796655] (msgs) StderrLine: {'line': b'  File "<frozen importlib._bootstrap>", line 1322, in _find_and_load_unlocked\n'}
+[0.797925] (msgs) StderrLine: {'line': b'  File "<frozen importlib._bootstrap>", line 1262, in _find_spec\n'}
+[0.798110] (msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/_distutils_hack/__init__.py", line 97, in find_spec\n'}
+[0.798237] (msgs) StderrLine: {'line': b'    return method()\n'}
+[0.798363] (msgs) StderrLine: {'line': b'           ^^^^^^^^\n'}
+[0.798473] (msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/_distutils_hack/__init__.py", line 108, in spec_for_distutils\n'}
+[0.798590] (msgs) StderrLine: {'line': b"    mod = importlib.import_module('setuptools._distutils')\n"}
+[0.798706] (msgs) StderrLine: {'line': b'          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[0.799274] (msgs) StderrLine: {'line': b'  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module\n'}
+[0.800045] (msgs) StderrLine: {'line': b'    return _bootstrap._gcd_import(name[level:], package, level)\n'}
+[0.800467] (msgs) StderrLine: {'line': b'           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[0.805295] (msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/setuptools/_distutils/__init__.py", line 12, in <module>\n'}
+[0.808091] (msgs) StderrLine: {'line': b"    importlib.import_module('_distutils_system_mod')\n"}
+[0.809695] (msgs) StderrLine: {'line': b'  File "/usr/lib/python3.12/importlib/__init__.py", line 90, in import_module\n'}
+[0.810626] (msgs) StderrLine: {'line': b'    return _bootstrap._gcd_import(name[level:], package, level)\n'}
+[0.811349] (msgs) StderrLine: {'line': b'           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[0.812292] (msgs) StderrLine: {'line': b'  File "/usr/lib/python3.12/_distutils_system_mod.py", line 15, in <module>\n'}
+[0.813369] (msgs) StderrLine: {'line': b'    import distutils.command.install as orig_install\n'}
+[0.814310] (msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/setuptools/_distutils/command/install.py", line 12, in <module>\n'}
+[0.815581] (msgs) StderrLine: {'line': b'    from ..core import Command\n'}
+[0.816831] (msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/setuptools/_distutils/core.py", line 23, in <module>\n'}
+[0.817688] (msgs) StderrLine: {'line': b'    from .cmd import Command\n'}
+[0.818381] (msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/setuptools/_distutils/cmd.py", line 13, in <module>\n'}
+[0.819281] (msgs) StderrLine: {'line': b'    from . import util, dir_util, file_util, archive_util, dep_util\n'}
+[0.820258] (msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/setuptools/_distutils/archive_util.py", line 11, in <module>\n'}
+[0.822489] (msgs) StderrLine: {'line': b'    import zipfile\n'}
+[0.824075] (-) TimerEvent: {}
+[0.824412] (msgs) StderrLine: {'line': b'  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load\n'}
+[0.825196] (msgs) StderrLine: {'line': b'  File "<frozen importlib._bootstrap>", line 1322, in _find_and_load_unlocked\n'}
+[0.825701] (msgs) StderrLine: {'line': b'  File "<frozen importlib._bootstrap>", line 1262, in _find_spec\n'}
+[0.826299] (msgs) StderrLine: {'line': b'  File "/usr/lib/python3/dist-packages/_distutils_hack/__init__.py", line 95, in find_spec\n'}
+[0.826795] (msgs) StderrLine: {'line': b"    method_name = 'spec_for_{fullname}'.format(**locals())\n"}
+[0.827338] (msgs) StderrLine: {'line': b'                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n'}
+[0.827887] (msgs) StderrLine: {'line': b'KeyboardInterrupt\n'}
+[0.839447] (msgs) StderrLine: {'line': b'gmake[2]: *** [CMakeFiles/ament_cmake_python_build_msgs_egg.dir/build.make:70: CMakeFiles/ament_cmake_python_build_msgs_egg] Interrupt\n'}
+[0.840844] (msgs) StderrLine: {'line': b'gmake[1]: *** [CMakeFiles/Makefile2:478: CMakeFiles/ament_cmake_python_build_msgs_egg.dir/all] Interrupt\n'}
+[0.841600] (msgs) StderrLine: {'line': b'gmake[1]: *** wait: No child processes.  Stop.\n'}
+[0.841871] (msgs) StderrLine: {'line': b'gmake[1]: *** Waiting for unfinished jobs....\n'}
+[0.841986] (msgs) StderrLine: {'line': b'gmake[1]: *** wait: No child processes.  Stop.\n'}
+[0.842110] (msgs) StderrLine: {'line': b'gmake: *** [Makefile:146: all] Error 2\n'}
+[0.848636] (msgs) JobEnded: {'identifier': 'msgs', 'rc': 'SIGINT'}
+[0.866152] (aktuator) JobSkipped: {'identifier': 'aktuator'}
+[0.866263] (hexapod_sensor) JobSkipped: {'identifier': 'hexapod_sensor'}
+[0.866297] (krsri_vision) JobSkipped: {'identifier': 'krsri_vision'}
+[0.866320] (-) EventReactorShutdown: {}

@@ -5,7 +5,7 @@ WallPID::WallPID(double kp, double ki, double kd, double setpoint)
 
 double WallPID::compute(double left1, double left2, double left3, double dt) {
     // 1. Rata-ratakan 3 sensor kiri untuk menghindari noise jika ada 1 sensor yang 'loncat'
-    double current_distance = left1 + left2 + left3;
+    double current_distance = (left1 + left2 + left3) /3;
 
     // 2. Hitung Error (Jarak saat ini vs Target 5 cm)
     // Jika current_distance > 5cm, error positif -> Robot harus geser ke kiri (mendekat)

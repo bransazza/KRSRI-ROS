@@ -210,6 +210,19 @@ fsm_node/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/fsm_node.dir/build.make CMakeFiles/fsm_node.dir/build
 .PHONY : fsm_node/fast
 
+#=============================================================================
+# Target rules for targets named wall_pid_test_node
+
+# Build rule for target.
+wall_pid_test_node: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 wall_pid_test_node
+.PHONY : wall_pid_test_node
+
+# fast build rule for target.
+wall_pid_test_node/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/wall_pid_test_node.dir/build.make CMakeFiles/wall_pid_test_node.dir/build
+.PHONY : wall_pid_test_node/fast
+
 src/fsm.o: src/fsm.cpp.o
 .PHONY : src/fsm.o
 
@@ -240,6 +253,7 @@ src/pid.o: src/pid.cpp.o
 # target to build an object file
 src/pid.cpp.o:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/fsm_node.dir/build.make CMakeFiles/fsm_node.dir/src/pid.cpp.o
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/wall_pid_test_node.dir/build.make CMakeFiles/wall_pid_test_node.dir/src/pid.cpp.o
 .PHONY : src/pid.cpp.o
 
 src/pid.i: src/pid.cpp.i
@@ -248,6 +262,7 @@ src/pid.i: src/pid.cpp.i
 # target to preprocess a source file
 src/pid.cpp.i:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/fsm_node.dir/build.make CMakeFiles/fsm_node.dir/src/pid.cpp.i
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/wall_pid_test_node.dir/build.make CMakeFiles/wall_pid_test_node.dir/src/pid.cpp.i
 .PHONY : src/pid.cpp.i
 
 src/pid.s: src/pid.cpp.s
@@ -256,7 +271,32 @@ src/pid.s: src/pid.cpp.s
 # target to generate assembly for a file
 src/pid.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/fsm_node.dir/build.make CMakeFiles/fsm_node.dir/src/pid.cpp.s
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/wall_pid_test_node.dir/build.make CMakeFiles/wall_pid_test_node.dir/src/pid.cpp.s
 .PHONY : src/pid.cpp.s
+
+src/wall_pid_test_node.o: src/wall_pid_test_node.cpp.o
+.PHONY : src/wall_pid_test_node.o
+
+# target to build an object file
+src/wall_pid_test_node.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/wall_pid_test_node.dir/build.make CMakeFiles/wall_pid_test_node.dir/src/wall_pid_test_node.cpp.o
+.PHONY : src/wall_pid_test_node.cpp.o
+
+src/wall_pid_test_node.i: src/wall_pid_test_node.cpp.i
+.PHONY : src/wall_pid_test_node.i
+
+# target to preprocess a source file
+src/wall_pid_test_node.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/wall_pid_test_node.dir/build.make CMakeFiles/wall_pid_test_node.dir/src/wall_pid_test_node.cpp.i
+.PHONY : src/wall_pid_test_node.cpp.i
+
+src/wall_pid_test_node.s: src/wall_pid_test_node.cpp.s
+.PHONY : src/wall_pid_test_node.s
+
+# target to generate assembly for a file
+src/wall_pid_test_node.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/wall_pid_test_node.dir/build.make CMakeFiles/wall_pid_test_node.dir/src/wall_pid_test_node.cpp.s
+.PHONY : src/wall_pid_test_node.cpp.s
 
 # Help Target
 help:
@@ -274,12 +314,16 @@ help:
 	@echo "... hexapod_controller_uninstall"
 	@echo "... uninstall"
 	@echo "... fsm_node"
+	@echo "... wall_pid_test_node"
 	@echo "... src/fsm.o"
 	@echo "... src/fsm.i"
 	@echo "... src/fsm.s"
 	@echo "... src/pid.o"
 	@echo "... src/pid.i"
 	@echo "... src/pid.s"
+	@echo "... src/wall_pid_test_node.o"
+	@echo "... src/wall_pid_test_node.i"
+	@echo "... src/wall_pid_test_node.s"
 .PHONY : help
 
 

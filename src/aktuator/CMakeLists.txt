@@ -11,6 +11,7 @@ endif()
 find_package(ament_cmake REQUIRED)
 find_package(rclcpp REQUIRED)
 find_package(msgs REQUIRED)
+find_package(std_msgs REQUIRED)
 
 # ===============================
 # EXECUTABLE
@@ -21,6 +22,7 @@ ament_target_dependencies(
   actuator_uart_node
   rclcpp
   msgs
+  std_msgs
 )
 
 target_link_libraries(actuator_uart_node serial)

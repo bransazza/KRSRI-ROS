@@ -99,6 +99,12 @@ actuator_uart_node: /home/arjuna/KRSRI2026/install/msgs/lib/libmsgs__rosidl_type
 actuator_uart_node: /home/arjuna/KRSRI2026/install/msgs/lib/libmsgs__rosidl_typesupport_introspection_cpp.so
 actuator_uart_node: /home/arjuna/KRSRI2026/install/msgs/lib/libmsgs__rosidl_typesupport_cpp.so
 actuator_uart_node: /home/arjuna/KRSRI2026/install/msgs/lib/libmsgs__rosidl_generator_py.so
+actuator_uart_node: /opt/ros/jazzy/lib/libstd_msgs__rosidl_typesupport_fastrtps_c.so
+actuator_uart_node: /opt/ros/jazzy/lib/libstd_msgs__rosidl_typesupport_fastrtps_cpp.so
+actuator_uart_node: /opt/ros/jazzy/lib/libstd_msgs__rosidl_typesupport_introspection_c.so
+actuator_uart_node: /opt/ros/jazzy/lib/libstd_msgs__rosidl_typesupport_introspection_cpp.so
+actuator_uart_node: /opt/ros/jazzy/lib/libstd_msgs__rosidl_typesupport_cpp.so
+actuator_uart_node: /opt/ros/jazzy/lib/libstd_msgs__rosidl_generator_py.so
 actuator_uart_node: /opt/ros/jazzy/lib/liblibstatistics_collector.so
 actuator_uart_node: /opt/ros/jazzy/lib/librcl.so
 actuator_uart_node: /opt/ros/jazzy/lib/librmw_implementation.so
@@ -146,6 +152,8 @@ actuator_uart_node: /opt/ros/jazzy/lib/libtracetools.so
 actuator_uart_node: /opt/ros/jazzy/lib/librcl_logging_interface.so
 actuator_uart_node: /home/arjuna/KRSRI2026/install/msgs/lib/libmsgs__rosidl_typesupport_c.so
 actuator_uart_node: /home/arjuna/KRSRI2026/install/msgs/lib/libmsgs__rosidl_generator_c.so
+actuator_uart_node: /opt/ros/jazzy/lib/libstd_msgs__rosidl_typesupport_c.so
+actuator_uart_node: /opt/ros/jazzy/lib/libstd_msgs__rosidl_generator_c.so
 actuator_uart_node: /opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_fastrtps_c.so
 actuator_uart_node: /opt/ros/jazzy/lib/librosidl_typesupport_fastrtps_c.so
 actuator_uart_node: /opt/ros/jazzy/lib/libbuiltin_interfaces__rosidl_typesupport_introspection_c.so

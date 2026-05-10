@@ -723,4 +723,9 @@ CMakeFiles/fsm_node.dir/src/fsm.cpp.o: \
  /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__builder.hpp \
  /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__traits.hpp \
  /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/jalan__type_support.hpp \
+ /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/lengan.hpp \
+ /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__struct.hpp \
+ /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__builder.hpp \
+ /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__traits.hpp \
+ /home/arjuna/KRSRI2026/install/msgs/include/msgs/msgs/msg/detail/lengan__type_support.hpp \
  /home/arjuna/KRSRI2026/src/hexapod_controller/src/pid.hpp
